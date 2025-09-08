@@ -1,0 +1,745 @@
+[
+  {
+    "date": "2025-05-23",
+    "missingSections": [
+      "今日金句"
+    ],
+    "emptySections": [],
+    "file": "/Users/yadong/Desktop/产品开发/AI日报可视化/data/2025-05-23.json"
+  },
+  {
+    "date": "2025-05-24",
+    "missingSections": [
+      "今日金句"
+    ],
+    "emptySections": [],
+    "file": "/Users/yadong/Desktop/产品开发/AI日报可视化/data/2025-05-24.json"
+  },
+  {
+    "date": "2025-05-25",
+    "missingSections": [
+      "今日金句"
+    ],
+    "emptySections": [
+      "今日热点 TOP 3"
+    ],
+    "file": "/Users/yadong/Desktop/产品开发/AI日报可视化/data/2025-05-25.json"
+  },
+  {
+    "date": "2025-05-26",
+    "missingSections": [
+      "今日金句"
+    ],
+    "emptySections": [],
+    "file": "/Users/yadong/Desktop/产品开发/AI日报可视化/data/2025-05-26.json"
+  },
+  {
+    "date": "2025-05-27",
+    "missingSections": [
+      "今日金句"
+    ],
+    "emptySections": [],
+    "file": "/Users/yadong/Desktop/产品开发/AI日报可视化/data/2025-05-27.json"
+  },
+  {
+    "date": "2025-05-28",
+    "missingSections": [
+      "今日金句"
+    ],
+    "emptySections": [],
+    "file": "/Users/yadong/Desktop/产品开发/AI日报可视化/data/2025-05-28.json"
+  },
+  {
+    "date": "2025-05-29",
+    "missingSections": [
+      "今日金句"
+    ],
+    "emptySections": [],
+    "file": "/Users/yadong/Desktop/产品开发/AI日报可视化/data/2025-05-29.json"
+  },
+  {
+    "date": "2025-05-30",
+    "missingSections": [
+      "今日金句"
+    ],
+    "emptySections": [],
+    "file": "/Users/yadong/Desktop/产品开发/AI日报可视化/data/2025-05-30.json"
+  },
+  {
+    "date": "2025-05-31",
+    "missingSections": [
+      "今日金句"
+    ],
+    "emptySections": [],
+    "file": "/Users/yadong/Desktop/产品开发/AI日报可视化/data/2025-05-31.json"
+  },
+  {
+    "date": "2025-06-01",
+    "missingSections": [
+      "今日金句"
+    ],
+    "emptySections": [],
+    "file": "/Users/yadong/Desktop/产品开发/AI日报可视化/data/2025-06-01.json"
+  },
+  {
+    "date": "2025-06-02",
+    "missingSections": [
+      "今日金句"
+    ],
+    "emptySections": [],
+    "file": "/Users/yadong/Desktop/产品开发/AI日报可视化/data/2025-06-02.json"
+  },
+  {
+    "date": "2025-06-03",
+    "missingSections": [
+      "今日金句"
+    ],
+    "emptySections": [],
+    "file": "/Users/yadong/Desktop/产品开发/AI日报可视化/data/2025-06-03.json"
+  },
+  {
+    "date": "2025-06-04",
+    "missingSections": [
+      "今日金句"
+    ],
+    "emptySections": [
+      "实战经验",
+      "热门问答"
+    ],
+    "file": "/Users/yadong/Desktop/产品开发/AI日报可视化/data/2025-06-04.json"
+  },
+  {
+    "date": "2025-06-05",
+    "missingSections": [
+      "今日金句"
+    ],
+    "emptySections": [
+      "热门问答"
+    ],
+    "file": "/Users/yadong/Desktop/产品开发/AI日报可视化/data/2025-06-05.json"
+  },
+  {
+    "date": "2025-06-06",
+    "missingSections": [
+      "今日金句"
+    ],
+    "emptySections": [
+      "热门问答"
+    ],
+    "file": "/Users/yadong/Desktop/产品开发/AI日报可视化/data/2025-06-06.json"
+  },
+  {
+    "date": "2025-06-07",
+    "missingSections": [
+      "今日金句"
+    ],
+    "emptySections": [
+      "热门问答"
+    ],
+    "file": "/Users/yadong/Desktop/产品开发/AI日报可视化/data/2025-06-07.json"
+  },
+  {
+    "date": "2025-06-08",
+    "missingSections": [
+      "今日金句"
+    ],
+    "emptySections": [
+      "热门问答"
+    ],
+    "file": "/Users/yadong/Desktop/产品开发/AI日报可视化/data/2025-06-08.json"
+  },
+  {
+    "date": "2025-06-09",
+    "missingSections": [
+      "今日金句"
+    ],
+    "emptySections": [],
+    "file": "/Users/yadong/Desktop/产品开发/AI日报可视化/data/2025-06-09.json"
+  },
+  {
+    "date": "2025-06-10",
+    "missingSections": [
+      "今日金句"
+    ],
+    "emptySections": [
+      "热门问答"
+    ],
+    "file": "/Users/yadong/Desktop/产品开发/AI日报可视化/data/2025-06-10.json"
+  },
+  {
+    "date": "2025-06-11",
+    "missingSections": [
+      "今日金句"
+    ],
+    "emptySections": [],
+    "file": "/Users/yadong/Desktop/产品开发/AI日报可视化/data/2025-06-11.json"
+  },
+  {
+    "date": "2025-06-12",
+    "missingSections": [
+      "今日金句"
+    ],
+    "emptySections": [
+      "热门问答"
+    ],
+    "file": "/Users/yadong/Desktop/产品开发/AI日报可视化/data/2025-06-12.json"
+  },
+  {
+    "date": "2025-06-13",
+    "missingSections": [
+      "今日金句"
+    ],
+    "emptySections": [
+      "热门问答"
+    ],
+    "file": "/Users/yadong/Desktop/产品开发/AI日报可视化/data/2025-06-13.json"
+  },
+  {
+    "date": "2025-06-14",
+    "missingSections": [
+      "今日金句"
+    ],
+    "emptySections": [
+      "实战经验",
+      "热门问答"
+    ],
+    "file": "/Users/yadong/Desktop/产品开发/AI日报可视化/data/2025-06-14.json"
+  },
+  {
+    "date": "2025-06-15",
+    "missingSections": [
+      "今日金句"
+    ],
+    "emptySections": [
+      "实用资源",
+      "热门问答"
+    ],
+    "file": "/Users/yadong/Desktop/产品开发/AI日报可视化/data/2025-06-15.json"
+  },
+  {
+    "date": "2025-06-16",
+    "missingSections": [
+      "今日金句"
+    ],
+    "emptySections": [
+      "热门问答"
+    ],
+    "file": "/Users/yadong/Desktop/产品开发/AI日报可视化/data/2025-06-16.json"
+  },
+  {
+    "date": "2025-06-17",
+    "missingSections": [
+      "今日金句"
+    ],
+    "emptySections": [],
+    "file": "/Users/yadong/Desktop/产品开发/AI日报可视化/data/2025-06-17.json"
+  },
+  {
+    "date": "2025-06-18",
+    "missingSections": [
+      "今日金句"
+    ],
+    "emptySections": [
+      "实用资源",
+      "热门问答"
+    ],
+    "file": "/Users/yadong/Desktop/产品开发/AI日报可视化/data/2025-06-18.json"
+  },
+  {
+    "date": "2025-06-19",
+    "missingSections": [
+      "今日金句"
+    ],
+    "emptySections": [
+      "实用资源",
+      "热门问答"
+    ],
+    "file": "/Users/yadong/Desktop/产品开发/AI日报可视化/data/2025-06-19.json"
+  },
+  {
+    "date": "2025-06-20",
+    "missingSections": [
+      "今日金句"
+    ],
+    "emptySections": [
+      "实用资源",
+      "热门问答"
+    ],
+    "file": "/Users/yadong/Desktop/产品开发/AI日报可视化/data/2025-06-20.json"
+  },
+  {
+    "date": "2025-06-21",
+    "missingSections": [
+      "今日金句"
+    ],
+    "emptySections": [
+      "实用资源",
+      "热门问答"
+    ],
+    "file": "/Users/yadong/Desktop/产品开发/AI日报可视化/data/2025-06-21.json"
+  },
+  {
+    "date": "2025-06-22",
+    "missingSections": [
+      "今日金句"
+    ],
+    "emptySections": [
+      "实用资源",
+      "热门问答"
+    ],
+    "file": "/Users/yadong/Desktop/产品开发/AI日报可视化/data/2025-06-22.json"
+  },
+  {
+    "date": "2025-06-23",
+    "missingSections": [
+      "今日金句"
+    ],
+    "emptySections": [
+      "实用资源",
+      "热门问答"
+    ],
+    "file": "/Users/yadong/Desktop/产品开发/AI日报可视化/data/2025-06-23.json"
+  },
+  {
+    "date": "2025-06-24",
+    "missingSections": [
+      "今日金句"
+    ],
+    "emptySections": [
+      "实用资源",
+      "热门问答"
+    ],
+    "file": "/Users/yadong/Desktop/产品开发/AI日报可视化/data/2025-06-24.json"
+  },
+  {
+    "date": "2025-06-25",
+    "missingSections": [
+      "今日金句"
+    ],
+    "emptySections": [
+      "热门问答"
+    ],
+    "file": "/Users/yadong/Desktop/产品开发/AI日报可视化/data/2025-06-25.json"
+  },
+  {
+    "date": "2025-06-26",
+    "missingSections": [
+      "今日金句"
+    ],
+    "emptySections": [
+      "实用资源",
+      "热门问答"
+    ],
+    "file": "/Users/yadong/Desktop/产品开发/AI日报可视化/data/2025-06-26.json"
+  },
+  {
+    "date": "2025-06-27",
+    "missingSections": [
+      "今日金句"
+    ],
+    "emptySections": [],
+    "file": "/Users/yadong/Desktop/产品开发/AI日报可视化/data/2025-06-27.json"
+  },
+  {
+    "date": "2025-06-28",
+    "missingSections": [
+      "今日金句"
+    ],
+    "emptySections": [
+      "实用资源",
+      "热门问答"
+    ],
+    "file": "/Users/yadong/Desktop/产品开发/AI日报可视化/data/2025-06-28.json"
+  },
+  {
+    "date": "2025-06-29",
+    "missingSections": [
+      "今日金句"
+    ],
+    "emptySections": [
+      "实用资源",
+      "热门问答"
+    ],
+    "file": "/Users/yadong/Desktop/产品开发/AI日报可视化/data/2025-06-29.json"
+  },
+  {
+    "date": "2025-06-30",
+    "missingSections": [
+      "今日金句"
+    ],
+    "emptySections": [
+      "实战经验",
+      "热门问答"
+    ],
+    "file": "/Users/yadong/Desktop/产品开发/AI日报可视化/data/2025-06-30.json"
+  },
+  {
+    "date": "2025-07-01",
+    "missingSections": [
+      "今日金句"
+    ],
+    "emptySections": [
+      "实用资源",
+      "热门问答"
+    ],
+    "file": "/Users/yadong/Desktop/产品开发/AI日报可视化/data/2025-07-01.json"
+  },
+  {
+    "date": "2025-07-02",
+    "missingSections": [
+      "今日金句"
+    ],
+    "emptySections": [
+      "实用资源",
+      "热门问答"
+    ],
+    "file": "/Users/yadong/Desktop/产品开发/AI日报可视化/data/2025-07-02.json"
+  },
+  {
+    "date": "2025-07-03",
+    "missingSections": [
+      "今日金句"
+    ],
+    "emptySections": [
+      "热门问答"
+    ],
+    "file": "/Users/yadong/Desktop/产品开发/AI日报可视化/data/2025-07-03.json"
+  },
+  {
+    "date": "2025-07-04",
+    "missingSections": [
+      "今日金句"
+    ],
+    "emptySections": [],
+    "file": "/Users/yadong/Desktop/产品开发/AI日报可视化/data/2025-07-04.json"
+  },
+  {
+    "date": "2025-07-05",
+    "missingSections": [
+      "今日金句"
+    ],
+    "emptySections": [],
+    "file": "/Users/yadong/Desktop/产品开发/AI日报可视化/data/2025-07-05.json"
+  },
+  {
+    "date": "2025-07-06",
+    "missingSections": [
+      "今日金句"
+    ],
+    "emptySections": [
+      "实用资源",
+      "热门问答"
+    ],
+    "file": "/Users/yadong/Desktop/产品开发/AI日报可视化/data/2025-07-06.json"
+  },
+  {
+    "date": "2025-07-07",
+    "missingSections": [
+      "今日金句"
+    ],
+    "emptySections": [
+      "实用资源",
+      "热门问答"
+    ],
+    "file": "/Users/yadong/Desktop/产品开发/AI日报可视化/data/2025-07-07.json"
+  },
+  {
+    "date": "2025-07-08",
+    "missingSections": [
+      "今日金句"
+    ],
+    "emptySections": [
+      "实战经验",
+      "实用资源",
+      "热门问答",
+      "风险提醒"
+    ],
+    "file": "/Users/yadong/Desktop/产品开发/AI日报可视化/data/2025-07-08.json"
+  },
+  {
+    "date": "2025-07-09",
+    "missingSections": [
+      "今日金句"
+    ],
+    "emptySections": [
+      "工具动态",
+      "实战经验",
+      "实用资源",
+      "风险提醒"
+    ],
+    "file": "/Users/yadong/Desktop/产品开发/AI日报可视化/data/2025-07-09.json"
+  },
+  {
+    "date": "2025-07-10",
+    "missingSections": [
+      "今日金句"
+    ],
+    "emptySections": [
+      "实战经验",
+      "实用资源",
+      "热门问答",
+      "风险提醒"
+    ],
+    "file": "/Users/yadong/Desktop/产品开发/AI日报可视化/data/2025-07-10.json"
+  },
+  {
+    "date": "2025-07-11",
+    "missingSections": [
+      "今日金句"
+    ],
+    "emptySections": [
+      "实战经验",
+      "实用资源",
+      "热门问答",
+      "风险提醒"
+    ],
+    "file": "/Users/yadong/Desktop/产品开发/AI日报可视化/data/2025-07-11.json"
+  },
+  {
+    "date": "2025-07-12",
+    "missingSections": [
+      "今日金句"
+    ],
+    "emptySections": [
+      "实用资源",
+      "热门问答"
+    ],
+    "file": "/Users/yadong/Desktop/产品开发/AI日报可视化/data/2025-07-12.json"
+  },
+  {
+    "date": "2025-07-13",
+    "missingSections": [
+      "今日金句"
+    ],
+    "emptySections": [
+      "实用资源",
+      "热门问答"
+    ],
+    "file": "/Users/yadong/Desktop/产品开发/AI日报可视化/data/2025-07-13.json"
+  },
+  {
+    "date": "2025-07-14",
+    "missingSections": [
+      "今日金句"
+    ],
+    "emptySections": [
+      "实战经验",
+      "实用资源",
+      "热门问答",
+      "风险提醒"
+    ],
+    "file": "/Users/yadong/Desktop/产品开发/AI日报可视化/data/2025-07-14.json"
+  },
+  {
+    "date": "2025-07-15",
+    "missingSections": [
+      "今日金句"
+    ],
+    "emptySections": [
+      "实战经验",
+      "实用资源",
+      "热门问答",
+      "风险提醒"
+    ],
+    "file": "/Users/yadong/Desktop/产品开发/AI日报可视化/data/2025-07-15.json"
+  },
+  {
+    "date": "2025-07-16",
+    "missingSections": [
+      "今日金句"
+    ],
+    "emptySections": [
+      "实战经验",
+      "实用资源",
+      "热门问答",
+      "风险提醒"
+    ],
+    "file": "/Users/yadong/Desktop/产品开发/AI日报可视化/data/2025-07-16.json"
+  },
+  {
+    "date": "2025-07-17",
+    "missingSections": [
+      "今日金句"
+    ],
+    "emptySections": [
+      "实战经验",
+      "实用资源",
+      "热门问答",
+      "风险提醒"
+    ],
+    "file": "/Users/yadong/Desktop/产品开发/AI日报可视化/data/2025-07-17.json"
+  },
+  {
+    "date": "2025-07-18",
+    "missingSections": [
+      "今日金句"
+    ],
+    "emptySections": [
+      "实战经验",
+      "实用资源",
+      "热门问答",
+      "风险提醒"
+    ],
+    "file": "/Users/yadong/Desktop/产品开发/AI日报可视化/data/2025-07-18.json"
+  },
+  {
+    "date": "2025-07-19",
+    "missingSections": [
+      "今日金句"
+    ],
+    "emptySections": [
+      "实用资源",
+      "热门问答"
+    ],
+    "file": "/Users/yadong/Desktop/产品开发/AI日报可视化/data/2025-07-19.json"
+  },
+  {
+    "date": "2025-07-20",
+    "missingSections": [
+      "今日金句"
+    ],
+    "emptySections": [
+      "实用资源",
+      "热门问答"
+    ],
+    "file": "/Users/yadong/Desktop/产品开发/AI日报可视化/data/2025-07-20.json"
+  },
+  {
+    "date": "2025-07-21",
+    "missingSections": [
+      "今日金句"
+    ],
+    "emptySections": [
+      "实用资源",
+      "风险提醒"
+    ],
+    "file": "/Users/yadong/Desktop/产品开发/AI日报可视化/data/2025-07-21.json"
+  },
+  {
+    "date": "2025-07-22",
+    "missingSections": [
+      "今日金句"
+    ],
+    "emptySections": [
+      "实用资源",
+      "风险提醒"
+    ],
+    "file": "/Users/yadong/Desktop/产品开发/AI日报可视化/data/2025-07-22.json"
+  },
+  {
+    "date": "2025-07-23",
+    "missingSections": [
+      "今日金句"
+    ],
+    "emptySections": [
+      "今日热点 TOP 3",
+      "热门问答"
+    ],
+    "file": "/Users/yadong/Desktop/产品开发/AI日报可视化/data/2025-07-23.json"
+  },
+  {
+    "date": "2025-07-24",
+    "missingSections": [
+      "今日金句"
+    ],
+    "emptySections": [
+      "热门问答"
+    ],
+    "file": "/Users/yadong/Desktop/产品开发/AI日报可视化/data/2025-07-24.json"
+  },
+  {
+    "date": "2025-07-25",
+    "missingSections": [
+      "今日金句"
+    ],
+    "emptySections": [
+      "实用资源",
+      "热门问答"
+    ],
+    "file": "/Users/yadong/Desktop/产品开发/AI日报可视化/data/2025-07-25.json"
+  },
+  {
+    "date": "2025-07-28",
+    "missingSections": [
+      "今日金句"
+    ],
+    "emptySections": [],
+    "file": "/Users/yadong/Desktop/产品开发/AI日报可视化/data/2025-07-28.json"
+  },
+  {
+    "date": "2025-07-29",
+    "missingSections": [
+      "今日金句"
+    ],
+    "emptySections": [],
+    "file": "/Users/yadong/Desktop/产品开发/AI日报可视化/data/2025-07-29.json"
+  },
+  {
+    "date": "2025-07-30",
+    "missingSections": [],
+    "emptySections": [
+      "工具动态"
+    ],
+    "file": "/Users/yadong/Desktop/产品开发/AI日报可视化/data/2025-07-30.json"
+  },
+  {
+    "date": "2025-07-31",
+    "missingSections": [
+      "今日金句"
+    ],
+    "emptySections": [],
+    "file": "/Users/yadong/Desktop/产品开发/AI日报可视化/data/2025-07-31.json"
+  },
+  {
+    "date": "2025-08-01",
+    "missingSections": [
+      "风险提醒",
+      "今日金句"
+    ],
+    "emptySections": [],
+    "file": "/Users/yadong/Desktop/产品开发/AI日报可视化/data/2025-08-01.json"
+  },
+  {
+    "date": "2025-08-02",
+    "missingSections": [
+      "今日热点 TOP 3",
+      "工具动态",
+      "实战经验",
+      "行业情报",
+      "实用资源",
+      "热门问答",
+      "风险提醒",
+      "今日金句"
+    ],
+    "emptySections": [],
+    "file": "/Users/yadong/Desktop/产品开发/AI日报可视化/data/2025-08-02.json"
+  },
+  {
+    "date": "2025-08-03",
+    "missingSections": [
+      "今日热点 TOP 3",
+      "工具动态",
+      "实战经验",
+      "行业情报",
+      "实用资源",
+      "热门问答",
+      "风险提醒",
+      "今日金句"
+    ],
+    "emptySections": [],
+    "file": "/Users/yadong/Desktop/产品开发/AI日报可视化/data/2025-08-03.json"
+  },
+  {
+    "date": "2025-08-04",
+    "error": "Expected ',' or '}' after property value in JSON at position 189 (line 8 column 39)",
+    "file": "/Users/yadong/Desktop/产品开发/AI日报可视化/data/2025-08-04.json"
+  },
+  {
+    "date": "2025-08-05",
+    "missingSections": [
+      "今日金句"
+    ],
+    "emptySections": [],
+    "file": "/Users/yadong/Desktop/产品开发/AI日报可视化/data/2025-08-05.json"
+  }
+]

@@ -1,0 +1,83 @@
+{
+  "date": "2025-05-29",
+  "title": "AI日报 - 2025年5月29日",
+  "description": "【群聊概览】\n今日（5月29日）AI编程交流群内，学员们在项目实践上持续深入，大量新作品涌现并积极寻求反馈。讨论焦点集中在前端原型工具（Lovable、V0.dev）与AI编程工具（Cursor）的结合使用、API的调用与配置（特别是.env文件的管理）、代码版本控制（GitHub）以及部署上线（Vercel）等环节遇到的具体问题。学员们就工具的技术栈兼容性（如Lovable的React+Vite...",
+  "sections": {
+    "今日热点 TOP 3": {
+      "raw": "【群聊概览】\n【高价值信息梳理】",
+      "parsed": [
+        {
+          "title": "要点1",
+          "content": "【群聊概览】\n【高价值信息梳理】",
+          "source": null
+        }
+      ]
+    },
+    "工具动态": {
+      "raw": "今日（5月29日）AI编程交流群内，学员们在项目实践上持续深入，大量新作品涌现并积极寻求反馈。讨论焦点集中在前端原型工具（Lovable、V0.dev）与AI编程工具（Cursor）的结合使用、API的调用与配置（特别是.env文件的管理）、代码版本控制（GitHub）以及部署上线（Vercel）等环节遇到的具体问题。学员们就工具的技术栈兼容性（如Lovable的React+Vite与Next.js的转换）、Cursor的规则配置、API密钥安全性以及各类报错的排查进行了热烈探讨。社群内资源共享氛围依旧浓厚，特别是在Cursor高级用法（MCP）、IP质量检测脚本及各类实用教程方面。晚间，学员一生荣禄进行了“0代码0英语基础新手第一个AI Demo”的分享，为社群成员带来启发。\n- 工具选择与使用心得：\n- 原型/前端生成：\n- Cursor： 老横遇到V0 API在其内部报错。璇子使用Claude 4成功迁移技术栈。Eva就GitHub账号与Cursor账号邮箱不一致的问题提问，小明助教进行了解答（核心是Git配置）。七天假等学员关注API Key在Cursor中的安全处理（.env.local与.gitignore）。Moore助教分享了Cursor Rules的官方文档和社区目录。许则指出.cursorrules已过时。star 星星讨论了预览链接和长时间运行卡顿的问题。好运连连咨询全局与项目Rules的区别。小明助教分享了通过git config配置用户信息的方法。\n- API选择与调用：\n- API Key管理与安全： 成为当日重点，七天假、Moore助教、小明助教、人生提词器、酷克等多人讨论了.env.local文件和.gitignore的正确使用，以避免API Key泄露到GitHub。Min分享了用于隐藏API的Cursor提示词Markdown文件。\n- 服务商与模型：\n- DeepSeek API： 毛韩用于朋友圈文案生成器。\n- Replicate.com： 何慢慢咨询GPT文生图模型的调用成本。吴海晖®遇到模型版本ID（version字段）相关的API调用问题，小明助教进行了解答。\n- V0 API： 老横在Cursor中调用报错（春天里分享了Gemini Pro的解决方案）。sun在Cursor中配置V0 API遇到验证问题（吕鑫分析可能为V0额度或订阅问题）。\n- 实时数据更新方式： 吴海晖®提问轮询方式获取API结果的效率，小排老师提及了Webhook、SSE、WebSocket等更优方案，并分享了AI对此的解释。半尘指出Next.js用SSE比WebSocket简单。\n- Vercel： 故事、自己写遇到手动部署报错（A commit author is required），后通过新建项目解决。杨昌遇到部署404和API调用问题后解决。李荣禄的自定义域名网站在国内部分地区仍需魔法访问。Daniel在Vercel部署时遇到报错（超人Lee建议本地build排查）。\n- Namecheap： 银河星游咨询填写信息规范。七天假反馈使用野卡在Namecheap购买域名后账户被锁。\n- Moore助教建议Cursor中多用ask模式配合免费模型（如Gemini Flash 2.0）理解问题，再用agent模式执行，避免AI盲目修改。\n- Peyton分享经验：AI并非万能，很多时候需要经验判断和曲线救国。\n- 金子。分享了“二分法/逐步回退法”等前端调试术语和方法。\n- 蒙奇 (群1, 10:34:27)： 分享了Bilibili上的Cursor新功能及使用技巧教程链接。\n- 小明-助教 (群1, 11:36:01 & 11:36:13)： 分享了Git配置及Cursor与GitHub账户关联的图文解释。\n- Min (群1, 17:47:59)： 分享了“隐藏api—默认上传github时使用.md”的Cursor提示词文件。\n- 袁气森林 (群1, 21:04:08)： 分享了GitHub项目Review-Gate (https://github.com/LakshmanTurlapati/Review-Gate)，用于扩展Cursor请求次数。\n- 银河星游 (群1, 21:06:11 & 23:44:04)： 分享了GitHub项目interactive-feedback-mcp (https://github.com/noopstudios/interactive-feedback-mcp)及其MAC环境配置命令及其MAC环境配置命令)，称可将Cursor单次调用扩展为3-5次。\n- 孙金鑫 (群1, 17:12:05)： 分享了其解决Claude环境问题的知识星球文章。\n- 蒙奇： Emotion Balloon (https://v0-emotion-balloon.vercel.app/)，V0+Cursor。\n- 毛韩： 朋友圈文案生成网站 (https://jiliuai.vercel.app/)，基于DeepSeek API。\n- 故事、自己写： Debate Master (https://www.debatemaster.cc/)，V0生成原型，Cursor修改。\n- 许则： 儿童定制童话故事网站 (https://fable-spinner-tales.lovable.app/)，Lovable制作。\n- 七天假： 小红书AI工具箱 (https://www.xhsmuse.art/)。\n- 杨昌： 基于刘小排老师文章思路的“成功率分析”小工具 (https://no404.vercel.app/)。\n- 大白心想事成： 实时工资计算器 (https://v0-real-time-salary-calculator-chi.vercel.app/)，V0制作，增加金币堆叠效果。\n- Wendy： 微信个性签名生成器 (https://wechat-avatar-generator.vercel.app/)。\n- 辛巴达： 中文名生成器 (xingera.com)，加入图片识别分析。\n- Lava： 首席穿搭师2.0 (https://v0-custom-fashion-assistant.vercel.app/)，DeepSeek+即梦API，实现穿搭方案配图。\n- Daniel： 哄老板神器 (https://v0-modern-office-website-tan.vercel.app/)，V0制作。\n- A米： 好好说话高情商训练器 (https://eq-trainer.vercel.app/)，支持文字/语音，移动端适配。\n- 金子。： 深入解读对方话语含义 (https://cosmic-hummingbird-c9bdc1.netlify.app/)。\n- silence： 科研助手 (https://v0-sirius-lab-clone.vercel.app/)。\n- Orla： 哄老板神器 (https://v0-next-js-project-lovat-phi.vercel.app/)。\n- Shawn： 放青松 (https://for-rest.dev)，记录个人放松方式。\n- 小山羊： Are We Close? (https://are-we-close.vercel.app/)，聊天记录情感分析。\n- 机器猫： 名字评价网站 (https://app2.scys.easybuildweb.wiki/)。\n- 星城祝大家2025健康快乐： 今日穿搭推荐 (https://today-s-outfit-ten.vercel.app/)。\n- API密钥管理： 如何在Cursor及前端项目中安全配置和使用API Key（.env.local, .gitignore）仍是核心议题。学员对不同工具、不同部署环境下的配置方式有较多疑问。\n- 工具链配合与迁移： 学员在Lovable/V0原型转Cursor精细开发，或在不同技术栈（React+Vite vs Next.js）间迁移时遇到困难。\n- Cursor使用：\n- 连接稳定性：部分学员反馈连接API（如OpenRouter）不稳定，或Cursor本身无响应，可能与网络环境有关。\n- Rules配置：新旧版本规则文件（.cursorrules vs settings.json）的理解与应用。\n- 额度消耗：对于教育版或免费版用户，Claude 4等高级模型的使用次数受限。\n- 特定API调用： Replicate等平台API文档理解和version字段的正确使用。\n- 教程与资源持续输出： 助教团队（小明、Moore）及活跃学员（如蒙奇、银河星游、孙金鑫等）持续分享工具使用技巧、问题解决方案和优质学习资源。\n- 官方答疑与方法论强调： 刘小排老师及助教们针对学员在API调用、部署、工具使用上的具体问题给出指导，并反复强调掌握自主学习和问题排查方法（如利用AI提问、阅读官方文档）的重要性。\n- API密钥管理的最佳实践： 需要更系统和针对不同场景（本地开发、Vercel部署、GitHub托管）的API Key安全管理教程。\n- Cursor高级用法普及： 如MCP（Multi-turn Coherent Prompting）插件的配置与使用，帮助学员更高效利用Cursor。",
+      "parsed": [
+        {
+          "type": "topic",
+          "title": "工具更新",
+          "items": [
+            "今日（5月29日）AI编程交流群内，学员们在项目实践上持续深入，大量新作品涌现并积极寻求反馈。讨论焦点集中在前端原型工具（Lovable、V0.dev）与AI编程工具（Cursor）的结合使用、API的调用与配置（特别是.env文件的管理）、代码版本控制（GitHub）以及部署上线（Vercel）等环节遇到的具体问题。学员们就工具的技术栈兼容性（如Lovable的React+Vite与Next.js的转换）、Cursor的规则配置、API密钥安全性以及各类报错的排查进行了热烈探讨。社群内资源共享氛围依旧浓厚，特别是在Cursor高级用法（MCP）、IP质量检测脚本及各类实用教程方面。晚间，学员一生荣禄进行了“0代码0英语基础新手第一个AI Demo”的分享，为社群成员带来启发。",
+            "- 工具选择与使用心得：",
+            "- 原型/前端生成：",
+            "- Cursor： 老横遇到V0 API在其内部报错。璇子使用Claude 4成功迁移技术栈。Eva就GitHub账号与Cursor账号邮箱不一致的问题提问，小明助教进行了解答（核心是Git配置）。七天假等学员关注API Key在Cursor中的安全处理（.env.local与.gitignore）。Moore助教分享了Cursor Rules的官方文档和社区目录。许则指出.cursorrules已过时。star 星星讨论了预览链接和长时间运行卡顿的问题。好运连连咨询全局与项目Rules的区别。小明助教分享了通过git config配置用户信息的方法。",
+            "- API选择与调用："
+          ],
+          "source": null
+        }
+      ]
+    },
+    "实战经验": {
+      "raw": "- Lovable： 许则用其开发“Fable Spinner Tales”，徐文清讨论其技术栈（默认React+Vite，但可指定Next.js）。学员许山山探讨将其原型迁移至Next.js。Moore助教分享了Lovable修复糟糕网站的演示视频。\n- 部署与域名：\n- 学习与开发流程建议：\n- 技术栈迁移： 璇子、许山山讨论了将Lovable项目（React+Vite）迁移到Next.js的需求和实践。\n【学员项目进展与分享】\n- 群聊1：\n- HP： 浪漫时光轴应用 (https://romantic-timeline-app-myrb.vercel.app/)，实现Google登录。\n- Qiyuan： 选择恐惧症转盘 (https://randompicker.pro/wheels/magic8.html)。\n- 陌上花开： AI海报生成网站 (https://www.posterai.online/)。\n- 糖分超标警告： 个人简介生成器 (https://biogenerator.cc/)。\n- 许山山： AI辅助思考需求网站 (https://needs-check.netlify.app/)，实现Supabase登录注册和报告功能。\n- cxm： 吵架包赢 (https://chat.muxiyoule.online/)，V0制作。\n- 逑乐： (分享了项目截图)。\n- 群聊2：\n- 光脚踢球： 儿童故事生成器 (https://wee-tales-generator.lovable.app/)，支持语音播放。\n- 百里登风： 哄哄小助手2.0版 (https://v0-next-js-project-ten-iota.vercel.app/)，增加了复制和成功率显示。\n- 极客信条： 语音+文本生图 (https://sensational-rugelach-b09e81.netlify.app/)。\n- 代码修改与幻觉：AI修改代码有时会引入新错误或无法解决根本问题，需要用户有一定判断力。\n- Vercel部署： 本地运行正常但Vercel部署失败（如A commit author is required，或因环境变量配置不当、文件路径问题）的情况依然常见。国内访问Vercel默认域名困难，自定义域名解析是普遍需求。\n- GitHub操作： git commit时的author信息配置，以及如何安全地管理包含敏感信息的项目。\n- 学员分享踊跃： 一生荣禄今晚进行了“0代码0英语基础新手第一个AI Demo”的主题分享，激励了0基础学员。\n- 项目迭代与互助： 学员积极分享项目进展，互相测试反馈，形成了良好的学习和迭代氛围。杨昌将小排老师文章思路产品化受到好评。\n- 前端框架迁移的指导： 针对学员将Vite项目（如Lovable默认）迁移到Next.js的需求，可提供更详细的指导。\n- Vercel部署疑难解答： 针对环境变量、构建命令、国内访问等常见问题，建立更完善的FAQ或排查指南。",
+      "parsed": [
+        {
+          "title": "要点1",
+          "content": "- Lovable： 许则用其开发“Fable Spinner Tales”，徐文清讨论其技术栈（默认React+Vite，但可指定Next.js）。学员许山山探讨将其原型迁移至Next.js。Moore助教分享了Lovable修复糟糕网站的演示视频。\n- 部署与域名：\n- 学习与开发流程建议：\n- 技术栈迁移： 璇子、许山山讨论了将Lovable项目（React+Vite）迁移到Next.js的需求和实践。\n【学员项目进展与分享】\n- 群聊1：\n- HP： 浪漫时光轴应用 (https://romantic-timeline-app-myrb.vercel.app/)，实现Google登录。\n- Qiyuan： 选择恐惧症转盘 (https://randompicker.pro/wheels/magic8.html)。\n- 陌上花开： AI海报生成网站 (https://www.posterai.online/)。\n- 糖分超标警告： 个人简介生成器 (https://biogenerator.cc/)。\n- 许山山： AI辅助思考需求网站 (https://needs-check.netlify.app/)，实现Supabase登录注册和报告功能。\n- cxm： 吵架包赢 (https://chat.muxiyoule.online/)，V0制作。\n- 逑乐： (分享了项目截图)。\n- 群聊2：\n- 光脚踢球： 儿童故事生成器 (https://wee-tales-generator.lovable.app/)，支持语音播放。\n- 百里登风： 哄哄小助手2.0版 (https://v0-next-js-project-ten-iota.vercel.app/)，增加了复制和成功率显示。\n- 极客信条： 语音+文本生图 (https://sensational-rugelach-b09e81.netlify.app/)。\n- 代码修改与幻觉：AI修改代码有时会引入新错误或无法解决根本问题，需要用户有一定判断力。\n- Vercel部署： 本地运行正常但Vercel部署失败（如A commit author is required，或因环境变量配置不当、文件路径问题）的情况依然常见。国内访问Vercel默认域名困难，自定义域名解析是普遍需求。\n- GitHub操作： git commit时的author信息配置，以及如何安全地管理包含敏感信息的项目。\n- 学员分享踊跃： 一生荣禄今晚进行了“0代码0英语基础新手第一个AI Demo”的主题分享，激励了0基础学员。\n- 项目迭代与互助： 学员积极分享项目进展，互相测试反馈，形成了良好的学习和迭代氛围。杨昌将小排老师文章思路产品化受到好评。\n- 前端框架迁移的指导： 针对学员将Vite项目（如Lovable默认）迁移到Next.js的需求，可提供更详细的指导。\n- Vercel部署疑难解答： 针对环境变量、构建命令、国内访问等常见问题，建立更完善的FAQ或排查指南。",
+          "source": null
+        }
+      ]
+    },
+    "行业情报": {
+      "raw": "",
+      "parsed": []
+    },
+    "实用资源": {
+      "raw": "- 小明助教建议Eva通过学习“发版一纸通”深入理解GitHub提交流程。\n- Prompt Engineering： 超级峰分享的详尽TODO List HTML生成提示词被＃七哥转发，获刘小排老师好评。\n- 重要资源分享：\n- 国际范～ (群1, 00:46:18)： 分享了Lovart.ai邀请码 (xXmVRZT, p3cWqgX, 26j9YTW)。\n- 超级峰 (群1, 00:53:19，由＃七哥转发)： 分享了生成TODO List应用多界面HTML的详细Prompt。\n- kingy123 (群1, 11:54:20)： 分享了Supabase配置总结/踩坑的飞书文档。\n- shine_forever (群2, 15:48:11)： 分享了IP质量检测脚本的GitHub链接 (https://github.com/xykt/IPQuality)。\n- 金子。 (群2, 14:02:57)： 分享了关于前端调试方法的总结，如“二分法/逐步回退法”。",
+      "parsed": [
+        {
+          "title": "要点1",
+          "content": "- 小明助教建议Eva通过学习“发版一纸通”深入理解GitHub提交流程。\n- Prompt Engineering： 超级峰分享的详尽TODO List HTML生成提示词被＃七哥转发，获刘小排老师好评。\n- 重要资源分享：\n- 国际范～ (群1, 00:46:18)： 分享了Lovart.ai邀请码 (xXmVRZT, p3cWqgX, 26j9YTW)。\n- 超级峰 (群1, 00:53:19，由＃七哥转发)： 分享了生成TODO List应用多界面HTML的详细Prompt。\n- kingy123 (群1, 11:54:20)： 分享了Supabase配置总结/踩坑的飞书文档。\n- shine_forever (群2, 15:48:11)： 分享了IP质量检测脚本的GitHub链接 (https://github.com/xykt/IPQuality)。\n- 金子。 (群2, 14:02:57)： 分享了关于前端调试方法的总结，如“二分法/逐步回退法”。",
+          "source": null
+        }
+      ]
+    },
+    "价格情报站": {
+      "raw": "- V0.dev： 蒙奇用V0生成“Emotion Balloon”原型。大白心想事成称赞其免费额度及优于Bolt的体验。李香君、wwwddd等也对比了V0和Bolt。智昊｜回家吃饭认为V0生成速度快。\n- Bolt.new： 进一步被学员边缘化，对比中常显不足。\n- AI编程/辅助：",
+      "parsed": [
+        {
+          "title": "要点1",
+          "content": "- V0.dev： 蒙奇用V0生成“Emotion Balloon”原型。大白心想事成称赞其免费额度及优于Bolt的体验。李香君、wwwddd等也对比了V0和Bolt。智昊｜回家吃饭认为V0生成速度快。\n- Bolt.new： 进一步被学员边缘化，对比中常显不足。\n- AI编程/辅助：",
+          "source": null
+        }
+      ]
+    },
+    "热门问答": {
+      "raw": "- Augment Code： xfq159反馈注册后遇到问题。\n- 屏幕录制与演示：\n- Screen Studio： 许则询问小排老师使用的录屏软件，Moore助教确认为Screen Studio。\n- OpenRouter： ray遇到连接问题（Moore助教建议检查VPN）。\n- 调试与问题排查：\n- 小排老师强调掌握排查问题的方法比获得单个答案更重要。\n- 善用AI提问： 鼓励学员遇到问题先尝试与AI沟通（如小陈老师让AI解释“轮询”概念）。\n- 陈旭 (群1, 19:32:05)： 分享了刘小排老师的文章《如何提高做产品的成功率？》。\n- Moore 助教 (群1, 19:34:05)： 分享了Lovable官方视频“如何在8分钟内使用 lovable 修复糟糕的网站”。\n【常见问题与挑战】\n- Node.js环境： 判官遇到本地Node服务自动停止或被损坏的问题。\n- 接码平台与账号安全： 使用接码平台注册账号（如OpenRouter）时，号码的有效性和后续验证问题。\n【社群动态与官方指导】\n【待关注问题】\n- 0基础学员支持： 针对编程和英语基础薄弱的学员，如何更好地理解和应用课程内容，降低入门门槛。\n希望这份总结能帮助大家更好地回顾和学习5月29日的群聊内容！",
+      "parsed": [
+        {
+          "question": "今日讨论要点",
+          "answer": "- Augment Code： xfq159反馈注册后遇到问题。\n- 屏幕录制与演示：\n- Screen Studio： 许则询问小排老师使用的录屏软件，Moore助教确认为Screen Studio。\n- OpenRouter： ray遇到连接问题（Moore助教建议检查VPN）。\n- 调试与问题排查：\n- 小排老师强调掌握排查问题的方法比获得单个答案更重要。\n- 善用AI提问： 鼓励学员遇到问题先尝试与AI沟通（如小陈老师让AI解释“轮询”概念）。\n- 陈旭 (群1, 19:32:05)： 分享了刘小排老师的文章《如何提高做产品的成功率？》。\n- Moore 助教 (群1, 19:34:05)： 分享了Lovable官方视频“如何在8分钟内使用 lovable 修复糟糕的网站”。\n【常见问题与挑战】\n- Node.js环境： 判官遇到本地Node服务自动停止或被损坏的问题。\n- 接码平台与账号安全： 使用接码平台注册账号（如OpenRouter）时，号码的有效性和后续验证问题。\n【社群动态与官方指导】\n【待关注问题】\n- 0基础学员支持： 针对编程和英语基础薄弱的学员，如何更好地理",
+          "source": null
+        }
+      ]
+    },
+    "风险提醒": {
+      "raw": "",
+      "parsed": []
+    }
+  },
+  "rawContent": "\n# AI日报 - 2025年5月29日\n\n## 今日要点\n\n1. **前端原型工具深度对比：Lovable vs V0.dev vs Bolt.new**\n   - Lovable支持React+Vite和Next.js技术栈，获得学员好评\n   - V0.dev因免费额度和速度优势受到青睐，生成体验优于Bolt\n   - Bolt.new在对比中逐渐被边缘化\n\n2. **API密钥安全管理成为热点**\n   - .env.local文件配置和.gitignore的正确使用是关键\n   - 避免API Key泄露到GitHub的最佳实践受到重点关注\n   - 多位助教分享了安全配置方法和提示词\n\n3. **Cursor高级用法探索与问题解决**\n   - MCP插件配置引起关注，可扩展Cursor请求次数\n   - Rules配置更新（.cursorrules已过时）\n   - AI代码修改的幻觉问题需要用户判断力\n\n## 热门话题\n\n### 工具链组合优化\n学员们探索Lovable/V0原型生成 + Cursor精细开发的工作流，讨论技术栈迁移（React+Vite转Next.js）的实践方案。璇子成功使用Claude 4完成技术栈迁移，为社群提供了实践案例。\n\n### API服务商选择与配置\n- **DeepSeek API**: 用于朋友圈文案生成等场景\n- **OpenRouter**: 部分用户遇到连接问题，建议检查VPN\n- **Replicate.com**: 模型版本ID配置问题得到解答\n- **V0 API**: 在Cursor中调用遇到验证和额度问题\n\n## 工具情报\n\n### 开发工具动态\n\n**Lovable**\n- 默认React+Vite技术栈，但可指定Next.js\n- 学员许则开发\"Fable Spinner Tales\"儿童定制童话网站\n- Moore助教分享8分钟修复糟糕网站的演示视频\n- 来源：社群实践分享\n\n**V0.dev**\n- 免费额度充足，生成速度快\n- 学员蒙奇用其生成\"Emotion Balloon\"原型\n- 在社群对比中获得好评，体验优于Bolt\n- 来源：多位学员使用反馈\n\n**Cursor优化工具**\n- Review-Gate项目可扩展Cursor请求次数\n- interactive-feedback-mcp可将单次调用扩展为3-5次\n- 来源：袁气森林、银河星游分享\n\n### 实用资源\n\n**Screen Studio**\n- 小排老师使用的录屏软件\n- 适合制作高质量演示视频\n- 来源：Moore助教确认\n\n## 实战干货\n\n### API密钥安全管理最佳实践\n**核心方法：**\n- 使用.env.local文件存储敏感信息\n- 正确配置.gitignore避免提交到GitHub\n- 区分本地开发和生产环境的配置\n\n**实施要点：**\n- 前端项目中谨慎处理API Key暴露风险\n- Cursor中使用专门的隐藏API提示词\n- 不同部署环境采用对应的安全策略\n\n**来源：** 七天假、Moore助教、小明助教等多人讨论\n\n### 前端调试方法论\n**二分法/逐步回退法：**\n- 通过逐步回退代码找到问题根源\n- 适用于复杂功能出错的定位\n- 结合AI提问提高排查效率\n\n**建议工作流：**\n1. 先用ask模式配合免费模型理解问题\n2. 再用agent模式执行具体修改\n3. 避免AI盲目修改导致新问题\n\n**来源：** 金子。、Moore助教、Peyton等学员经验分享\n\n## 行业动态\n\n### 学员项目展示亮点\n本日共有20+个项目分享，涵盖：\n- **AI内容生成**: 朋友圈文案生成器、童话故事定制\n- **实用工具**: 实时工资计算器、选择恐惧症转盘\n- **情感分析**: 聊天记录情感分析、哄哄小助手\n- **创意应用**: AI海报生成、穿搭推荐系统\n\n### 技术栈趋势\n- Next.js需求增长，学员积极从Vite迁移\n- API调用实时更新方案：Webhook、SSE、WebSocket受关注\n- Supabase作为后端服务获得更多应用\n\n## 问答精选\n\n**Q1: Cursor与GitHub账户邮箱不一致怎么办？**\nA: 核心是Git配置问题。通过git config --global user.email设置正确邮箱，或在项目中单独配置。重点是理解Git提交流程，建议学习\"发版一纸通\"。\n\n**Q2: 如何安全地在前端项目中使用API Key？**\nA: 使用.env.local文件存储，配置.gitignore忽略，区分开发和生产环境。前端项目中避免直接暴露，考虑通过后端代理调用。\n\n**Q3: Lovable项目如何迁移到Next.js？**\nA: Lovable默认React+Vite，但可在创建时指定Next.js。对于已有项目，需要调整文件结构、路由配置和构建方式，建议使用AI辅助迁移。"
+}

@@ -1,0 +1,83 @@
+{
+  "date": "2025-05-28",
+  "title": "AI编程学习日报",
+  "description": "【群聊概览】 今日两个群组的讨论依旧活跃，学员们积极分享项目实践、交流工具使用心得，并深入探讨了API选择与部署、账号与支付等关键问题。项目分享方面，除了延续性的“吵架包赢”类应用，还涌现了如“韩式色彩测试”、“哄老婆神器”、“梦境解析”、“AI音乐制作”、“自媒体账号定位”等更多元化的创意。技术讨论重点包括V0.dev的易用性与免费额度、Lovable的UI效果与付费模式、Cursor在API配...",
+  "sections": {
+    "今日热点 TOP 3": {
+      "raw": "【高价值信息梳理】",
+      "parsed": [
+        {
+          "title": "要点1",
+          "content": "【高价值信息梳理】",
+          "source": null
+        }
+      ]
+    },
+    "工具动态": {
+      "raw": "【群聊概览】 今日两个群组的讨论依旧活跃，学员们积极分享项目实践、交流工具使用心得，并深入探讨了API选择与部署、账号与支付等关键问题。项目分享方面，除了延续性的“吵架包赢”类应用，还涌现了如“韩式色彩测试”、“哄老婆神器”、“梦境解析”、“AI音乐制作”、“自媒体账号定位”等更多元化的创意。技术讨论重点包括V0.dev的易用性与免费额度、Lovable的UI效果与付费模式、Cursor在API配置和代码调试中的应用、以及API（如DeepSeek、Gemini、OpenRouter、Replicate、火山引擎、微软Azure）的选择与成本优化。值得注意的是，社群内掀起了一阵Lovart.ai邀请码的分享热潮，体现了学员们对新工具的探索热情。\n- 工具选择与使用心得：\n- 原型/前端生成：\n- Stitch： location同学分享了Figma MCP + Stitch导出HTML，再用Cursor完美复制网页的技巧视频。\n- AI编程/辅助：\n- Cursor：\n- API配置： 有学员反馈Cursor自动配置了不相关的API（如Qwen3-32B）。讨论了如何正确配置API Key（如OpenRouter的Base URL），强调.env.local文件的使用及安全性。\n- 代码调试与修改： 学员分享了使用Cursor修改从Bolt/Lovable下载的代码的经验。亿豪同学分享了通过让Cursor在页面上显示错误日志来快速定位和修复部署后BUG的实用技巧。\n- 翻译插件： 推荐使用“沉浸式翻译”插件。\n- API选择与调用：\n- 模型选择与成本：\n- DeepSeek V3： 有学员反映通过硅基流动调用时速度较慢。\n- Gemini API： 被认为是速度和性价比的选择。讨论了在Replicate上不易找到Gemini 2 API，建议去OpenRouter或Google AI Studio调用。\n- OpenRouter： 学员讨论了其API Key在Cursor中的配置，以及免费额度（如Gemini每日0.1美元）耗尽问题。\n- Replicate： 讨论了其API使用方式，助教Moore指出其网站有清晰的API文档和示例。学员反馈其某些模型调用费用较高。\n- Azure配音API： 不晚同学推荐微软Azure的语音API，新用户有免费额度。\n- ElevenLabs API： 被用于TTS功能。\n- api.v3.cm： location同学分享用于AI歌曲生成，但价格较贵。\n- API Key管理与安全：\n- .env.local： 再次强调将API Key存储在此文件，并将其加入.gitignore，避免上传至GitHub。\n- Cursor中操作： 不应在Cursor的聊天框中直接粘贴API Key，应手动编辑.env.local文件。\n- API输出： 讨论了如何控制大模型输出格式（如JSON模式、提示词约束）以避免冗余对话。\n- API“AI味”： 学员反映AI生成文案有“AI味”，助教建议通过优化提示词、设定角色、参考AI写作航海材料或在生财有术搜索相关解决方案。\n- 浏览器在线录屏： droidHZ同学制作并分享了此工具。\n- MVP与迭代： 鼓励先用原型工具快速搭建MVP，再用Cursor等工具精细打磨。\n- 问题解决： 遇到问题时，先尝试本地构建（npm run build）检查错误，利用Cursor的调试能力，或将错误日志完整提供给AI分析。亿豪同学的“错误日志弹窗显示”技巧值得借鉴。\n- location (群2, 01:39:25)： 分享了Figma MCP + Stitch + Cursor复制网页的技巧视频。\n- YJC (群2, 03:09:08 & 03:09:10)： B站Git快速入门视频 (https://www.bilibili.com/video/BV1i44y1e7hv/) 及配套PDF。\n- 星吟 (群2, 22:13:33)： 分享了调用Gemini和ElevenLabs API的操作步骤飞书文档 (https://gwlxqear42r.feishu.cn/wiki/VQM8wPSLDi4o8CkJfvlc7DHYnSe)。\n- location (群2, 22:49:23)： AI歌曲生成API平台 (https://api.v3.cm/panel) 及邀请链接。\n- 巴黎城下的小铁匠 (群1, 23:27:29)： Lovart.ai与Flowith.io邀请码共享池 (https://www.invitationcode.xyz/)。\n- 大白心想事成 (群1, 15:28:00s)： 火山引擎免费API及控制台链接 (https://console.volcengine.com/ark/region:ark+cn-beijing/openManagement)。\n- 阿漫 (群2, 15:22:02)： AI开发工具导航站 (https://www.aidevnest.com)。\n- 屋顶的风筝 (群2, 15:34:03)： 工具导航站 (https://shiptools.space/)。\n- 安宇轩｜进阶版~ (群1, 20:40:26)： 通过MCP为Cursor增加请求次数的GitHub链接 (https://github.com/noopstudios/interactive-feedback-mcp)。\n- 书虫 (群2, 19:24:11)： 其API聚合平台 (ismaque.org)。\n- Lovart.ai邀请码： 由刘小排老师发起，众多学员（shine_forever, 大白心想事成, droidHZ, 朱一博, 由来由去, 林志鹏, 果潇洒, cxm, Moore助教, Agent所罗门, 舒未读, Gallifrey Peng, MG, 点妈, Max, Sonia, 十方, 金龙, 星途, 巴黎城下的小铁匠, 7天假, wwwddd, HP, 小林老师, 安宇轩｜进阶版~, 浩然呐, hly, 陌上花开, 🦄阿 耀🌾, 北京群晓生物, GavinHawk, 强(liqiang409414)）接力分享。\n- 创意工具与应用：\n- YJC (群2): 时间进度应用 (https://timeleft-lake.vercel.app/)\n- 🧸 Chubby㋡ (群2): 韩式色彩测试 (https://v0-korean-color-test.vercel.app/)\n- Chipen Yip (群2): 怼人表情包生成 (https://v0--omega-tan-93.vercel.app/) - 使用即梦API\n- 后起之秀 (群2): 吵架包赢（按对象区分）(https://winning-words-weaver.lovable.app/)\n- 船长 (群1): 给孩子取名 (https://www.qimingbao.space/)\n- 姜磊 (群1): 生肖运势与饰品推荐 (https://zodiac-fortune-kappa.vercel.app/)\n- 萧炎 (群1): 聊天对话风格转换 (https://v0-chat-alchemist-design.vercel.app/ 或 https://www.xiaoyan.chat)\n- 梦飞扬-Milena (群1): 00后聊天记录解读 (https://preview--love-radar-decode.lovable.app/)\n- 左右 (群1): 挨骂专用 (https://fantastic-torte-7cab00.netlify.app)\n- 叫我果果（潇洒版）(群1): 职场“读空气”参谋 (https://sumi.my/)\n- 无常 (群1): Communicate to Win (吵架包赢改版) (https://02communicate2win.vercel.app/)\n- 金龙 (群1): (提及制作视频压缩工具，未分享链接)\n- 百里登风 (群2): 哄哄小助手 (https://v0-next-js-project-ten-iota.vercel.app/)\n- API相关：\n- API Key安全：如何在Cursor等工具中安全配置，避免直接在聊天框中暴露。\n- 模型选择：DeepSeek API速度慢，如何选择合适的TTS、图像生成、音乐生成等特定任务的API。\n- 调用问题：API请求报错，如OpenAI地址错误，依赖包问题。\n- 工具使用：\n- Cursor： API Key配置，与AI沟通修改UI不清晰，文件路径中文名可能导致问题，无法找到.env.local文件（需手动在根目录创建或检查路径）。\n- Dia浏览器： 语言设置（无中文选项），部分网站打不开。\n- Stitch： 访问异常（Sorry, Stitch is unavailable）。\n- 微信开发者工具： 云函数创建和部署失败。\n- 账号与支付：\n- ChatGPT Plus/Cursor等订阅： 信用卡支付被拒（野卡也可能失败，与网络线路有关），支付宝支付问题。\n- Namecheap域名： 验证邮件接收延迟。\n- Replicate账号： 国内Master卡绑定失败。\n- 其他：\n- 知识星球作业上传： 视频文件过大导致上传失败（建议压缩视频）。\n- 微信聊天记录导出： 学员在寻找Mac和Windows上可靠的导出工具。\n- 工具选型讨论： 学员们持续比较V0.dev, Lovable, Bolt等工具，V0.dev因其稳定性和Vercel的集成性受到青睐。小排老师认为长远看V0因与NextJS同源更合适。\n- API使用与安全： 助教多次强调API Key的安全存放方式（.env.local及.gitignore）。\n- 资源共享文化： Lovart.ai邀请码的大量分享成为当日亮点，体现了社群的互助和探索精神。多位学员分享了自己整理的工具导航站。\n- API Key管理与安全： 仍是新手的核心痛点，需要持续强调和具体指导。\n- 工具选择与成本： V0、Lovable等工具的付费与免费额度平衡，以及API调用成本的考量。",
+      "parsed": [
+        {
+          "type": "topic",
+          "title": "工具更新",
+          "items": [
+            "【群聊概览】 今日两个群组的讨论依旧活跃，学员们积极分享项目实践、交流工具使用心得，并深入探讨了API选择与部署、账号与支付等关键问题。项目分享方面，除了延续性的“吵架包赢”类应用，还涌现了如“韩式色彩测试”、“哄老婆神器”、“梦境解析”、“AI音乐制作”、“自媒体账号定位”等更多元化的创意。技术讨论重点包括V0.dev的易用性与免费额度、Lovable的UI效果与付费模式、Cursor在API配置和代码调试中的应用、以及API（如DeepSeek、Gemini、OpenRouter、Replicate、火山引擎、微软Azure）的选择与成本优化。值得注意的是，社群内掀起了一阵Lovart.ai邀请码的分享热潮，体现了学员们对新工具的探索热情。",
+            "- 工具选择与使用心得：",
+            "- 原型/前端生成：",
+            "- Stitch： location同学分享了Figma MCP + Stitch导出HTML，再用Cursor完美复制网页的技巧视频。",
+            "- AI编程/辅助："
+          ],
+          "source": null
+        }
+      ]
+    },
+    "实战经验": {
+      "raw": "- V0.dev： 受到学员好评，认为其比Bolt和Lovable更好用，错误少，免费额度（$5）相对充足。讨论了其部署的网站在国内访问需VPN或绑定自定义域名的问题。可以直接在V0中通过右上角“Deploy”按钮连接Vercel进行部署。\n- Same.new： 有学员使用其制作项目。\n- 规则(Rules)： 讨论了User Rules（全局生效）与Project Rules（单个项目生效）的区别。\n- Dia浏览器：\n- 部署与域名：\n- Vercel：\n- 部署： V0.dev可一键部署至Vercel。讨论了GitHub代码更新后Vercel自动部署的触发机制（Webhook或在Vercel项目设置中断开重连GitHub仓库），以及vercel.json的配置问题。有学员遇到每日部署次数限制（100次）。\n- Cloudflare Pages： 有学员遇到与Vercel部署同一套代码时出错的问题。\n- Namecheap： 十方同学分享了购买域名时搜索优惠码的技巧。\n- 域名解析与托管： Eliot同学分享了使用Cloudflare进行域名解析并配合Vercel部署的详细步骤。\n- 录屏软件：\n- Screen Studio： 可能是小排老师视频中使用的录屏软件。\n- 学习与开发流程建议：\n- 代码理解： 小排老师强调，AI辅助编程时代，能看懂AI生成的代码至关重要，这是走得更远的基础。\n【学员项目进展与分享】\n- 吴辉（Michael Wu）(群2): 项目 (https://same-u2ew7ncbms0-latest.netlify.app/)\n- 吴必得 (群2): 碎片学习小卡片 (https://flashlearn-cards-flow.lovable.app/)\n- 智昊｜回家吃饭 (群2): 哄老婆神器 (https://datingking.vercel.app/)\n- 小妖 (群1): 中文起名 (www.chinesename.help)\n- Peyton (群2): 健康生活提醒 (番茄时钟、喝水、运动) (https://bloom-and-breathe-hub.lovable.app/)\n- 刘帅 (群2): 云看日落 (全球摄像头直播) (https://resplendent-gaufre-ef0b8f.netlify.app/)\n- 大白心想事成 (群1): 吵架包赢 (https://v0-wechat-fight-generator-mu.vercel.app/)\n- 梅丽玲 (群1): 数字认知儿童小游戏 (https://v0-everyday-count-adventure.vercel.app/)\n- Wendy (群1): 吵架包赢 (https://retort-rebellion-web-main-git-main-davids-projects-61330583.vercel.app)\n- 星星cium (群1): 吵架包赢 (https://v0-deep-seek-v3-chat-app.vercel.app/)\n- 夕远 (群1): 吵架包赢 (https://arguwin.vercel.app/)\n- 何慢慢 (群1): 工资计算器 (https://illustrious-scone-cdc878.netlify.app/)\n- Lola (群2): AI儿童科普问答机器人 (https://zubi-explores-lab.lovable.app/)\n- 小耳朵 (群2): 名人帮你吵架 (https://same-0kp48vggwl9-latest.netlify.app/)\n- droidHZ (群1): 浏览器在线录屏 (https://simple-screen-capture-now.lovable.app/)\n- 陈旭 (群1): AI招投标生成助手 (https://zhaotoubiao111.vercel.app/)\n- 啊愈 (群2): 甜言蜜语 (https://sweet-talk-three.vercel.app/)\n- 茅十八 (群1): 旅行穿搭建议 (https://wanderlust-wardrobe-advisor.lovable.app/)\n- LLL（晚10点睡）(群2): 健身饮食搭配 (https://fitness-food-flow.lovable.app/)\n- kingy123 (群1): 声音克隆 (https://www.voiceclone.art/) - Supabase后端\n- 舒未读 (群1): AI报错信息图片分析 (https://www.aiqalite.site/) - Firebase后端\n- 部署与环境：\n- Vercel： 部署失败（依赖包问题、GitHub同步问题、vercel.json配置冲突），环境变量配置，自定义域名绑定，每日部署次数限制。\n- Cloudflare Pages： 部署失败。\n- GitHub： 大文件（如.next目录、视频）上传限制，.gitignore的正确使用，代码回退冲突。\n- 本地运行与线上部署差异： 本地正常，线上报错。\n- V0.dev/Lovable/Bolt： Bolt依然被认为不稳定，V0.dev和Lovable各有优劣，学员在免费额度和付费选择间权衡。Lovable导出代码（Vite）与Next.js项目整合问题。\n- 许可证问题： xfq159提醒关注开源项目代码许可证（MIT vs AGPL）。\n【社群动态与官方指导】\n- 学习方法与心态： 鼓励学员“Learning by doing”，遇到问题积极提问和利用AI解决。小排老师强调理解代码的重要性，并鼓励学员日拱一卒。\n- 部署排错能力： Vercel等平台部署失败后的排错对新手挑战较大，亿豪同学的错误日志显示方法提供了良好思路。",
+      "parsed": [
+        {
+          "title": "要点1",
+          "content": "- V0.dev： 受到学员好评，认为其比Bolt和Lovable更好用，错误少，免费额度（$5）相对充足。讨论了其部署的网站在国内访问需VPN或绑定自定义域名的问题。可以直接在V0中通过右上角“Deploy”按钮连接Vercel进行部署。\n- Same.new： 有学员使用其制作项目。\n- 规则(Rules)： 讨论了User Rules（全局生效）与Project Rules（单个项目生效）的区别。\n- Dia浏览器：\n- 部署与域名：\n- Vercel：\n- 部署： V0.dev可一键部署至Vercel。讨论了GitHub代码更新后Vercel自动部署的触发机制（Webhook或在Vercel项目设置中断开重连GitHub仓库），以及vercel.json的配置问题。有学员遇到每日部署次数限制（100次）。\n- Cloudflare Pages： 有学员遇到与Vercel部署同一套代码时出错的问题。\n- Namecheap： 十方同学分享了购买域名时搜索优惠码的技巧。\n- 域名解析与托管： Eliot同学分享了使用Cloudflare进行域名解析并配合Vercel部署的详细步骤。\n- 录屏软件：\n- Screen Studio： 可能是小排老师视频中使用的录屏软件。\n- 学习与开发流程建议：\n- 代码理解： 小排老师强调，AI辅助编程时代，能看懂AI生成的代码至关重要，这是走得更远的基础。\n【学员项目进展与分享】\n- 吴辉（Michael Wu）(群2): 项目 (https://same-u2ew7ncbms0-latest.netlify.app/)\n- 吴必得 (群2): 碎片学习小卡片 (https://flashlearn-cards-flow.lovable.app/)\n- 智昊｜回家吃饭 (群2): 哄老婆神器 (https://datingking.vercel.app/)\n- 小妖 (群1): 中文起名 (www.chinesename.help)\n- Peyton (群2): 健康生活提醒 (番茄时钟、喝水、运动) (https://bloom-and-breathe-hub.lovable.app/)\n- 刘帅 (群2): 云看日落 (全球摄像头直播) (https://resplendent-gaufre-ef0b8f.netlify.app/)\n- 大白心想事成 (群1): 吵架包赢 (https://v0-wechat-fight-generator-mu.vercel.app/)\n- 梅丽玲 (群1): 数字认知儿童小游戏 (https://v0-everyday-count-adventure.vercel.app/)\n- Wendy (群1): 吵架包赢 (https://retort-rebellion-web-main-git-main-davids-projects-61330583.vercel.app)\n- 星星cium (群1): 吵架包赢 (https://v0-deep-seek-v3-chat-app.vercel.app/)\n- 夕远 (群1): 吵架包赢 (https://arguwin.vercel.app/)\n- 何慢慢 (群1): 工资计算器 (https://illustrious-scone-cdc878.netlify.app/)\n- Lola (群2): AI儿童科普问答机器人 (https://zubi-explores-lab.lovable.app/)\n- 小耳朵 (群2): 名人帮你吵架 (https://same-0kp48vggwl9-latest.netlify.app/)\n- droidHZ (群1): 浏览器在线录屏 (https://simple-screen-capture-now.lovable.app/)\n- 陈旭 (群1): AI招投标生成助手 (https://zhaotoubiao111.vercel.app/)\n- 啊愈 (群2): 甜言蜜语 (https://sweet-talk-three.vercel.app/)\n- 茅十八 (群1): 旅行穿搭建议 (https://wanderlust-wardrobe-advisor.lovable.app/)\n- LLL（晚10点睡）(群2): 健身饮食搭配 (https://fitness-food-flow.lovable.app/)\n- kingy123 (群1): 声音克隆 (https://www.voiceclone.art/) - Supabase后端\n- 舒未读 (群1): AI报错信息图片分析 (https://www.aiqalite.site/) - Firebase后端\n- 部署与环境：\n- Vercel： 部署失败（依赖包问题、GitHub同步问题、vercel.json配置冲突），环境变量配置，自定义域名绑定，每日部署次数限制。\n- Cloudflare Pages： 部署失败。\n- GitHub： 大文件（如.next目录、视频）上传限制，.gitignore的正确使用，代码回退冲突。\n- 本地运行与线上部署差异： 本地正常，线上报错。\n- V0.dev/Lovable/Bolt： Bolt依然被认为不稳定，V0.dev和Lovable各有优劣，学员在免费额度和付费选择间权衡。Lovable导出代码（Vite）与Next.js项目整合问题。\n- 许可证问题： xfq159提醒关注开源项目代码许可证（MIT vs AGPL）。\n【社群动态与官方指导】\n- 学习方法与心态： 鼓励学员“Learning by doing”，遇到问题积极提问和利用AI解决。小排老师强调理解代码的重要性，并鼓励学员日拱一卒。\n- 部署排错能力： Vercel等平台部署失败后的排错对新手挑战较大，亿豪同学的错误日志显示方法提供了良好思路。",
+          "source": null
+        }
+      ]
+    },
+    "行业情报": {
+      "raw": "",
+      "parsed": []
+    },
+    "实用资源": {
+      "raw": "- Git使用： YJC同学分享了B站的Git入门教程和PDF。\n- 文档阅读： Moore助教建议学员花时间精读V0官方文档。\n- 重要资源分享：\n- Moore 助教 (群2, 17:27:05)： Vercel V0官方文档 (https://vercel.com/docs/v0)。\n- Eliot (群2): 催婚应对神器 (截图分享，无链接)\n- location (群2): AI生成歌曲 (https://song-smith-ai.vercel.app/)\n- NewBoy (群2): 吵架包赢 (https://win-any-argument.netlify.app/)\n- T H (群2): AI引导生成方案计划 (https://www.tpilolab.com/)\n- 正林 (群2): DreamWeaver AI - 梦境编织与解析器 (https://dreamweaver-ai-ofr6.vercel.app/)\n- 巴黎城下的小铁匠 (群1): Lovart.ai/Flowith.io邀请码池 (https://www.invitationcode.xyz/)",
+      "parsed": [
+        {
+          "title": "要点1",
+          "content": "- Git使用： YJC同学分享了B站的Git入门教程和PDF。\n- 文档阅读： Moore助教建议学员花时间精读V0官方文档。\n- 重要资源分享：\n- Moore 助教 (群2, 17:27:05)： Vercel V0官方文档 (https://vercel.com/docs/v0)。\n- Eliot (群2): 催婚应对神器 (截图分享，无链接)\n- location (群2): AI生成歌曲 (https://song-smith-ai.vercel.app/)\n- NewBoy (群2): 吵架包赢 (https://win-any-argument.netlify.app/)\n- T H (群2): AI引导生成方案计划 (https://www.tpilolab.com/)\n- 正林 (群2): DreamWeaver AI - 梦境编织与解析器 (https://dreamweaver-ai-ofr6.vercel.app/)\n- 巴黎城下的小铁匠 (群1): Lovart.ai/Flowith.io邀请码池 (https://www.invitationcode.xyz/)",
+          "source": null
+        }
+      ]
+    },
+    "价格情报站": {
+      "raw": "- Lovable： UI效果依然受肯定。学员反馈其免费额度（据称一天5次请求）较少，修复Bug消耗快。付费模式（如Lenny's Newsletter兑换码，现已涨价，每月需额外支付5美元）被讨论。\n- Bolt： 仍有学员反馈其报错多，不如V0稳定，部分学员在Bolt上遇到编译失败后转向Lovable或V0。\n- 火山引擎（Volcano Engine）： 大白心想事成同学分享其提供DeepSeek和豆包（含UI优化模型）的免费额度，用多少送多少。\n- oCamPortable： 天青色等烟雨同学分享的免费无广告录屏软件。\n- 天青色等烟雨 (群2, 06:23:47)： 免费录屏软件oCamPortable.zip。\n- Neo (群1, 12:07:31)： 推荐Edge Canary作为Windows上Dia浏览器的平替。\n- Yolanda.W (群2): 在线免费音乐制作 (BGM+编曲) (https://yourbgm.vercel.app/)\n- 极客信条 (群2): 随手记 (订阅管理+记账) (https://celadon-palmier-f0a41a.netlify.app/)\n- 李澹归 (群2): 文生图Demo (https://instant-image-sketch.lovable.app/)\n- 吕鑫 (群2): 拉伸方案推荐 (https://stretch-smart-suggest.lovable.app/)\n- 阿信 (群2): 自媒体账号定位 (https://www.oneclickprofile.com/)\n- 费用与额度：OpenRouter等平台免费额度使用限制，Replicate扣费机制。",
+      "parsed": [
+        {
+          "title": "要点1",
+          "content": "- Lovable： UI效果依然受肯定。学员反馈其免费额度（据称一天5次请求）较少，修复Bug消耗快。付费模式（如Lenny's Newsletter兑换码，现已涨价，每月需额外支付5美元）被讨论。\n- Bolt： 仍有学员反馈其报错多，不如V0稳定，部分学员在Bolt上遇到编译失败后转向Lovable或V0。\n- 火山引擎（Volcano Engine）： 大白心想事成同学分享其提供DeepSeek和豆包（含UI优化模型）的免费额度，用多少送多少。\n- oCamPortable： 天青色等烟雨同学分享的免费无广告录屏软件。\n- 天青色等烟雨 (群2, 06:23:47)： 免费录屏软件oCamPortable.zip。\n- Neo (群1, 12:07:31)： 推荐Edge Canary作为Windows上Dia浏览器的平替。\n- Yolanda.W (群2): 在线免费音乐制作 (BGM+编曲) (https://yourbgm.vercel.app/)\n- 极客信条 (群2): 随手记 (订阅管理+记账) (https://celadon-palmier-f0a41a.netlify.app/)\n- 李澹归 (群2): 文生图Demo (https://instant-image-sketch.lovable.app/)\n- 吕鑫 (群2): 拉伸方案推荐 (https://stretch-smart-suggest.lovable.app/)\n- 阿信 (群2): 自媒体账号定位 (https://www.oneclickprofile.com/)\n- 费用与额度：OpenRouter等平台免费额度使用限制，Replicate扣费机制。",
+          "source": null
+        }
+      ]
+    },
+    "热门问答": {
+      "raw": "- 问题： 有学员反馈部分网站打不开。\n- Edge Canary： Neo同学推荐作为Windows上Dia的平替，功能体验佳，甚至支持共享屏幕。\n- QQ浏览器： 体验不佳被部分学员提及。\n- 豆包AI浏览器： Shine分享，小排老师认为尚有不足，但未来可期。\n- 域名： Vercel默认域名国内访问问题依旧，绑定自定义域名是解决方案。\n- 朱一博 (群1): 拖延症解决助手 (https://www.librogarden.com/)\n【常见问题与挑战】\n- 盗版课程声明： 小排老师针对咸鱼盗版课程问题做出回应，表示正在处理，并强调正版学习的价值。\n- StarterKit： 小明助教继续跟进已申请学员的下载和使用。\n【待关注问题】",
+      "parsed": [
+        {
+          "question": "今日讨论要点",
+          "answer": "- 问题： 有学员反馈部分网站打不开。\n- Edge Canary： Neo同学推荐作为Windows上Dia的平替，功能体验佳，甚至支持共享屏幕。\n- QQ浏览器： 体验不佳被部分学员提及。\n- 豆包AI浏览器： Shine分享，小排老师认为尚有不足，但未来可期。\n- 域名： Vercel默认域名国内访问问题依旧，绑定自定义域名是解决方案。\n- 朱一博 (群1): 拖延症解决助手 (https://www.librogarden.com/)\n【常见问题与挑战】\n- 盗版课程声明： 小排老师针对咸鱼盗版课程问题做出回应，表示正在处理，并强调正版学习的价值。\n- StarterKit： 小明助教继续跟进已申请学员的下载和使用。\n【待关注问题】",
+          "source": null
+        }
+      ]
+    },
+    "风险提醒": {
+      "raw": "",
+      "parsed": []
+    }
+  },
+  "rawContent": "\n## 今日要点\n\n- **V0.dev崛起成主流**：因错误少、稳定性好、免费额度充足超越Bolt和Lovable成为首选\n- **API安全配置重要性**：.env.local文件管理和Cursor配置问题成为重点讨论话题\n- **社群共享文化升华**：Lovart.ai邀请码大规模分享体现了社群互助和探索精神\n\n## 热门话题\n\n### V0.dev全面超越竞品\n- **稳定性优势**：学员普遍反馈V0比Bolt和Lovable错误更少，使用体验更佳\n- **免费额度充足**：$5免费额度相对充足，满足初学者需求\n- **一键部署**：可直接通过右上角\"Deploy\"按钮连接Vercel进行部署\n\n### Lovart.ai邀请码共享盛况\n- **全民分享**：由刘小排老师发起，近30位学员接力分享邀请码\n- **工具探索热情**：体现了学员对新工具的积极探索和社群互助精神\n- **资源整合**：巴黎城下的小铁匠建立邀请码共享池（invitationcode.xyz）\n\n## 工具情报\n\n### 新兴平台推荐\n- **Edge Canary**：Neo推荐作为Windows上Dia浏览器的平替，支持共享屏幕（来源：Neo同学推荐）\n- **豆包AI浏览器**：Shine分享，小排老师认为尚有不足但未来可期\n- **火山引擎API**：大白心想事成分享提供DeepSeek和豆包免费额度，用多少送多少\n\n### 录屏工具推荐\n- **Screen Studio**：可能是小排老师视频中使用的录屏软件\n- **oCamPortable**：天青色等烟雨推荐的免费无广告录屏软件\n- **浏览器在线录屏**：droidHZ同学制作的在线工具\n\n## 实战干货\n\n### API Key安全管理最佳实践\n1. **存储位置**：将API Key存储在.env.local文件中\n2. **安全防护**：将.env.local加入.gitignore避免上传至GitHub\n3. **配置方法**：不应在Cursor聊天框直接粘贴API Key，应手动编辑文件\n4. **Cursor配置**：讨论OpenRouter的Base URL等正确配置方法\n\n### 部署问题解决方案\n- **错误日志显示**：亿豪同学分享通过让Cursor在页面上显示错误日志快速定位BUG的技巧\n- **本地构建检查**：遇到问题先尝试npm run build检查错误\n- **Vercel自动部署**：讨论Webhook或断开重连GitHub仓库的触发机制\n\n## 行业动态\n\n### AI生成内容优化讨论\n- **\"AI味\"问题**：学员反映AI生成文案有\"AI味\"\n- **优化建议**：通过优化提示词、设定角色、参考AI写作航海材料来改善\n- **输出格式控制**：讨论JSON模式、提示词约束避免冗余对话\n\n### 学习方法论升级\n- **代码理解重要性**：小排老师强调看懂AI生成代码是走得更远的基础\n- **MVP迭代理念**：鼓励先用原型工具快速搭建MVP，再用Cursor精细打磨\n- **问题解决流程**：遇到问题先本地构建检查，利用Cursor调试，或提供完整错误日志给AI分析\n\n## 问答精选\n\n**Q：为什么现在推荐V0.dev而不是Bolt？**\nA：V0.dev比Bolt和Lovable错误更少，稳定性好，免费额度（$5）相对充足。可以直接一键部署到Vercel，整体使用体验更佳。长远看V0因与NextJS同源更合适。\n\n**Q：如何正确在Cursor中配置API Key？**\nA：不应在Cursor聊天框中直接粘贴API Key，应手动编辑.env.local文件。需要注意OpenRouter等平台的Base URL配置，并确保将.env.local加入.gitignore避免上传到GitHub。\n\n**Q：部署后出现错误如何快速定位问题？**\nA：可以先尝试本地构建（npm run build）检查错误，利用Cursor的调试能力，或者像亿豪同学那样让Cursor在页面上显示错误日志来快速定位和修复BUG。将完整错误日志提供给AI分析也很有效。"
+}

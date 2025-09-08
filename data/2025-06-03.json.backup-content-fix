@@ -1,0 +1,53 @@
+{
+  "date": "2025-06-03",
+  "dayOfWeek": "周二",
+  "title": "AI日报 - 2025-06-03",
+  "description": "今日（6月3日）AI编程交流群的讨论核心聚焦于项目迭代、高级工具应用、API选择与集成，以及非常关键的开发安全与SOP规范。学员们不仅积极展示了更为成熟和复杂的项目，如AI RPG游戏、漫画思维导图、...",
+  "sections": {
+    "今日热点 TOP 3": {
+      "raw": "今日（6月3日）AI编程交流群的讨论核心聚焦于项目迭代、高级工具应用、API选择与集成，以及非常关键的开发安全与SOP规范。学员们不仅积极展示了更为成熟和复杂的项目，如AI RPG游戏、漫画思维导图、AI形象助手等，还深入探讨了Cursor在实际操作中的风险（如GavinHawk遇到的C盘文件误删事件）与提效技巧（MCP插件、Rules配置）。围绕支付功能集成（Creem.io与StarterKit）、数据库（Supabase）配置、Git版本控制策略及Vercel部署优化等议题，学员们分享了大量宝贵的实战经验、避坑指南和实用脚本/工具。资源总结的重点在于可直接应用的教程、工具、代码片段和问题解决SOP。\n【高价值信息梳理】\n- 工具选择与使用心得（及相关资源）：\n  - AI编程/辅助：\n    - Cursor：\n      - 安全与风险防范 (重要资源)： GavinHawk分享了因Cursor执行删除命令时，路径解析问题（疑为VSCode settings.json中变量路径与实际执行路径混淆）导致C盘个人文件夹被误删的严重事件。 \n        - 解决方案与建议： Moore助教建议Windows用户项目不要放在C盘，应创建独立项目文件夹；青竹建议关闭命令自动执行；良辰美和八两强调了Git备份的重要性；GavinHawk总结了教训：逐条Accept修改、谨慎执行删除、定时备份。\n        - 数据恢复工具： MG分享了Disk Drill（截图暗示）可用于恢复误删文件。\n      - MCP (Multi-turn Coherent Prompting) 插件提效：\n        - 配置指南： 前行（群1）分享的“更新版Cursor MCP配置完整指南(1).pdf”及GitHub链接 (https://github.com/noopstudios/interactive-feedback-mcp) 持续作为重要资源。\n        - 另一选择： Chipen Yip（群2）昨日分享的 mcp-feedback-enhanced GitHub (https://github.com/Minidoracat/mcp-feedback-enhanced) 仍有参考价值。\n      - 模型选择与计费： Moore助教（群1）再次强调Claude 4 (0.5x版可用1000次) 和免费的Gemini-Flash-2.5 (ask模式) 的组合策略以平衡效果与成本。\n      - Cursor Rules与项目管理： 讨论了通过User Rules和Project Rules（或.md文件@AI）来规范AI行为，提高代码质量和可维护性。Kyro（群2）分享了他的.cursorrules配置内容。\n    - ClickVibe 网页元素抓取插件 (by 大铭🌱)：\n      - 更新与演示： 大铭🌱（群1）分享了其自研Chrome插件的v0.2.5版本（.zip文件），并提供了两个演示视频：1. 修改现有项目文案；2. 从Lovable页面进行“深度拷贝”复刻UI到Cursor。他还分享了与学员东淼关于此插件复制网页元素需求的讨论记录。\n    - GitHub Desktop：\n      - 汉化资源： 新一（群2）昨日分享的GitHub Desktop汉化版链接 (https://github.com/cngege/GitHubDesktop2Chinese/releases/) 仍为重要资源。\n    - Folo App / RSS阅读器： 张热烈啊（群1）分享Folo App截图，用于追踪特定博主或信息源更新。\n  - 原型工具：\n    - Lovable/V0.dev： 叫我果果（群1）的Lovable原型（Vite+React）迁移至Next.js过程中遇到API调用问题，引发了关于技术栈选择和迁移成本的讨论。\n  - 云存储：\n    - Cloudflare R2： 刘小排（昨日资源）推荐。\n  - 账号与支付：\n    - Shipany.ai： Seekload（群1）反馈使用优惠码\"SCAI\"需切换到中文下单界面，并点选自定义折扣码才能成功。\n    - Yeka.ai： AIQ_广州（昨日资源）分享了邀请链接。\n    - Lovart.ai设计工具邀请码： （昨日资源，群内持续分享）。\n  - 其他工具：\n    - Disk Drill（数据恢复）： MG（群2）通过截图间接推荐，用于恢复GavinHawk误删的文件。\n    - QQ évaluation版（Windows录屏）： 判官（群1）分享Ctrl+Alt+R快捷键启动录屏。\n- API选择与调用（及相关资源）：\n  - API Key 安全性 (.env.local) (核心资源)：\n    - 问题： 红鲤鱼与绿鲤鱼与驴（群1）等学员仍对如何在Cursor中配合.env.local正确调用API存在疑问。sharge（群1）昨日分享的Windows下.env.local文件需UTF-8编码的经验被再次提及。\n    - 标准实践： 我也不知道叫啥好（群1）和夕远（群2）等提供了关于Git中.gitignore配置、Vercel环境变量配置的建议。\n  - TTS API：\n    - 选择与讨论： 银河星游（群2）对比了阿里云、抖音Seed、Minimax、ElevenLabs的中文TTS效果，小排老师认为Seed不错。\n    - 开源方案： Evan（群2）昨日分享的Chatterbox-TTS-Extended GitHub (https://github.com/petermg/Chatterbox-TTS-Extended) 仍有参考价值。\n    - Deepinfra.com： 不晚（群2）推荐其提供廉价TTS服务。\n  - 图像生成API：\n    - Flux系列 (Replicate/Fal.ai)： 良辰美、Moore助教（群2）推荐，Flux Kontext Pro用于精细编辑。乐天（群1）测试了其一致性。\n    - GPT-image-1： 何慢慢（群1）用于漫画思维导图。\n    - 即梦 API： （昨日资源）。\n  - Coze平台API： 新一（群2）咨询调用方法，Es muss sein建议询问Coze官方助手。\n  - 视频理解 API (Google Gemini)： Moore助教（昨日资源）分享的官方文档 (https://ai.google.dev/gemini-api/docs/video-understanding?hl=zh-cn)。\n- 部署与域名（及相关资源）：\n  - Vercel部署：\n    - 环境变量： API Key等敏感信息需在Vercel项目设置中配置环境变量。\n    - Git工作流与自动部署： Rand0mWalk（Max mode，群1）分享了其规范的Git分支策略 (main, dev/feature分支) 与Vercel自动部署 (production, preview",
+      "parsed": [
+        {
+          "title": "今日要闻",
+          "content": "今日（6月3日）AI编程交流群的讨论核心聚焦于项目迭代、高级工具应用、API选择与集成，以及非常关键的开发安全与SOP规范。学员们不仅积极展示了更为成熟和复杂的项目，如AI RPG游戏、漫画思维导图、AI形象助手等，还深入探讨了Cursor在实际操作中的风险（如GavinHawk遇到的C盘文件误删事件）与提效技巧（MCP插件、Rules配置）。围绕支付功能集成（Creem.io与StarterKit）、数据库（Supabase）配置、Git版本控制策略及Vercel部署优化等议题，学员们分享了大量宝贵的实战经验、避坑指南和实用脚本/工具。资源总结的重点在于可直接应用的教程、工具、代码片段和问题解决SOP。\n【高价值信息梳理】\n- 工具选择与使用心得（及相关资源）：\n  - AI编程/辅助：\n    - Cursor：\n      - 安全与风险防范 (重要资源)： GavinHawk分享了因Cursor执行删除命令时，路径解析问题（疑为VSCode settings.json中变量路径与实际执行路径混淆）导致C盘个人文件夹被误删的严重事件。 \n        - 解决方案与建议： Moore助教建议Windows用户项目不要放在C盘，应创建独立项目文件夹；青竹建议关闭命令自动执行；良辰美和八两强调了Git备份的重要性；GavinHawk总结了教训：逐条Accept修改、谨慎执行删除、定时备份。\n        - 数据恢复工具： MG分享了Disk Drill（截图暗示）可用于恢复误删文件。\n      - MCP (Multi-turn Coherent Prompting) 插件提效：\n        - 配置指南： 前行（群1）分享的“更新版Cursor MCP配置完整指南(1).pdf”及GitHub链接 (https://github.com/noopstudios/interactive-feedback-mcp) 持续作为重要资源。\n        - 另一选择： Chipen Yip（群2）昨日分享的 mcp-feedback-enhanced GitHub (https://github.com/Minidoracat/mcp-feedback-enhanced) 仍有参考价值。\n      - 模型选择与计费： Moore助教（群1）再次强调Claude 4 (0.5x版可用1000次) 和免费的Gemini-Flash-2.5 (ask模式) 的组合策略以平衡效果与成本。\n      - Cursor Rules与项目管理： 讨论了通过User Rules和Project Rules（或.md文件@AI）来规范AI行为，提高代码质量和可维护性。Kyro（群2）分享了他的.cursorrules配置内容。\n    - ClickVibe 网页元素抓取插件 (by 大铭🌱)：\n      - 更新与演示： 大铭🌱（群1）分享了其自研Chrome插件的v0.2.5版本（.zip文件），并提供了两个演示视频：1. 修改现有项目文案；2. 从Lovable页面进行“深度拷贝”复刻UI到Cursor。他还分享了与学员东淼关于此插件复制网页元素需求的讨论记录。\n    - GitHub Desktop：\n      - 汉化资源： 新一（群2）昨日分享的GitHub Desktop汉化版链接 (https://github.com/cngege/GitHubDesktop2Chinese/releases/) 仍为重要资源。\n    - Folo App / RSS阅读器： 张热烈啊（群1）分享Folo App截图，用于追踪特定博主或信息源更新。\n  - 原型工具：\n    - Lovable/V0.dev： 叫我果果（群1）的Lovable原型（Vite+React）迁移至Next.js过程中遇到API调用问题，引发了关于技术栈选择和迁移成本的讨论。\n  - 云存储：\n    - Cloudflare R2： 刘小排（昨日资源）推荐。\n  - 账号与支付：\n    - Shipany.ai： Seekload（群1）反馈使用优惠码\"SCAI\"需切换到中文下单界面，并点选自定义折扣码才能成功。\n    - Yeka.ai： AIQ_广州（昨日资源）分享了邀请链接。\n    - Lovart.ai设计工具邀请码： （昨日资源，群内持续分享）。\n  - 其他工具：\n    - Disk Drill（数据恢复）： MG（群2）通过截图间接推荐，用于恢复GavinHawk误删的文件。\n    - QQ évaluation版（Windows录屏）： 判官（群1）分享Ctrl+Alt+R快捷键启动录屏。\n- API选择与调用",
+          "source": null
+        }
+      ]
+    },
+    "工具动态": {
+      "raw": "\n  - AI编程/辅助：\n    - Cursor：\n      - 安全与风险防范 (重要资源)： GavinHawk分享了因Cursor执行删除命令时，路径解析问题（疑为VSCode settings.json中变量路径与实际执行路径混淆）导致C盘个人文件夹被误删的严重事件。 \n        - 解决方案与建议： Moore助教建议Windows用户项目不要放在C盘，应创建独立项目文件夹；青竹建议关闭命令自动执行；良辰美和八两强调了Git备份的重要性；GavinHawk总结了教训：逐条Accept修改、谨慎执行删除、定时备份。\n        - 数据恢复工具： MG分享了Disk Drill（截图暗示）可用于恢复误删文件。\n      - MCP (Multi-turn Coherent Prompting) 插件提效：\n        - 配置指南： 前行（群1）分享的“更新版Cursor MCP配置完整指南(1).pdf”及GitHub链接 (https://github.com/noopstudios/interactive-feedback-mcp) 持续作为重要资源。\n        - 另一选择： Chipen Yip（群2）昨日分享的 mcp-feedback-enhanced GitHub (https://github.com/Minidoracat/mcp-feedback-enhanced) 仍有参考价值。\n      - 模型选择与计费： Moore助教（群1）再次强调Claude 4 (0.5x版可用1000次) 和免费的Gemini-Flash-2.5 (ask模式) 的组合策略以平衡效果与成本。\n      - Cursor Rules与项目管理： 讨论了通过User Rules和Project Rules（或.md文件@AI）来规范AI行为，提高代码质量和可维护性。Kyro（群2）分享了他的.cursorrules配置内容。\n    - ClickVibe 网页元素抓取插件 (by 大铭🌱)：\n      - 更新与演示： 大铭🌱（群1）分享了其自研Chrome插件的v0.2.5版本（.zip文件），并提供了两个演示视频：1. 修改现有项目文案；2. 从Lovable页面进行“深度拷贝”复刻UI到Cursor。他还分享了",
+      "parsed": [
+        {
+          "type": "topic",
+          "title": "工具更新",
+          "items": [],
+          "source": null
+        }
+      ]
+    },
+    "实战经验": {
+      "raw": "",
+      "parsed": []
+    },
+    "行业情报": {
+      "raw": "",
+      "parsed": []
+    },
+    "实用资源": {
+      "raw": "",
+      "parsed": []
+    },
+    "价格情报站": {
+      "raw": "",
+      "parsed": []
+    },
+    "热门问答": {
+      "raw": "",
+      "parsed": []
+    },
+    "风险提醒": {
+      "raw": "",
+      "parsed": []
+    }
+  }
+}

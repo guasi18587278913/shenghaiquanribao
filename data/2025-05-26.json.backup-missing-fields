@@ -1,0 +1,77 @@
+{
+  "date": "2025-05-26",
+  "title": "AI编程学习日报",
+  "description": "【群聊概览】\n今日两个群组讨论热烈，学员们积极分享项目进展、探讨技术难题、交流工具使用心得。项目分享方面，“吵架包赢”类应用依然是热门，同时涌现了许多其他创意应用，如AI鼓励师、垃圾分类助手、社恐助手、PUA反击助手、儿童游戏、乃至人生/职业规划工具等。技术讨论聚焦于API选择与调用（特别是多API组合、速度优化）、前端框架选择与部署（Vercel、Netlify、Bolt、V0、Lovable的...",
+  "sections": {
+    "今日热点 TOP 3": {
+      "raw": "【群聊概览】\n【高价值信息梳理】",
+      "parsed": [
+        {
+          "title": "要点1",
+          "content": "【群聊概览】\n【高价值信息梳理】",
+          "source": null
+        }
+      ]
+    },
+    "工具动态": {
+      "raw": "今日两个群组讨论热烈，学员们积极分享项目进展、探讨技术难题、交流工具使用心得。项目分享方面，“吵架包赢”类应用依然是热门，同时涌现了许多其他创意应用，如AI鼓励师、垃圾分类助手、社恐助手、PUA反击助手、儿童游戏、乃至人生/职业规划工具等。技术讨论聚焦于API选择与调用（特别是多API组合、速度优化）、前端框架选择与部署（Vercel、Netlify、Bolt、V0、Lovable的对比与踩坑）、以及Cursor和Dia等AI辅助编程工具的使用技巧与问题。社群互助氛围浓厚，大量成员自发组织同城交流群，后经官方引导，明确线上交流以官方群为主，同城群用于线下联谊。\n- 工具选择与使用心得：\n- 原型/前端生成：\n- V0/Lovable vs. Bolt： 普遍反馈V0和Lovable在生成和修复BUG方面体验优于Bolt。Bolt常出现部署失败、API调用问题（如中文字符导致header问题）、白屏等。Lovable被赞“一键到底”，对新手友好。\n- Same.new： 李江同学反馈其在API调用方面一次成型，体验稳定。\n- Stitch： 被提及用于UI优化，效果好，但生成速度可能较慢。\n- UI风格： 建议先用Bolt/Lovable/V0搭建框架和统一风格，再用Cursor细化，直接用Cursor从零开始对新手挑战较大，难以保证UI统一美观。\n- AI编程/辅助：\n- Cursor：\n- 模型选择： 编程选Claude 4.0/3.7。3.7版本在UI审美调整上依然有优势。O3模型用于对话推理。\n- Max模式： 消耗请求次数快，需谨慎使用或设置消费上限。有学员分享了通过MCP（Figma MCP）抵扣快速请求次数的技巧。\n- 问题： Claude 4有时会“过度修改”代码；连接失败问题常见，尝试切换网络节点、直连或重启项目。\n- Rules功能： 可用于规范AI行为，详见手册内功篇。\n- Dia浏览器：\n- 翻译功能： 自带翻译（右键，需在设置中将语言设为中文），也可安装Chrome商店的沉浸式翻译等插件。\n- 登录/使用： 可能需要特定节点（如美国）或全局VPN。\n- QQ浏览器Agent： 获得学员好评，功能惊艳。\n- API选择与调用：\n- 速度优化：\n- 模型选择： Gemini Flash、GPT-4.1速度较快。DeepSeek V3相对较慢。\n- 服务商： OpenRouter被多次推荐，支持模型多、支付相对方便。书虫同学的“麻雀API”也提供测试额度。火山引擎的DeepSeek速度较快。硅基流动的推理速度反馈不快。\n- 输出方式： 流式输出（Streaming）适用于长内容，可改善感知速度。\n- 加载动效： 在请求时加入进度条或前端动效，改善用户等待体验。\n- 多API调用： 式钦同学的“反PUA助手”项目通过将判断程度和生成回答拆分为两次API调用，成功解决了单次调用超时的问题，为复杂应用提供了思路。\n- API Key管理： 使用.env.local文件存储API Key，并将其加入.gitignore以避免上传到GitHub。\n- 成本： API调用按量付费，类似水电费。OpenRouter上DeepSeek V3免费版调用有学员反馈结果重复。\n- 项目迭代： 先用Bolt/V0/Lovable等工具生成原型，再下载代码到本地，使用Cursor进行细化和功能完善。\n- 扎实推进： 糖刃同学花一个下午学习从Bolt导出文件用Cursor修改，并配置开发环境，这种扎实的学习节奏受到助教肯定。\n- 星吟： 饼干关于Cursor使用技巧的知识星球文章 (群2, 12:53)\nhttps://wx.zsxq.com/topic/5125411415154154\n- location： Figma MCP + stitch导出HTML源代码，让Cursor完美复制网页的技巧 (群2, 23:02)\nhttps://mcp.so/server/Figma-Context-MCP/GLips?tab=content\n- 创意工具与应用：\n- 车 (群1): Zhenhuan app (https://zhenhuan-u75o.vercel.app/)\n- 冲破奇迹 (群1): 垃圾分类网站 (https://waste-sorter-pi.vercel.app/)\n- Martion (群1): 喷子模拟器 (https://meek-malabi-fba544.netlify.app/) - 支持语音输入。\n- 乐天 (群1): Gay英文测试 (https://wordtrick.vercel.app/)，后优化至 (https://www.wordtrick.net/)\n- 井然 (群1): 聊天记录总结网站 (https://xiaofeng.ink/)，AI导航站 (https://ai-xiaofeng.it.com/)\n- Gallifrey Peng (群1): AI鼓励师 (https://encourager.withai.top/)\n- 大橙子 (群1): “实时工资计算器” (https://darling-piroshki-af4eec.netlify.app/)\n- 舒未读 (群1): Q&amp;A站点 (https://qa-community.netlify.app/) - 已接入数据库。\n- 梅丽玲 (群1): 儿童认识数字游戏 (https://count-and-play-friends.lovable.app/)\n- 博子 (群1): 社恐助手 (https://remarkable-babka-dafa4e.netlify.app/)\n- 武晓亮 (群1): 实时工资生成器 (https://lovable.dev/projects/33fa15bb-9859-42aa-8ed0-cff523991204)\n- HP (群1): 同城群二维码上传网站 (https://v0-wechat-qr-code-site.vercel.app/)\n- 浮生 (群1): 同城群二维码管理站 (https://v0-idea-to-business-clone.vercel.app/)\n- 愚洽 (群1): 每日正能量金句 (Bolt: https://prismatic-manatee-35438b.netlify.app/ Lovable: https://uplifting-verse-daily.lovable.app/)\n- GavinHawk (群1): 极简同城群二维码站 (https://transcendent-gaufre-82cc39.netlify.app/)\n- 叫我果果 (群1): 工资计算器 (https://v0-real-time-salary-calculator-lemon.vercel.app/)\n- 飞 (群1): 宇宙灵感签 (https://cosmic-inspiration-draw-lots.netlify.app/) - UI获赞。\n- ray (群1): 微信聊天AI助手 (https://wechat-whisper-ai-helper.lovable.app/)\n- 国际范～ (群1): 心理咨询网站 (https://v0-deepseek-chat-api-psi.vercel.app/)\n- 大地 (群1): Macbook购买建议 (https://v0-macbook-purchase-guide.vercel.app/) - 创意获赞。\n- 阿布 (群1): 检讨书生成器 (https://lively-nougat-3291a8.netlify.app/)\n- 前行 (群1): 文本转信息图 (https://texttoinfographic.online/)\n- echo (群1): 牛马语气转换器 (https://v0--nu-wheat.vercel.app/)\n- LR (群1): 职业发展规划 (https://jovial-chimera-3f50a3.netlify.app/)\n- 白泽 (群1): 摸鱼网站 (https://v0-next-js-project-nine-rosy.vercel.app/)\n- Eva (群1): 感恩日记网站 (https://v0-next-js-gratitude-website.vercel.app/)\n- 式钦 (群1): 反PUA助手 (https://storied-pasca-103482.netlify.app/) - 高度评价，多API调用解决超时问题。\n- 李宁 (群1): 聊天表达优化 (https://wechat-ai-conversations-master.lovable.app/)\n- 星辰@轮回 (群1): 多角色智能聊天集合站 (https://www.character-tools.com/)\n- 钟林芯 (群1): 儿童笑话生成器 (https://giggle-genie-rho.vercel.app/)\n- 井然 (群1): 夸夸我鼓励温暖话 (https://kuakuawo-seven.vercel.app/)\n- 顾希希 (群1): 百度搜索引擎关键词拓展 (https://seo-keyword-harvester.lovable.app/)\n- 银河星游 (群1): 安慰女朋友 (https://her-mind.vercel.app/)\n- 若水坤 (群1): 密码生成器 (https://v0-password-generator-redesign.vercel.app/)\n- 橙 (群2): \"Heart Talk\" - 基于《关键对话》 (https://heart-talk.vercel.app/)\n- 黑帽子 (群2): 日语学习网站 (https://jp.cuanxue.com/)，拍照识别食物卡路里APP (审核中)\n- 李江 (群2): AI产品创意生成器 (https://ai-idea-generator-two.vercel.app/) - 获好评，思路受关注。\n- 华仔 (群2): 英语日常情景对话 (https://english-buds-talk-time.lovable.app/)\n- 宇 (群2): 健身计划制定 (https://fitplannerplus.vercel.app/)\n- 江坤 (群2): “今天吃什么”复刻 (https://v0-next-js-website-clone-seven.vercel.app/)\n- 轩辕 (群2): 撩妹/撩哥神器 (https://v0-love-chat-website.vercel.app/)\n- Viola (群2): 小基数女性薄肌训练规划 (https://thin-frame-planner.lovable.app/) - UI获赞。\n- 自由人生体验家 (群2): 人生设计仪表盘 (https://v0-life-dashboard-design.vercel.app/)\n- 强 (群2): 雄辩表达网站 (https://v0-next-js-project-azure-tau.vercel.app/)，暑假某一天做什么 (https://v0-deep-seek-project.vercel.app/)\n- 枝妍 (群2): 克服刷短视频上瘾工具 (https://digital-detox-mvp.vercel.app/)\n- ZhuangXX (群2): \"SASS Master Pro\" (吵架包赢复刻，增加风格和多轮对话) (https://sass-master-pro.lovable.app/)\n- 李子翰 (群2): 心情调解站 (https://v0-fv5mzag07-darians-projects-5d72f7fe.vercel.app/)\n- API相关：\n- 调用失败、返回结果不符合预期、速度慢。\n- 多API如何组合与调试。\n- 免费API额度耗尽或表现不佳（如结果重复）。\n- Replicate上寻找特定模型API版本号。\n- Bolt部署失败，或部署后API调用异常。\n- 工具使用：\n- Cursor连接失败、模型响应慢、Claude 4“过度修改”代码。\n- Dia浏览器登录、翻译设置、插件安装。\n- Bolt/V0/Lovable等原型工具的bug与限制。\n- Stitch生成慢或登录后无法使用。\n- 账号与支付：\n- GPT Plus等会员充值信用卡被拒（与IP、账单地址有关）。\n- Edu邮箱获取与Dia邀请。\n- Claude账号被封。\n- 其他：\n- 星球作业图片/视频上传失败。\n- 新手对于API选择、多API组合的实践仍有较多疑问。\n- 部分学员在环境配置、代码调试方面遇到障碍，AI辅助编程工具的使用熟练度有待提高。\n希望这份总结能帮助大家更好地回顾和学习！",
+      "parsed": [
+        {
+          "type": "topic",
+          "title": "工具更新",
+          "items": [
+            "今日两个群组讨论热烈，学员们积极分享项目进展、探讨技术难题、交流工具使用心得。项目分享方面，“吵架包赢”类应用依然是热门，同时涌现了许多其他创意应用，如AI鼓励师、垃圾分类助手、社恐助手、PUA反击助手、儿童游戏、乃至人生/职业规划工具等。技术讨论聚焦于API选择与调用（特别是多API组合、速度优化）、前端框架选择与部署（Vercel、Netlify、Bolt、V0、Lovable的对比与踩坑）、以及Cursor和Dia等AI辅助编程工具的使用技巧与问题。社群互助氛围浓厚，大量成员自发组织同城交流群，后经官方引导，明确线上交流以官方群为主，同城群用于线下联谊。",
+            "- 工具选择与使用心得：",
+            "- 原型/前端生成：",
+            "- V0/Lovable vs. Bolt： 普遍反馈V0和Lovable在生成和修复BUG方面体验优于Bolt。Bolt常出现部署失败、API调用问题（如中文字符导致header问题）、白屏等。Lovable被赞“一键到底”，对新手友好。",
+            "- Same.new： 李江同学反馈其在API调用方面一次成型，体验稳定。"
+          ],
+          "source": null
+        }
+      ]
+    },
+    "实战经验": {
+      "raw": "- 部署与域名：\n- Netlify： 作为Vercel的替代方案被提及，部分项目使用Netlify部署可直接访问。\n- Cloudflare： 对Next.js支持尚不完善，新手部署可能遇到较多问题。\n- 宝塔面板： 有学员尝试部署报错502，可能与Nginx配置或前后端分离复杂度有关。\n- 学习与开发流程建议：\n【学员项目进展与分享】\n- 部署与环境：\n- Vercel部署后UI错乱（通常为CSS路径或项目结构问题）。\n- Vercel生成的域名国内访问需VPN。\n- Vercel账户注册/邮件回复延迟。\n- 本地开发环境配置（Node.js, Next.js）。",
+      "parsed": [
+        {
+          "title": "要点1",
+          "content": "- 部署与域名：\n- Netlify： 作为Vercel的替代方案被提及，部分项目使用Netlify部署可直接访问。\n- Cloudflare： 对Next.js支持尚不完善，新手部署可能遇到较多问题。\n- 宝塔面板： 有学员尝试部署报错502，可能与Nginx配置或前后端分离复杂度有关。\n- 学习与开发流程建议：\n【学员项目进展与分享】\n- 部署与环境：\n- Vercel部署后UI错乱（通常为CSS路径或项目结构问题）。\n- Vercel生成的域名国内访问需VPN。\n- Vercel账户注册/邮件回复延迟。\n- 本地开发环境配置（Node.js, Next.js）。",
+          "source": null
+        }
+      ]
+    },
+    "行业情报": {
+      "raw": "",
+      "parsed": []
+    },
+    "实用资源": {
+      "raw": "- 重要资源分享：\n- 书虫： 免费微软账号及改密教程 (群1, 17:06)\n官网账号密码\n暂时无法在飞书文档外展示此内容\n- 浮生： fal.ai $50信用额度 (https://www.google.com/search?q=%E9%80%9A%E8%BF%87aiengineerpack.com，需老Github号) (群1, 23:25)\n- 武晓亮： Bolt vs V0 vs Lovable 对比文章 (群1 ZSXQ链接, 09:41)\nhttps://articles.zsxq.com/id_3v7i3ps3cr9h.html\n- GitHub账号被flag导致第三方应用授权失败。\n【社群动态与官方指导】\n- 同城群热潮： 大量学员自发组织各地同城微信群，用于线下交流。\n- 官方引导： 刘小排老师与运营团队（Okada 欢欢）明确指示，线上技术交流和答疑主要在官方群进行，以保证信息密度和助教覆盖。同城群可用于线下聚会和非正式交流。学员后续将微信昵称后缀加上地区，方便辨识。\n- 学习节奏： 助教和老师鼓励学员按照自己的节奏扎实学习，不必因他人进度快而焦虑。\n- 作业提交： 提醒学员按时在知识星球提交作业，并收集用户反馈。",
+      "parsed": [
+        {
+          "title": "要点1",
+          "content": "- 重要资源分享：\n- 书虫： 免费微软账号及改密教程 (群1, 17:06)\n官网账号密码\n暂时无法在飞书文档外展示此内容\n- 浮生： fal.ai $50信用额度 (https://www.google.com/search?q=%E9%80%9A%E8%BF%87aiengineerpack.com，需老Github号) (群1, 23:25)\n- 武晓亮： Bolt vs V0 vs Lovable 对比文章 (群1 ZSXQ链接, 09:41)\nhttps://articles.zsxq.com/id_3v7i3ps3cr9h.html\n- GitHub账号被flag导致第三方应用授权失败。\n【社群动态与官方指导】\n- 同城群热潮： 大量学员自发组织各地同城微信群，用于线下交流。\n- 官方引导： 刘小排老师与运营团队（Okada 欢欢）明确指示，线上技术交流和答疑主要在官方群进行，以保证信息密度和助教覆盖。同城群可用于线下聚会和非正式交流。学员后续将微信昵称后缀加上地区，方便辨识。\n- 学习节奏： 助教和老师鼓励学员按照自己的节奏扎实学习，不必因他人进度快而焦虑。\n- 作业提交： 提醒学员按时在知识星球提交作业，并收集用户反馈。",
+          "source": null
+        }
+      ]
+    },
+    "价格情报站": {
+      "raw": "",
+      "parsed": []
+    },
+    "热门问答": {
+      "raw": "- Vercel： Next.js官方平台，对Next.js支持最好，新手友好。但生成的.vercel.app域名国内访问需VPN。绑定自定义域名可解决国内访问问题。\n- 刘小排老师建议： 先泛读手册，整体了解大概，再精读。遇到问题先尝试自己解决或与AI讨论。\n【常见问题与挑战】\n【待关注问题】\n- 部分学员对Vercel域名需VPN访问感到困扰，自定义域名是解决方案。",
+      "parsed": [
+        {
+          "question": "今日讨论要点",
+          "answer": "- Vercel： Next.js官方平台，对Next.js支持最好，新手友好。但生成的.vercel.app域名国内访问需VPN。绑定自定义域名可解决国内访问问题。\n- 刘小排老师建议： 先泛读手册，整体了解大概，再精读。遇到问题先尝试自己解决或与AI讨论。\n【常见问题与挑战】\n【待关注问题】\n- 部分学员对Vercel域名需VPN访问感到困扰，自定义域名是解决方案。",
+          "source": null
+        }
+      ]
+    },
+    "风险提醒": {
+      "raw": "",
+      "parsed": []
+    }
+  },
+  "rawContent": "\n## 今日要点\n\n- **社群组织模式优化**：官方明确线上技术交流主要在官方群，同城群用于线下联谊\n- **项目创意多元化**：从AI鼓励师到反PUA助手，学员项目覆盖社交、娱乐、工作多个领域\n- **技术栈选择清晰**：V0.dev和Lovable继续受好评，API组合调用成为解决复杂问题的新思路\n\n## 热门话题\n\n### 社群管理新模式\n- **官方引导明确**：刘小排老师与运营团队指示线上技术交流主要在官方群进行\n- **同城群定位**：用于线下聚会和非正式交流，学员后续在昵称后缀加上地区标识\n- **学习效率考量**：保证信息密度和助教覆盖，避免技术问题分散到多个群组\n\n### 多API组合调用探索\n- **实际案例**：式钦同学的\"反PUA助手\"通过将判断程度和回答生成拆分为两次API调用成功解决超时问题\n- **技术思路**：为复杂应用提供了新的解决方案，避免单次调用的局限性\n- **性能优化**：通过合理拆分API调用提升用户体验\n\n## 工具情报\n\n### 前端开发平台对比\n- **Vercel优势**：作为Next.js官方平台，对Next.js支持最好，新手友好\n- **访问限制解决**：.vercel.app域名国内需VPN，绑定自定义域名可解决\n- **Netlify替代**：部分项目可直接访问，作为Vercel的备选方案\n\n### AI辅助工具使用技巧\n- **QQ浏览器Agent**：获得学员好评，功能表现惊艳\n- **Dia浏览器翻译**：自带翻译功能（右键，需设置语言为中文），也可安装沉浸式翻译插件\n- **Figma MCP技巧**：结合stitch导出HTML源代码，让Cursor完美复制网页设计\n\n## 实战干货\n\n### API速度优化策略\n1. **模型选择**：Gemini Flash、GPT-4.1速度较快，DeepSeek V3相对较慢\n2. **服务商对比**：OpenRouter支持模型多、火山引擎DeepSeek速度快、硅基流动推理速度一般\n3. **输出优化**：流式输出适用于长内容，可改善感知速度\n4. **用户体验**：在请求时加入进度条或前端动效改善等待体验\n\n### 部署平台选择指南\n- **Next.js项目**：首选Vercel，官方支持最佳\n- **通用项目**：Netlify作为替代，某些项目可直接访问\n- **避免平台**：Cloudflare对Next.js支持尚不完善，新手易遇问题\n- **自建部署**：宝塔面板等需考虑Nginx配置复杂度\n\n## 行业动态\n\n### 学习方法论讨论\n- **扎实推进理念**：糖刃同学花整个下午学习Bolt到Cursor的完整流程受到肯定\n- **渐进式学习**：刘小排老师建议先泛读手册了解大概，再精读具体章节\n- **问题解决顺序**：先尝试自己解决或与AI讨论，再寻求人工帮助\n\n### 免费资源分享热潮\n- **微软账号**：书虫分享免费微软账号及改密教程\n- **fal.ai额度**：浮生分享$50信用额度获取方法（需老Github号）\n- **Cursor技巧**：星吟分享饼干关于Cursor使用的知识星球文章\n\n## 问答精选\n\n**Q：为什么选择V0.dev而不是Bolt？**\nA：V0.dev在生成和修复BUG方面体验优于Bolt。Bolt常出现部署失败、API调用问题（如中文字符导致header问题）、白屏等。V0.dev稳定性更好，特别适合截图生成UI功能。\n\n**Q：如何实现多API调用来解决复杂问题？**\nA：可以将复杂任务拆分为多个步骤，每步调用不同API。例如反PUA助手项目将判断程度和生成回答分为两次调用，既避免了超时问题，又提高了处理效果。\n\n**Q：Vercel部署的域名国内无法访问怎么办？**\nA：.vercel.app域名国内访问需要VPN。最好的解决方案是绑定自定义域名，这样可以正常访问。也可以考虑使用Netlify等替代平台部署。"
+}

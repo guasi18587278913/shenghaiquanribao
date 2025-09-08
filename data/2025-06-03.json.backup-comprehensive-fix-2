@@ -1,0 +1,354 @@
+{
+  "date": "2025-06-03",
+  "dayOfWeek": "周一",
+  "title": "AI日报",
+  "summary": "Cursor误删文件事件敲响安全警钟，MCP插件应用深化，项目迭代进入新阶段",
+  "highlights": [
+    "Cursor误删C盘文件引发安全反思",
+    "ClickVibe插件提供深度UI复刻演示",
+    "Git分支策略与Vercel自动部署成为讨论焦点"
+  ],
+  "sections": {
+    "今日热点 TOP 3": {
+      "raw": "场景：建立安全的AI编程工作流程\n**方法**：采用\"隔离-备份-审查\"三重保障：1）项目文件与系统文件隔离；2）建立多层备份机制；3）人工审查关键操作。\n\n**结果**：在保持AI编程效率的同时，将安全风险降到最低。\n\n**Q：使用Cursor开发时如何避免误删文件？**\n\nA：**多重防护最重要。** 1）项目不要放在C盘；2）关闭命令自动执行；3）逐条审查AI的修改建议；4）建立定时备份机制。如果不幸发生误删，立即停止使用硬盘并使用Disk Drill等工具恢复。\n\n**Q：ClickVibe插件的UI复刻效果如何？值得学习吗？**\n\nA：**效果显著且值得深入学习。** 插件提供了完整的工作流程演示，特别是从Lovable等平台深度复制UI的功能。配合Cursor使用可以大幅提升UI开发效率，是值得掌握的技能。\n\n**Q：个人项目需要建立Git分支管理吗？**\n\nA：**强烈建议建立。** 规范的分支策略不仅能提升项目管理水平，还能配合Vercel等平台实现自动化部署。main/dev/feature分支结构简单有效，值得在个人项目中实践。",
+      "parsed": [
+        {
+          "type": "paragraph",
+          "text": "**方法**：采用\"隔离-备份-审查\"三重保障：1）项目文件与系统文件隔离；2）建立多层备份机制；3）人工审查关键操作。",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**结果**：在保持AI编程效率的同时，将安全风险降到最低。",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**Q：使用Cursor开发时如何避免误删文件？**",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "A：**多重防护最重要。** 1）项目不要放在C盘；2）关闭命令自动执行；3）逐条审查AI的修改建议；4）建立定时备份机制。如果不幸发生误删，立即停止使用硬盘并使用Disk Drill等工具恢复。",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**Q：ClickVibe插件的UI复刻效果如何？值得学习吗？**",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "A：**效果显著且值得深入学习。** 插件提供了完整的工作流程演示，特别是从Lovable等平台深度复制UI的功能。配合Cursor使用可以大幅提升UI开发效率，是值得掌握的技能。",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**Q：个人项目需要建立Git分支管理吗？**",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "A：**强烈建议建立。** 规范的分支策略不仅能提升项目管理水平，还能配合Vercel等平台实现自动化部署。main/dev/feature分支结构简单有效，值得在个人项目中实践。",
+          "source": null
+        }
+      ]
+    },
+    "工具动态": {
+      "raw": "新发现\n- **Disk Drill**：专业数据恢复工具，可恢复误删文件\n- **QQ录屏版**：Windows下Ctrl+Alt+R快捷键启动录屏\n- **Folo App**：RSS阅读器，用于追踪特定博主更新\n- **Deepinfra.com**：提供廉价TTS服务的平台\n\n开发工具安全\n- **AI编程风险**：误删文件事件提醒开发者注意AI工具的潜在风险\n- **安全意识提升**：社群开始重视AI辅助开发的安全规范\n- **工具改进需求**：对AI编程工具的安全功能提出更高要求",
+      "parsed": [
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**Disk Drill**：专业数据恢复工具，可恢复误删文件",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**QQ录屏版**：Windows下Ctrl+Alt+R快捷键启动录屏",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**Folo App**：RSS阅读器，用于追踪特定博主更新",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**Deepinfra.com**：提供廉价TTS服务的平台",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**AI编程风险**：误删文件事件提醒开发者注意AI工具的潜在风险",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**安全意识提升**：社群开始重视AI辅助开发的安全规范",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**工具改进需求**：对AI编程工具的安全功能提出更高要求",
+          "source": null
+        }
+      ]
+    },
+    "实战经验": {
+      "raw": "使用技巧\n- **Cursor Rules配置**：通过.cursorrules文件规范AI行为\n- **MCP插件应用**：详细配置指南配合实际项目使用\n- **API Key管理**：严格遵循.env.local和.gitignore配置",
+      "parsed": [
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**Cursor Rules配置**：通过.cursorrules文件规范AI行为",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**MCP插件应用**：详细配置指南配合实际项目使用",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**API Key管理**：严格遵循.env.local和.gitignore配置",
+          "source": null
+        }
+      ]
+    },
+    "行业情报": {
+      "raw": "**Cursor安全事件引发反思**：GavinHawk遭遇Cursor执行删除命令时误删C盘个人文件夹的严重事件，引发社群对AI编程工具安全性的深度思考。助教团队及时提供了数据恢复方案和安全使用建议。\n\n**MCP插件应用深化**：ClickVibe插件提供了详细的UI复刻演示视频，展示了从Lovable页面进行深度复制到Cursor的完整工作流程，为UI开发提供了新的效率提升路径。\n\n**项目部署规范化**：学员开始采用更规范的Git分支策略配合Vercel多环境部署，形成了production和preview的完整工作流程，项目管理水平显著提升。\\n\\nCursor使用安全事件与防范\n**核心**：GavinHawk遭遇的C盘文件误删事件为社群敲响警钟。事件起因是路径解析问题导致删除命令执行范围超出预期，造成个人文件丢失。\n\n**安全建议**：\n- Windows用户项目不要放在C盘\n- 关闭命令自动执行功能\n- 逐条Accept修改，谨慎执行删除操作\n- 定时Git备份和本地备份\n\n**数据恢复**：推荐使用Disk Drill等专业数据恢复工具\n\nUI复刻工作流程优化\n**核心**：ClickVibe插件提供了两个重要演示：1）修改现有项目文案；2）从Lovable页面深度复制UI到Cursor。这为UI开发提供了半自动化的解决方案。\n\n**工作流程**：\n- 使用ClickVibe抓取目标页面元素\n- 自动生成Cursor适用的提示词\n- 在Cursor中快速实现UI复刻\n\nGit分支管理与自动部署\n**核心**：学员开始采用更专业的Git工作流，包括main/dev/feature分支策略，配合Vercel的production和preview环境实现自动化部署。\n\n**最佳实践**：\n- main分支：生产环境\n- dev分支：开发环境\n- feature分支：功能开发\n- Vercel自动检测分支并部署到对应环境\n\n技术解决\n**场景**：Cursor误删文件的预防与恢复\n\n**解决方案**：\n- 预防：项目存放在非系统盘，关闭自动执行\n- 恢复：使用Disk Drill等数据恢复工具\n- 备份：建立定时Git备份机制\n\n**效果**：最大程度降低数据丢失风险\n\n场景：UI复刻的半自动化实现\n**方法**：使用ClickVibe插件抓取元素，结合Cursor的代码生成能力，建立从设计到代码的快速转换流程。\n\n**结果**：UI开发效率提升5-10倍，同时保持代码质量。\n\n场景：规范化的项目部署流程\n**方法**：建立标准的Git分支策略，配合Vercel多环境自动部署，形成从开发到生产的完整pipeline。\n\n**结果**：项目管理更加规范，部署风险显著降低。\n\n项目管理规范化\n- **分支策略普及**：专业Git工作流成为标准实践\n- **自动化部署**：CI/CD流程在个人项目中得到应用\n- **多环境管理**：开发/测试/生产环境分离成为共识\\n\\n\\n\\n\\n\\n",
+      "parsed": [
+        {
+          "type": "paragraph",
+          "text": "**Cursor安全事件引发反思**：GavinHawk遭遇Cursor执行删除命令时误删C盘个人文件夹的严重事件，引发社群对AI编程工具安全性的深度思考。助教团队及时提供了数据恢复方案和安全使用建议。",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**MCP插件应用深化**：ClickVibe插件提供了详细的UI复刻演示视频，展示了从Lovable页面进行深度复制到Cursor的完整工作流程，为UI开发提供了新的效率提升路径。",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**项目部署规范化**：学员开始采用更规范的Git分支策略配合Vercel多环境部署，形成了production和preview的完整工作流程，项目管理水平显著提升。",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**核心**：GavinHawk遭遇的C盘文件误删事件为社群敲响警钟。事件起因是路径解析问题导致删除命令执行范围超出预期，造成个人文件丢失。",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**安全建议**：",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "Windows用户项目不要放在C盘",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "关闭命令自动执行功能",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "逐条Accept修改，谨慎执行删除操作",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "定时Git备份和本地备份",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**数据恢复**：推荐使用Disk Drill等专业数据恢复工具",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**核心**：ClickVibe插件提供了两个重要演示：1）修改现有项目文案；2）从Lovable页面深度复制UI到Cursor。这为UI开发提供了半自动化的解决方案。",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**工作流程**：",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "使用ClickVibe抓取目标页面元素",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "自动生成Cursor适用的提示词",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "在Cursor中快速实现UI复刻",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**核心**：学员开始采用更专业的Git工作流，包括main/dev/feature分支策略，配合Vercel的production和preview环境实现自动化部署。",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**最佳实践**：",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "main分支：生产环境",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "dev分支：开发环境",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "feature分支：功能开发",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "Vercel自动检测分支并部署到对应环境",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**场景**：Cursor误删文件的预防与恢复",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**解决方案**：",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "预防：项目存放在非系统盘，关闭自动执行",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "恢复：使用Disk Drill等数据恢复工具",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "备份：建立定时Git备份机制",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**效果**：最大程度降低数据丢失风险",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**方法**：使用ClickVibe插件抓取元素，结合Cursor的代码生成能力，建立从设计到代码的快速转换流程。",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**结果**：UI开发效率提升5-10倍，同时保持代码质量。",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**方法**：建立标准的Git分支策略，配合Vercel多环境自动部署，形成从开发到生产的完整pipeline。",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**结果**：项目管理更加规范，部署风险显著降低。",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**分支策略普及**：专业Git工作流成为标准实践",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**自动化部署**：CI/CD流程在个人项目中得到应用",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**多环境管理**：开发/测试/生产环境分离成为共识",
+          "source": null
+        }
+      ]
+    },
+    "实用资源": {
+      "raw": "",
+      "parsed": []
+    },
+    "价格情报站": {
+      "raw": "",
+      "parsed": []
+    },
+    "热门问答": {
+      "raw": "",
+      "parsed": []
+    },
+    "风险提醒": {
+      "raw": "风险类型：工具依赖风险\n影响范围：过度依赖AI工具可能影响基础编程能力\n应对建议：保持传统编程技能的训练，合理使用AI辅助工具",
+      "parsed": [
+        {
+          "type": "text",
+          "text": "风险类型：工具依赖风险",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "影响范围：过度依赖AI工具可能影响基础编程能力",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "应对建议：保持传统编程技能的训练，合理使用AI辅助工具",
+          "source": null
+        }
+      ]
+    }
+  },
+  "source": "原始文档",
+  "originalFile": "2025-06-03.md"
+}

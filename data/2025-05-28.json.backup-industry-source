@@ -1,0 +1,934 @@
+{
+  "date": "2025-05-28",
+  "dayOfWeek": "周三",
+  "title": "AI编程学习日报",
+  "summary": "V0.dev成为新宠，API安全配置与Lovart.ai邀请码共享热潮",
+  "highlights": [
+    "V0.dev崛起成主流：因错误少、稳定性好、免费额度充足超越Bolt和Lovable成为首选",
+    "API安全配置重要性：.env.local文件管理和Cursor配置问题成为重点讨论话题",
+    "社群共享文化升华：Lovart.ai邀请码大规模分享体现了社群互助和探索精神"
+  ],
+  "sections": {
+    "今日热点 TOP 3": {
+      "raw": "AI生成内容优化讨论\n- **\"AI味\"问题**：学员反映AI生成文案有\"AI味\"\n- **优化建议**：通过优化提示词、设定角色、参考AI写作航海材料来改善\n- **输出格式控制**：讨论JSON模式、提示词约束避免冗余对话\n\n**Q：为什么现在推荐V0.dev而不是Bolt？**\nA：V0.dev比Bolt和Lovable错误更少，稳定性好，免费额度（$5）相对充足。可以直接一键部署到Vercel，整体使用体验更佳。长远看V0因与NextJS同源更合适。\n\n**Q：如何正确在Cursor中配置API Key？**\nA：不应在Cursor聊天框中直接粘贴API Key，应手动编辑.env.local文件。需要注意OpenRouter等平台的Base URL配置，并确保将.env.local加入.gitignore避免上传到GitHub。\n\n**Q：部署后出现错误如何快速定位问题？**\nA：可以先尝试本地构建（npm run build）检查错误，利用Cursor的调试能力，或者像亿豪同学那样让Cursor在页面上显示错误日志来快速定位和修复BUG。将完整错误日志提供给AI分析也很有效。",
+      "parsed": [
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**\"AI味\"问题**：学员反映AI生成文案有\"AI味\"",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**优化建议**：通过优化提示词、设定角色、参考AI写作航海材料来改善",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**输出格式控制**：讨论JSON模式、提示词约束避免冗余对话",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**Q：为什么现在推荐V0.dev而不是Bolt？**",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "A：V0.dev比Bolt和Lovable错误更少，稳定性好，免费额度（$5）相对充足。可以直接一键部署到Vercel，整体使用体验更佳。长远看V0因与NextJS同源更合适。",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**Q：如何正确在Cursor中配置API Key？**",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "A：不应在Cursor聊天框中直接粘贴API Key，应手动编辑.env.local文件。需要注意OpenRouter等平台的Base URL配置，并确保将.env.local加入.gitignore避免上传到GitHub。",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**Q：部署后出现错误如何快速定位问题？**",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "A：可以先尝试本地构建（npm run build）检查错误，利用Cursor的调试能力，或者像亿豪同学那样让Cursor在页面上显示错误日志来快速定位和修复BUG。将完整错误日志提供给AI分析也很有效。",
+          "source": null
+        }
+      ]
+    },
+    "工具动态": {
+      "raw": "新兴平台推荐\n- **Edge Canary**：Neo推荐作为Windows上Dia浏览器的平替，支持共享屏幕（来源：Neo同学推荐）\n- **豆包AI浏览器**：Shine分享，小排老师认为尚有不足但未来可期\n- **火山引擎API**：大白心想事成分享提供DeepSeek和豆包免费额度，用多少送多少\n\n录屏工具推荐\n- **Screen Studio**：可能是小排老师视频中使用的录屏软件\n- **oCamPortable**：天青色等烟雨推荐的免费无广告录屏软件\n- **浏览器在线录屏**：droidHZ同学制作的在线工具\n\nAPI Key安全管理最佳实践\n1. **存储位置**：将API Key存储在.env.local文件中\n2. **安全防护**：将.env.local加入.gitignore避免上传至GitHub\n3. **配置方法**：不应在Cursor聊天框直接粘贴API Key，应手动编辑文件\n4. **Cursor配置**：讨论OpenRouter的Base URL等正确配置方法",
+      "parsed": [
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**Edge Canary**：Neo推荐作为Windows上Dia浏览器的平替，支持共享屏幕（来源：Neo同学推荐）",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**豆包AI浏览器**：Shine分享，小排老师认为尚有不足但未来可期",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**火山引擎API**：大白心想事成分享提供DeepSeek和豆包免费额度，用多少送多少",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**Screen Studio**：可能是小排老师视频中使用的录屏软件",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**oCamPortable**：天青色等烟雨推荐的免费无广告录屏软件",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**浏览器在线录屏**：droidHZ同学制作的在线工具",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "1.",
+          "text": "**存储位置**：将API Key存储在.env.local文件中",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "2.",
+          "text": "**安全防护**：将.env.local加入.gitignore避免上传至GitHub",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "3.",
+          "text": "**配置方法**：不应在Cursor聊天框直接粘贴API Key，应手动编辑文件",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "4.",
+          "text": "**Cursor配置**：讨论OpenRouter的Base URL等正确配置方法",
+          "source": null
+        }
+      ]
+    },
+    "实战经验": {
+      "raw": "学习方法论升级\n- **代码理解重要性**：小排老师强调看懂AI生成代码是走得更远的基础\n- **MVP迭代理念**：鼓励先用原型工具快速搭建MVP，再用Cursor精细打磨\n- **问题解决流程**：遇到问题先本地构建检查，利用Cursor调试，或提供完整错误日志给AI分析",
+      "parsed": [
+        {
+          "type": "section",
+          "title": "实战经验",
+          "cases": [
+            {
+              "title": "学习方法论升级",
+              "method": "学习方法论升级\n- **代码理解重要性**：小排老师强调看懂AI生成代码是走得更远的基础\n- **MVP迭代理念**：鼓励先用原型工具快速搭建MVP，再用Cursor精细打磨\n- **问题解决流程**：遇到问题先本地构建检查，利用Cursor调试，或提供完整错误日志给AI分析",
+              "insight": "",
+              "source": null
+            }
+          ]
+        }
+      ]
+    },
+    "行业情报": {
+      "raw": "- V0.dev崛起成主流：因错误少、稳定性好、免费额度充足超越Bolt和Lovable成为首选\n- API安全配置重要性：.env.local文件管理和Cursor配置问题成为重点讨论话题\n- 社群共享文化升华：Lovart.ai邀请码大规模分享体现了社群互助和探索精神\\n\\nV0.dev全面超越竞品\n- 稳定性优势：学员普遍反馈V0比Bolt和Lovable错误更少，使用体验更佳\n- 免费额度充足：$5免费额度相对充足，满足初学者需求\n- 一键部署：可直接通过右上角\"Deploy\"按钮连接Vercel进行部署\n\nLovart.ai邀请码共享盛况\n- 全民分享：由刘小排老师发起，近30位学员接力分享邀请码\n- 工具探索热情：体现了学员对新工具的积极探索和社群互助精神\n- 资源整合：巴黎城下的小铁匠建立邀请码共享池（invitationcode.xyz）\n\n部署问题解决方案\n- 错误日志显示：亿豪同学分享通过让Cursor在页面上显示错误日志快速定位BUG的技巧\n- 本地构建检查：遇到问题先尝试npm run build检查错误\n- Vercel自动部署：讨论Webhook或断开重连GitHub仓库的触发机制\\n\\n\\n\\n- V0.dev崛起成主流：因错误少、稳定性好、免费额度充足超越Bolt和Lovable成为首选\n- API安全配置重要性：.env.local文件管理和Cursor配置问题成为重点讨论话题\n- 社群共享文化升华：Lovart.ai邀请码大规模分享体现了社群互助和探索精神\\nV0.dev全面超越竞品\n- 稳定性优势：学员普遍反馈V0比Bolt和Lovable错误更少，使用体验更佳\n- 免费额度充足：$5免费额度相对充足，满足初学者需求\n- 一键部署：可直接通过右上角\"Deploy\"按钮连接Vercel进行部署\n\nLovart.ai邀请码共享盛况\n- 全民分享：由刘小排老师发起，近30位学员接力分享邀请码\n- 工具探索热情：体现了学员对新工具的积极探索和社群互助精神\n- 资源整合：巴黎城下的小铁匠建立邀请码共享池（invitationcode.xyz）\n\n部署问题解决方案\n- 错误日志显示：亿豪同学分享通过让Cursor在页面上显示错误日志快速定位BUG的技巧\n- 本地构建检查：遇到问题先尝试npm run build检查错误\n- Vercel自动部署：讨论Webhook或断开重连GitHub仓库的触发机制\\n\\n新兴平台推荐\n- Edge Canary：Neo推荐作为Windows上Dia浏览器的平替，支持共享屏幕（来源：Neo同学推荐）\n- 豆包AI浏览器：Shine分享，小排老师认为尚有不足但未来可期\n- 火山引擎API：大白心想事成分享提供DeepSeek和豆包免费额度，用多少送多少\n\n录屏工具推荐\n- Screen Studio：可能是小排老师视频中使用的录屏软件\n- oCamPortable：天青色等烟雨推荐的免费无广告录屏软件\n- 浏览器在线录屏：droidHZ同学制作的在线工具\n\nAPI Key安全管理最佳实践\n1. 存储位置：将API Key存储在.env.local文件中\n2. 安全防护：将.env.local加入.gitignore避免上传至GitHub\n3. 配置方法：不应在Cursor聊天框直接粘贴API Key，应手动编辑文件\n4. Cursor配置：讨论OpenRouter的Base URL等正确配置方法\\n\\n- V0.dev崛起成主流：因错误少、稳定性好、免费额度充足超越Bolt和Lovable成为首选\n- API安全配置重要性：.env.local文件管理和Cursor配置问题成为重点讨论话题\n- 社群共享文化升华：Lovart.ai邀请码大规模分享体现了社群互助和探索精神\\nV0.dev全面超越竞品\n- 稳定性优势：学员普遍反馈V0比Bolt和Lovable错误更少，使用体验更佳\n- 免费额度充足：$5免费额度相对充足，满足初学者需求\n- 一键部署：可直接通过右上角\"Deploy\"按钮连接Vercel进行部署\n\nLovart.ai邀请码共享盛况\n- 全民分享：由刘小排老师发起，近30位学员接力分享邀请码\n- 工具探索热情：体现了学员对新工具的积极探索和社群互助精神\n- 资源整合：巴黎城下的小铁匠建立邀请码共享池（invitationcode.xyz）\n\n部署问题解决方案\n- 错误日志显示：亿豪同学分享通过让Cursor在页面上显示错误日志快速定位BUG的技巧\n- 本地构建检查：遇到问题先尝试npm run build检查错误\n- Vercel自动部署：讨论Webhook或断开重连GitHub仓库的触发机制\\n新兴平台推荐\n- Edge Canary：Neo推荐作为Windows上Dia浏览器的平替，支持共享屏幕（来源：Neo同学推荐）\n- 豆包AI浏览器：Shine分享，小排老师认为尚有不足但未来可期\n- 火山引擎API：大白心想事成分享提供DeepSeek和豆包免费额度，用多少送多少\n\n录屏工具推荐\n- Screen Studio：可能是小排老师视频中使用的录屏软件\n- oCamPortable：天青色等烟雨推荐的免费无广告录屏软件\n- 浏览器在线录屏：droidHZ同学制作的在线工具\n\nAPI Key安全管理最佳实践\n1. 存储位置：将API Key存储在.env.local文件中\n2. 安全防护：将.env.local加入.gitignore避免上传至GitHub\n3. 配置方法：不应在Cursor聊天框直接粘贴API Key，应手动编辑文件\n4. Cursor配置：讨论OpenRouter的Base URL等正确配置方法\\n\\nAI生成内容优化讨论\n- \"AI味\"问题：学员反映AI生成文案有\"AI味\"\n- 优化建议：通过优化提示词、设定角色、参考AI写作航海材料来改善\n- 输出格式控制：讨论JSON模式、提示词约束避免冗余对话\n\nQ：为什么现在推荐V0.dev而不是Bolt？\nA：V0.dev比Bolt和Lovable错误更少，稳定性好，免费额度（$5）相对充足。可以直接一键部署到Vercel，整体使用体验更佳。长远看V0因与NextJS同源更合适。\n\nQ：如何正确在Cursor中配置API Key？\nA：不应在Cursor聊天框中直接粘贴API Key，应手动编辑.env.local文件。需要注意OpenRouter等平台的Base URL配置，并确保将.env.local加入.gitignore避免上传到GitHub。\n\nQ：部署后出现错误如何快速定位问题？\nA：可以先尝试本地构建（npm run build）检查错误，利用Cursor的调试能力，或者像亿豪同学那样让Cursor在页面上显示错误日志来快速定位和修复BUG。将完整错误日志提供给AI分析也很有效。\\n\\n- V0.dev崛起成主流：因错误少、稳定性好、免费额度充足超越Bolt和Lovable成为首选\n- API安全配置重要性：.env.local文件管理和Cursor配置问题成为重点讨论话题\n- 社群共享文化升华：Lovart.ai邀请码大规模分享体现了社群互助和探索精神\\nV0.dev全面超越竞品\n- 稳定性优势：学员普遍反馈V0比Bolt和Lovable错误更少，使用体验更佳\n- 免费额度充足：$5免费额度相对充足，满足初学者需求\n- 一键部署：可直接通过右上角\"Deploy\"按钮连接Vercel进行部署\n\nLovart.ai邀请码共享盛况\n- 全民分享：由刘小排老师发起，近30位学员接力分享邀请码\n- 工具探索热情：体现了学员对新工具的积极探索和社群互助精神\n- 资源整合：巴黎城下的小铁匠建立邀请码共享池（invitationcode.xyz）\n\n部署问题解决方案\n- 错误日志显示：亿豪同学分享通过让Cursor在页面上显示错误日志快速定位BUG的技巧\n- 本地构建检查：遇到问题先尝试npm run build检查错误\n- Vercel自动部署：讨论Webhook或断开重连GitHub仓库的触发机制\\n\\n新兴平台推荐\n- Edge Canary：Neo推荐作为Windows上Dia浏览器的平替，支持共享屏幕（来源：Neo同学推荐）\n- 豆包AI浏览器：Shine分享，小排老师认为尚有不足但未来可期\n- 火山引擎API：大白心想事成分享提供DeepSeek和豆包免费额度，用多少送多少\n\n录屏工具推荐\n- Screen Studio：可能是小排老师视频中使用的录屏软件\n- oCamPortable：天青色等烟雨推荐的免费无广告录屏软件\n- 浏览器在线录屏：droidHZ同学制作的在线工具\n\nAPI Key安全管理最佳实践\n1. 存储位置：将API Key存储在.env.local文件中\n2. 安全防护：将.env.local加入.gitignore避免上传至GitHub\n3. 配置方法：不应在Cursor聊天框直接粘贴API Key，应手动编辑文件\n4. Cursor配置：讨论OpenRouter的Base URL等正确配置方法\\n\\n- V0.dev崛起成主流：因错误少、稳定性好、免费额度充足超越Bolt和Lovable成为首选\n- API安全配置重要性：.env.local文件管理和Cursor配置问题成为重点讨论话题\n- 社群共享文化升华：Lovart.ai邀请码大规模分享体现了社群互助和探索精神\\nV0.dev全面超越竞品\n- 稳定性优势：学员普遍反馈V0比Bolt和Lovable错误更少，使用体验更佳\n- 免费额度充足：$5免费额度相对充足，满足初学者需求\n- 一键部署：可直接通过右上角\"Deploy\"按钮连接Vercel进行部署\n\nLovart.ai邀请码共享盛况\n- 全民分享：由刘小排老师发起，近30位学员接力分享邀请码\n- 工具探索热情：体现了学员对新工具的积极探索和社群互助精神\n- 资源整合：巴黎城下的小铁匠建立邀请码共享池（invitationcode.xyz）\n\n部署问题解决方案\n- 错误日志显示：亿豪同学分享通过让Cursor在页面上显示错误日志快速定位BUG的技巧\n- 本地构建检查：遇到问题先尝试npm run build检查错误\n- Vercel自动部署：讨论Webhook或断开重连GitHub仓库的触发机制\\n新兴平台推荐\n- Edge Canary：Neo推荐作为Windows上Dia浏览器的平替，支持共享屏幕（来源：Neo同学推荐）\n- 豆包AI浏览器：Shine分享，小排老师认为尚有不足但未来可期\n- 火山引擎API：大白心想事成分享提供DeepSeek和豆包免费额度，用多少送多少\n\n录屏工具推荐\n- Screen Studio：可能是小排老师视频中使用的录屏软件\n- oCamPortable：天青色等烟雨推荐的免费无广告录屏软件\n- 浏览器在线录屏：droidHZ同学制作的在线工具\n\nAPI Key安全管理最佳实践\n1. 存储位置：将API Key存储在.env.local文件中\n2. 安全防护：将.env.local加入.gitignore避免上传至GitHub\n3. 配置方法：不应在Cursor聊天框直接粘贴API Key，应手动编辑文件\n4. Cursor配置：讨论OpenRouter的Base URL等正确配置方法\\n\\nAI生成内容优化讨论\n- \"AI味\"问题：学员反映AI生成文案有\"AI味\"\n- 优化建议：通过优化提示词、设定角色、参考AI写作航海材料来改善\n- 输出格式控制：讨论JSON模式、提示词约束避免冗余对话\n\nQ：为什么现在推荐V0.dev而不是Bolt？\nA：V0.dev比Bolt和Lovable错误更少，稳定性好，免费额度（$5）相对充足。可以直接一键部署到Vercel，整体使用体验更佳。长远看V0因与NextJS同源更合适。\n\nQ：如何正确在Cursor中配置API Key？\nA：不应在Cursor聊天框中直接粘贴API Key，应手动编辑.env.local文件。需要注意OpenRouter等平台的Base URL配置，并确保将.env.local加入.gitignore避免上传到GitHub。\n\nQ：部署后出现错误如何快速定位问题？\nA：可以先尝试本地构建（npm run build）检查错误，利用Cursor的调试能力，或者像亿豪同学那样让Cursor在页面上显示错误日志来快速定位和修复BUG。将完整错误日志提供给AI分析也很有效。",
+      "parsed": {
+        "companies": [],
+        "products": [
+          {
+            "type": "product",
+            "name": "- V0.dev崛起成主流",
+            "description": "因错误少、稳定性好、免费额度充足超越Bolt和Lovable成为首选",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- API安全配置重要性",
+            "description": ".env.local文件管理和Cursor配置问题成为重点讨论话题",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 社群共享文化升华",
+            "description": "Lovart.ai邀请码大规模分享体现了社群互助和探索精神\\n\\nV0.dev全面超越竞品",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 稳定性优势",
+            "description": "学员普遍反馈V0比Bolt和Lovable错误更少，使用体验更佳",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 免费额度充足",
+            "description": "$5免费额度相对充足，满足初学者需求",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 一键部署",
+            "description": "可直接通过右上角\"Deploy\"按钮连接Vercel进行部署",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 全民分享",
+            "description": "由刘小排老师发起，近30位学员接力分享邀请码",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 工具探索热情",
+            "description": "体现了学员对新工具的积极探索和社群互助精神",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 资源整合",
+            "description": "巴黎城下的小铁匠建立邀请码共享池（invitationcode.xyz）",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 错误日志显示",
+            "description": "亿豪同学分享通过让Cursor在页面上显示错误日志快速定位BUG的技巧",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 本地构建检查",
+            "description": "遇到问题先尝试npm run build检查错误",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- Vercel自动部署",
+            "description": "讨论Webhook或断开重连GitHub仓库的触发机制\\n\\n\\n\\n- V0.dev崛起成主流：因错误少、稳定性好、免费额度充足超越Bolt和Lovable成为首选",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- API安全配置重要性",
+            "description": ".env.local文件管理和Cursor配置问题成为重点讨论话题",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 社群共享文化升华",
+            "description": "Lovart.ai邀请码大规模分享体现了社群互助和探索精神\\nV0.dev全面超越竞品",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 稳定性优势",
+            "description": "学员普遍反馈V0比Bolt和Lovable错误更少，使用体验更佳",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 免费额度充足",
+            "description": "$5免费额度相对充足，满足初学者需求",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 一键部署",
+            "description": "可直接通过右上角\"Deploy\"按钮连接Vercel进行部署",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 全民分享",
+            "description": "由刘小排老师发起，近30位学员接力分享邀请码",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 工具探索热情",
+            "description": "体现了学员对新工具的积极探索和社群互助精神",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 资源整合",
+            "description": "巴黎城下的小铁匠建立邀请码共享池（invitationcode.xyz）",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 错误日志显示",
+            "description": "亿豪同学分享通过让Cursor在页面上显示错误日志快速定位BUG的技巧",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 本地构建检查",
+            "description": "遇到问题先尝试npm run build检查错误",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- Vercel自动部署",
+            "description": "讨论Webhook或断开重连GitHub仓库的触发机制\\n\\n新兴平台推荐",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- Edge Canary",
+            "description": "Neo推荐作为Windows上Dia浏览器的平替，支持共享屏幕（来源：Neo同学推荐）",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 豆包AI浏览器",
+            "description": "Shine分享，小排老师认为尚有不足但未来可期",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 火山引擎API",
+            "description": "大白心想事成分享提供DeepSeek和豆包免费额度，用多少送多少",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- Screen Studio",
+            "description": "可能是小排老师视频中使用的录屏软件",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- oCamPortable",
+            "description": "天青色等烟雨推荐的免费无广告录屏软件",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 浏览器在线录屏",
+            "description": "droidHZ同学制作的在线工具",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "1. 存储位置",
+            "description": "将API Key存储在.env.local文件中",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "2. 安全防护",
+            "description": "将.env.local加入.gitignore避免上传至GitHub",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "3. 配置方法",
+            "description": "不应在Cursor聊天框直接粘贴API Key，应手动编辑文件",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "4. Cursor配置",
+            "description": "讨论OpenRouter的Base URL等正确配置方法\\n\\n- V0.dev崛起成主流：因错误少、稳定性好、免费额度充足超越Bolt和Lovable成为首选",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- API安全配置重要性",
+            "description": ".env.local文件管理和Cursor配置问题成为重点讨论话题",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 社群共享文化升华",
+            "description": "Lovart.ai邀请码大规模分享体现了社群互助和探索精神\\nV0.dev全面超越竞品",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 稳定性优势",
+            "description": "学员普遍反馈V0比Bolt和Lovable错误更少，使用体验更佳",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 免费额度充足",
+            "description": "$5免费额度相对充足，满足初学者需求",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 一键部署",
+            "description": "可直接通过右上角\"Deploy\"按钮连接Vercel进行部署",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 全民分享",
+            "description": "由刘小排老师发起，近30位学员接力分享邀请码",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 工具探索热情",
+            "description": "体现了学员对新工具的积极探索和社群互助精神",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 资源整合",
+            "description": "巴黎城下的小铁匠建立邀请码共享池（invitationcode.xyz）",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 错误日志显示",
+            "description": "亿豪同学分享通过让Cursor在页面上显示错误日志快速定位BUG的技巧",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 本地构建检查",
+            "description": "遇到问题先尝试npm run build检查错误",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- Vercel自动部署",
+            "description": "讨论Webhook或断开重连GitHub仓库的触发机制\\n新兴平台推荐",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- Edge Canary",
+            "description": "Neo推荐作为Windows上Dia浏览器的平替，支持共享屏幕（来源：Neo同学推荐）",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 豆包AI浏览器",
+            "description": "Shine分享，小排老师认为尚有不足但未来可期",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 火山引擎API",
+            "description": "大白心想事成分享提供DeepSeek和豆包免费额度，用多少送多少",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- Screen Studio",
+            "description": "可能是小排老师视频中使用的录屏软件",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- oCamPortable",
+            "description": "天青色等烟雨推荐的免费无广告录屏软件",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 浏览器在线录屏",
+            "description": "droidHZ同学制作的在线工具",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "1. 存储位置",
+            "description": "将API Key存储在.env.local文件中",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "2. 安全防护",
+            "description": "将.env.local加入.gitignore避免上传至GitHub",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "3. 配置方法",
+            "description": "不应在Cursor聊天框直接粘贴API Key，应手动编辑文件",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "4. Cursor配置",
+            "description": "讨论OpenRouter的Base URL等正确配置方法\\n\\nAI生成内容优化讨论",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- \"AI味\"问题",
+            "description": "学员反映AI生成文案有\"AI味\"",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 优化建议",
+            "description": "通过优化提示词、设定角色、参考AI写作航海材料来改善",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 输出格式控制",
+            "description": "讨论JSON模式、提示词约束避免冗余对话",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "Q",
+            "description": "为什么现在推荐V0.dev而不是Bolt？",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "A",
+            "description": "V0.dev比Bolt和Lovable错误更少，稳定性好，免费额度（$5）相对充足。可以直接一键部署到Vercel，整体使用体验更佳。长远看V0因与NextJS同源更合适。",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "Q",
+            "description": "如何正确在Cursor中配置API Key？",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "A",
+            "description": "不应在Cursor聊天框中直接粘贴API Key，应手动编辑.env.local文件。需要注意OpenRouter等平台的Base URL配置，并确保将.env.local加入.gitignore避免上传到GitHub。",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "Q",
+            "description": "部署后出现错误如何快速定位问题？",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "A",
+            "description": "可以先尝试本地构建（npm run build）检查错误，利用Cursor的调试能力，或者像亿豪同学那样让Cursor在页面上显示错误日志来快速定位和修复BUG。将完整错误日志提供给AI分析也很有效。\\n\\n- V0.dev崛起成主流：因错误少、稳定性好、免费额度充足超越Bolt和Lovable成为首选",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- API安全配置重要性",
+            "description": ".env.local文件管理和Cursor配置问题成为重点讨论话题",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 社群共享文化升华",
+            "description": "Lovart.ai邀请码大规模分享体现了社群互助和探索精神\\nV0.dev全面超越竞品",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 稳定性优势",
+            "description": "学员普遍反馈V0比Bolt和Lovable错误更少，使用体验更佳",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 免费额度充足",
+            "description": "$5免费额度相对充足，满足初学者需求",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 一键部署",
+            "description": "可直接通过右上角\"Deploy\"按钮连接Vercel进行部署",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 全民分享",
+            "description": "由刘小排老师发起，近30位学员接力分享邀请码",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 工具探索热情",
+            "description": "体现了学员对新工具的积极探索和社群互助精神",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 资源整合",
+            "description": "巴黎城下的小铁匠建立邀请码共享池（invitationcode.xyz）",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 错误日志显示",
+            "description": "亿豪同学分享通过让Cursor在页面上显示错误日志快速定位BUG的技巧",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 本地构建检查",
+            "description": "遇到问题先尝试npm run build检查错误",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- Vercel自动部署",
+            "description": "讨论Webhook或断开重连GitHub仓库的触发机制\\n\\n新兴平台推荐",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- Edge Canary",
+            "description": "Neo推荐作为Windows上Dia浏览器的平替，支持共享屏幕（来源：Neo同学推荐）",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 豆包AI浏览器",
+            "description": "Shine分享，小排老师认为尚有不足但未来可期",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 火山引擎API",
+            "description": "大白心想事成分享提供DeepSeek和豆包免费额度，用多少送多少",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- Screen Studio",
+            "description": "可能是小排老师视频中使用的录屏软件",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- oCamPortable",
+            "description": "天青色等烟雨推荐的免费无广告录屏软件",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 浏览器在线录屏",
+            "description": "droidHZ同学制作的在线工具",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "1. 存储位置",
+            "description": "将API Key存储在.env.local文件中",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "2. 安全防护",
+            "description": "将.env.local加入.gitignore避免上传至GitHub",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "3. 配置方法",
+            "description": "不应在Cursor聊天框直接粘贴API Key，应手动编辑文件",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "4. Cursor配置",
+            "description": "讨论OpenRouter的Base URL等正确配置方法\\n\\n- V0.dev崛起成主流：因错误少、稳定性好、免费额度充足超越Bolt和Lovable成为首选",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- API安全配置重要性",
+            "description": ".env.local文件管理和Cursor配置问题成为重点讨论话题",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 社群共享文化升华",
+            "description": "Lovart.ai邀请码大规模分享体现了社群互助和探索精神\\nV0.dev全面超越竞品",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 稳定性优势",
+            "description": "学员普遍反馈V0比Bolt和Lovable错误更少，使用体验更佳",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 免费额度充足",
+            "description": "$5免费额度相对充足，满足初学者需求",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 一键部署",
+            "description": "可直接通过右上角\"Deploy\"按钮连接Vercel进行部署",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 全民分享",
+            "description": "由刘小排老师发起，近30位学员接力分享邀请码",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 工具探索热情",
+            "description": "体现了学员对新工具的积极探索和社群互助精神",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 资源整合",
+            "description": "巴黎城下的小铁匠建立邀请码共享池（invitationcode.xyz）",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 错误日志显示",
+            "description": "亿豪同学分享通过让Cursor在页面上显示错误日志快速定位BUG的技巧",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 本地构建检查",
+            "description": "遇到问题先尝试npm run build检查错误",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- Vercel自动部署",
+            "description": "讨论Webhook或断开重连GitHub仓库的触发机制\\n新兴平台推荐",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- Edge Canary",
+            "description": "Neo推荐作为Windows上Dia浏览器的平替，支持共享屏幕（来源：Neo同学推荐）",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 豆包AI浏览器",
+            "description": "Shine分享，小排老师认为尚有不足但未来可期",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 火山引擎API",
+            "description": "大白心想事成分享提供DeepSeek和豆包免费额度，用多少送多少",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- Screen Studio",
+            "description": "可能是小排老师视频中使用的录屏软件",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- oCamPortable",
+            "description": "天青色等烟雨推荐的免费无广告录屏软件",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 浏览器在线录屏",
+            "description": "droidHZ同学制作的在线工具",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "1. 存储位置",
+            "description": "将API Key存储在.env.local文件中",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "2. 安全防护",
+            "description": "将.env.local加入.gitignore避免上传至GitHub",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "3. 配置方法",
+            "description": "不应在Cursor聊天框直接粘贴API Key，应手动编辑文件",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "4. Cursor配置",
+            "description": "讨论OpenRouter的Base URL等正确配置方法\\n\\nAI生成内容优化讨论",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- \"AI味\"问题",
+            "description": "学员反映AI生成文案有\"AI味\"",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 优化建议",
+            "description": "通过优化提示词、设定角色、参考AI写作航海材料来改善",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 输出格式控制",
+            "description": "讨论JSON模式、提示词约束避免冗余对话",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "Q",
+            "description": "为什么现在推荐V0.dev而不是Bolt？",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "A",
+            "description": "V0.dev比Bolt和Lovable错误更少，稳定性好，免费额度（$5）相对充足。可以直接一键部署到Vercel，整体使用体验更佳。长远看V0因与NextJS同源更合适。",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "Q",
+            "description": "如何正确在Cursor中配置API Key？",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "A",
+            "description": "不应在Cursor聊天框中直接粘贴API Key，应手动编辑.env.local文件。需要注意OpenRouter等平台的Base URL配置，并确保将.env.local加入.gitignore避免上传到GitHub。",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "Q",
+            "description": "部署后出现错误如何快速定位问题？",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "A",
+            "description": "可以先尝试本地构建（npm run build）检查错误，利用Cursor的调试能力，或者像亿豪同学那样让Cursor在页面上显示错误日志来快速定位和修复BUG。将完整错误日志提供给AI分析也很有效。",
+            "source": null
+          }
+        ],
+        "revenue": []
+      }
+    },
+    "实用资源": {
+      "raw": "- location (群2, 01:39:25)： 分享了Figma MCP + Stitch + Cursor复制网页的技巧视频。\n  - YJC (群2, 03:09:08 & 03:09:10)： B站Git快速入门视频 (https://www.bilibili.com/video/BV1i44y1e7hv/) 及配套PDF。\n  - 天青色等烟雨 (群2, 06:23:47)： 免费录屏软件oCamPortable.zip。\n  - Neo (群1, 12:07:31)： 推荐Edge Canary作为Windows上Dia浏览器的平替。\n  - Moore 助教 (群2, 17:27:05)： Vercel V0官方文档 (https://vercel.com/docs/v0)。\n  - 星吟 (群2, 22:13:33)： 分享了调用Gemini和ElevenLabs API的操作步骤飞书文档 (https://gwlxqear42r.feishu.cn/wiki/VQM8wPSLDi4o8CkJfvlc7DHYnSe)。\n  - location (群2, 22:49:23)： AI歌曲生成API平台 (https://api.v3.cm/panel) 及邀请链接。\n  - 巴黎城下的小铁匠 (群1, 23:27:29)： Lovart.ai与Flowith.io邀请码共享池 (https://www.invitationcode.xyz/)。\n  - 大白心想事成 (群1, 15:28:00s)： 火山引擎免费API及控制台链接 (https://console.volcengine.com/ark/region:ark+cn-beijing/openManagement)。\n  - 阿漫 (群2, 15:22:02)： AI开发工具导航站 (https://www.aidevnest.com)。\n  - 屋顶的风筝 (群2, 15:34:03)： 工具导航站 (https://shiptools.space/)。\n  - 安宇轩｜进阶版~ (群1, 20:40:26)： 通过MCP为Cursor增加请求次数的GitHub链接 (https://github.com/noopstudios/interactive-feedback-mcp)。\n  - 书虫 (群2, 19:24:11)： 其API聚合平台 (ismaque.org)。\n  - Lovart.ai邀请码： 由刘小排老师发起，众多学员（shine_forever, 大白心想事成, droidHZ, 朱一博, 由来由去, 林志鹏, 果潇洒, cxm, Moore助教, Agent所罗门, 舒未读, Gallifrey Peng, MG, 点妈, Max, Sonia, 十方, 金龙, 星途, 巴黎城下的小铁匠, 7天假, wwwddd, HP, 小林老师, 安宇轩｜进阶版~, 浩然呐, hly, 陌上花开, 🦄阿 耀🌾, 北京群晓生物, GavinHawk, 强(liqiang409414)）接力分享。",
+      "parsed": [
+        {
+          "type": "text",
+          "text": "- location (群2, 01:39:25)： 分享了Figma MCP + Stitch + Cursor复制网页的技巧视频。\n  - YJC (群2, 03:09:08 & 03:09:10)： B站Git快速入门视频 (https://www.bilibili.com/video/BV1i44y1e7hv/) 及配套PDF。\n  - 天青色等烟雨 (群2, 06:23:47)： 免费录屏软件oCamPortable.zip。\n  - Neo (群1, 12:07:31)： 推荐Edge Canary作为Windows上Dia浏览器的平替。\n  - Moore 助教 (群2, 17:27:05)： Vercel V0官方文档 (https://vercel.com/docs/v0)。\n  - 星吟 (群2, 22:13:33)： 分享了调用Gemini和ElevenLabs API的操作步骤飞书文档 (https://gwlxqear42r.feishu.cn/wiki/VQM8wPSLDi4o8CkJfvlc7DHYnSe)。\n  - location (群2, 22:49:23)： AI歌曲生成API平台 (https://api.v3.cm/panel) 及邀请链接。\n  - 巴黎城下的小铁匠 (群1, 23:27:29)： Lovart.ai与Flowith.io邀请码共享池 (https://www.invitationcode.xyz/)。\n  - 大白心想事成 (群1, 15:28:00s)： 火山引擎免费API及控制台链接 (https://console.volcengine.com/ark/region:ark+cn-beijing/openManagement)。\n  - 阿漫 (群2, 15:22:02)： AI开发工具导航站 (https://www.aidevnest.com)。\n  - 屋顶的风筝 (群2, 15:34:03)： 工具导航站 (https://shiptools.space/)。\n  - 安宇轩｜进阶版~ (群1, 20:40:26)： 通过MCP为Cursor增加请求次数的GitHub链接 (https://github.com/noopstudios/interactive-feedback-mcp)。\n  - 书虫 (群2, 19:24:11)： 其API聚合平台 (ismaque.org)。\n  - Lovart.ai邀请码： 由刘小排老师发起，众多学员（shine_forever, 大白心想事成, droidHZ, 朱一博, 由来由去, 林志鹏, 果潇洒, cxm, Moore助教, Agent所罗门, 舒未读, Gallifrey Peng, MG, 点妈, Max, Sonia, 十方, 金龙, 星途, 巴黎城下的小铁匠, 7天假, wwwddd, HP, 小林老师, 安宇轩｜进阶版~, 浩然呐, hly, 陌上花开, 🦄阿 耀🌾, 北京群晓生物, GavinHawk, 强(liqiang409414)）接力分享。"
+        }
+      ]
+    },
+    "价格情报站": {
+      "raw": "【群聊概览】 今日两个群组的讨论依旧活跃，学员们积极分享项目实践、交流工具使用心得，并深入探讨了API选择与部署、账号与支付等关键问题。项目分享方面，除了延续性的“吵架包赢”类应用，还涌现了如“韩式色彩测试”、“哄老婆神器”、“梦境解析”、“AI音乐制作”、“自媒体账号定位”等更多元化的创意。技术讨论重点包括V0.dev的易用性与免费额度、Lovable的UI效果与付费模式、Cursor在API配置和代码调试中的应用、以及API（如DeepSeek、Gemini、OpenRouter、Replicate、火山引擎、微软Azure）的选择与成本优化。值得注意的是，社群内掀起了一阵Lovart.ai邀请码的分享热潮，体现了学员们对新工具的探索热情。\n    - V0.dev： 受到学员好评，认为其比Bolt和Lovable更好用，错误少，免费额度（$5）相对充足。讨论了其部署的网站在国内访问需VPN或绑定自定义域名的问题。可以直接在V0中通过右上角“Deploy”按钮连接Vercel进行部署。\n    - Lovable： UI效果依然受肯定。学员反馈其免费额度（据称一天5次请求）较少，修复Bug消耗快。付费模式（如Lenny's Newsletter兑换码，现已涨价，每月需额外支付5美元）被讨论。\n    - 模型选择与成本：\n      - OpenRouter： 学员讨论了其API Key在Cursor中的配置，以及免费额度（如Gemini每日0.1美元）耗尽问题。\n      - Replicate： 讨论了其API使用方式，助教Moore指出其网站有清晰的API文档和示例。学员反馈其某些模型调用费用较高。\n      - api.v3.cm： location同学分享用于AI歌曲生成，但价格较贵。\n    - Namecheap： 十方同学分享了购买域名时搜索优惠码的技巧。\n  - 极客信条 (群2): 随手记 (订阅管理+记账) (https://celadon-palmier-f0a41a.netlify.app/)\n  - 费用与额度：OpenRouter等平台免费额度使用限制，Replicate扣费机制。\n  - ChatGPT Plus/Cursor等订阅： 信用卡支付被拒（野卡也可能失败，与网络线路有关），支付宝支付问题。\n- 工具选择与成本： V0、Lovable等工具的付费与免费额度平衡，以及API调用成本的考量。",
+      "parsed": [
+        {
+          "type": "text",
+          "text": "【群聊概览】 今日两个群组的讨论依旧活跃，学员们积极分享项目实践、交流工具使用心得，并深入探讨了API选择与部署、账号与支付等关键问题。项目分享方面，除了延续性的“吵架包赢”类应用，还涌现了如“韩式色彩测试”、“哄老婆神器”、“梦境解析”、“AI音乐制作”、“自媒体账号定位”等更多元化的创意。技术讨论重点包括V0.dev的易用性与免费额度、Lovable的UI效果与付费模式、Cursor在API配置和代码调试中的应用、以及API（如DeepSeek、Gemini、OpenRouter、Replicate、火山引擎、微软Azure）的选择与成本优化。值得注意的是，社群内掀起了一阵Lovart.ai邀请码的分享热潮，体现了学员们对新工具的探索热情。"
+        },
+        {
+          "type": "text",
+          "text": "- V0.dev： 受到学员好评，认为其比Bolt和Lovable更好用，错误少，免费额度（$5）相对充足。讨论了其部署的网站在国内访问需VPN或绑定自定义域名的问题。可以直接在V0中通过右上角“Deploy”按钮连接Vercel进行部署。"
+        },
+        {
+          "type": "text",
+          "text": "- Lovable： UI效果依然受肯定。学员反馈其免费额度（据称一天5次请求）较少，修复Bug消耗快。付费模式（如Lenny's Newsletter兑换码，现已涨价，每月需额外支付5美元）被讨论。"
+        },
+        {
+          "type": "text",
+          "text": "- 模型选择与成本："
+        },
+        {
+          "type": "text",
+          "text": "- OpenRouter： 学员讨论了其API Key在Cursor中的配置，以及免费额度（如Gemini每日0.1美元）耗尽问题。"
+        },
+        {
+          "type": "text",
+          "text": "- Replicate： 讨论了其API使用方式，助教Moore指出其网站有清晰的API文档和示例。学员反馈其某些模型调用费用较高。"
+        },
+        {
+          "type": "text",
+          "text": "- api.v3.cm： location同学分享用于AI歌曲生成，但价格较贵。"
+        },
+        {
+          "type": "text",
+          "text": "- Namecheap： 十方同学分享了购买域名时搜索优惠码的技巧。"
+        },
+        {
+          "type": "text",
+          "text": "- 极客信条 (群2): 随手记 (订阅管理+记账) (https://celadon-palmier-f0a41a.netlify.app/)"
+        },
+        {
+          "type": "text",
+          "text": "- 费用与额度：OpenRouter等平台免费额度使用限制，Replicate扣费机制。"
+        },
+        {
+          "type": "text",
+          "text": "- ChatGPT Plus/Cursor等订阅： 信用卡支付被拒（野卡也可能失败，与网络线路有关），支付宝支付问题。"
+        },
+        {
+          "type": "text",
+          "text": "- 工具选择与成本： V0、Lovable等工具的付费与免费额度平衡，以及API调用成本的考量。"
+        }
+      ]
+    },
+    "热门问答": {
+      "raw": "- API相关：\n  - API Key安全：如何在Cursor等工具中安全配置，避免直接在聊天框中暴露。\n  - 模型选择：DeepSeek API速度慢，如何选择合适的TTS、图像生成、音乐生成等特定任务的API。\n  - 费用与额度：OpenRouter等平台免费额度使用限制，Replicate扣费机制。\n  - 调用问题：API请求报错，如OpenAI地址错误，依赖包问题。\n- 部署与环境：\n  - Vercel： 部署失败（依赖包问题、GitHub同步问题、vercel.json配置冲突），环境变量配置，自定义域名绑定，每日部署次数限制。\n  - Cloudflare Pages： 部署失败。\n  - GitHub： 大文件（如.next目录、视频）上传限制，.gitignore的正确使用，代码回退冲突。\n  - 本地运行与线上部署差异： 本地正常，线上报错。",
+      "parsed": [
+        {
+          "type": "text",
+          "text": "- API相关：\n  - API Key安全：如何在Cursor等工具中安全配置，避免直接在聊天框中暴露。\n  - 模型选择：DeepSeek API速度慢，如何选择合适的TTS、图像生成、音乐生成等特定任务的API。\n  - 费用与额度：OpenRouter等平台免费额度使用限制，Replicate扣费机制。\n  - 调用问题：API请求报错，如OpenAI地址错误，依赖包问题。\n- 部署与环境：\n  - Vercel： 部署失败（依赖包问题、GitHub同步问题、vercel.json配置冲突），环境变量配置，自定义域名绑定，每日部署次数限制。\n  - Cloudflare Pages： 部署失败。\n  - GitHub： 大文件（如.next目录、视频）上传限制，.gitignore的正确使用，代码回退冲突。\n  - 本地运行与线上部署差异： 本地正常，线上报错。"
+        }
+      ]
+    },
+    "风险提醒": {
+      "raw": "风险类型：工具依赖风险\n影响范围：过度依赖AI工具可能影响基础编程能力\n应对建议：保持传统编程技能的训练，合理使用AI辅助工具",
+      "parsed": [
+        {
+          "type": "text",
+          "text": "风险类型：工具依赖风险",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "影响范围：过度依赖AI工具可能影响基础编程能力",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "应对建议：保持传统编程技能的训练，合理使用AI辅助工具",
+          "source": null
+        }
+      ]
+    }
+  },
+  "source": "原始文档",
+  "originalFile": "2025-05-28.md"
+}

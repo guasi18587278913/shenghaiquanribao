@@ -1,0 +1,1424 @@
+{
+  "date": "2025-05-30",
+  "dayOfWeek": "周五",
+  "title": "AI日报 - 2025年5月30日",
+  "summary": "Cursor深度使用技巧、API安全管理、图像生成模型推荐",
+  "highlights": [
+    "Cursor高级功能深度探索",
+    "- MCP插件可扩展Cursor单次请求为3-5轮对话",
+    "- Rules配置支持/gen cursor rule命令自动生成"
+  ],
+  "sections": {
+    "今日热点 TOP 3": {
+      "raw": "**Q1: Cursor与GitHub集成同步不一致怎么办？**\nA: 建议使用GitHub Desktop作为备选方案。核心是理解Git版本控制的重要性，AI辅助编程时尤其需要Git来回滚不当修改。可以参考七天假分享的Git教程。\n\n**Q2: 如何选择合适的图像生成API？**\nA: 推荐Flux Kontext Pro，效果媲美GPT-image-1且无需组织认证。即梦API适合漫画生成但免费活动即将结束。根据项目需求和预算选择合适的服务商。\n\n**Q3: Cursor Rules配置有什么技巧？**\nA: 使用/gen cursor rule命令自动生成基础规则，然后参考官方文档和社区目录进行优化。结合Shadcn UI最佳实践文档可以获得更好的代码重构效果。",
+      "parsed": [
+        {
+          "type": "paragraph",
+          "text": "**Q1: Cursor与GitHub集成同步不一致怎么办？**",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "A: 建议使用GitHub Desktop作为备选方案。核心是理解Git版本控制的重要性，AI辅助编程时尤其需要Git来回滚不当修改。可以参考七天假分享的Git教程。",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**Q2: 如何选择合适的图像生成API？**",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "A: 推荐Flux Kontext Pro，效果媲美GPT-image-1且无需组织认证。即梦API适合漫画生成但免费活动即将结束。根据项目需求和预算选择合适的服务商。",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**Q3: Cursor Rules配置有什么技巧？**",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "A: 使用/gen cursor rule命令自动生成基础规则，然后参考官方文档和社区目录进行优化。结合Shadcn UI最佳实践文档可以获得更好的代码重构效果。",
+          "source": null
+        }
+      ]
+    },
+    "工具动态": {
+      "raw": "API资源整合与分享\n社群内API资源分享达到新高度，涵盖图像生成（Flux Kontext Pro、即梦API）、视频处理（Google Gemini API、Assembly AI）、音乐生成（Suno API）等多个领域，为学员项目提供了丰富的技术支撑。\n\nAI编程工具\n**Cursor优化工具集**\n- interactive-feedback-mcp：扩展单次调用为3-5轮对话\n- Review-Gate：扩展Cursor请求次数\n- ClickVibe插件：网页元素转Prompt，方便复刻网页\n- 来源：银河星游、袁气森林、大铭🌱\n\n**模型选择策略**\n- 免费模型：Gemini Flash 2.0/2.5, GPT-4o-mini, Grok 3-mini, DeepSeek\n- 付费模型：Claude 4.0/3.7 Sonnet（0.5-0.75倍请求计费）\n- 建议：ask模式用免费模型分析，agent模式用付费模型执行\n- 来源：Moore助教经验分享\n\n图像生成API\n**Flux Kontext Pro** ⭐推荐\n- 特点：史上最强图像生成模型之一，效果媲美GPT-image-1\n- 优势：无需组织认证，比GPT-image-1更易获取\n- 平台：Replicate (https://replicate.com/black-forest-labs/flux-kontext-pro)\n- 来源：Moore助教大力推荐\n\n**即梦API**\n- 用途：漫画生成、图像创作\n- 状态：免费活动即将结束\n- 链接：https://www.dmxapi.cn/seedream\n- 来源：李澹归提醒\n\nAPI Key安全管理完整方案\n**标准化流程：**\n1. 使用.env.local文件存储所有API Key\n2. 在.gitignore中添加.env.local规则\n3. 区分开发和生产环境配置\n4. 使用Next.js官方环境变量文档作为参考\n\n**Cursor专用安全措施：**\n- 使用隐藏API的专用提示词文件\n- 配置项目级Rules避免意外暴露\n- 利用Git版本控制回滚不当修改\n\n**来源：** Moore助教、Min、小明助教等多人协作整理",
+      "parsed": [
+        {
+          "type": "paragraph",
+          "text": "社群内API资源分享达到新高度，涵盖图像生成（Flux Kontext Pro、即梦API）、视频处理（Google Gemini API、Assembly AI）、音乐生成（Suno API）等多个领域，为学员项目提供了丰富的技术支撑。",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**Cursor优化工具集**",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "interactive-feedback-mcp：扩展单次调用为3-5轮对话",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "Review-Gate：扩展Cursor请求次数",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "ClickVibe插件：网页元素转Prompt，方便复刻网页",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "来源：银河星游、袁气森林、大铭🌱",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**模型选择策略**",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "免费模型：Gemini Flash 2.0/2.5, GPT-4o-mini, Grok 3-mini, DeepSeek",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "付费模型：Claude 4.0/3.7 Sonnet（0.5-0.75倍请求计费）",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "建议：ask模式用免费模型分析，agent模式用付费模型执行",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "来源：Moore助教经验分享",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**Flux Kontext Pro** ⭐推荐",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "特点：史上最强图像生成模型之一，效果媲美GPT-image-1",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "优势：无需组织认证，比GPT-image-1更易获取",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "平台：Replicate (https://replicate.com/black-forest-labs/flux-kontext-pro)",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "来源：Moore助教大力推荐",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**即梦API**",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "用途：漫画生成、图像创作",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "状态：免费活动即将结束",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "链接：https://www.dmxapi.cn/seedream",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "来源：李澹归提醒",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**标准化流程：**",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "1.",
+          "text": "使用.env.local文件存储所有API Key",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "2.",
+          "text": "在.gitignore中添加.env.local规则",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "3.",
+          "text": "区分开发和生产环境配置",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "4.",
+          "text": "使用Next.js官方环境变量文档作为参考",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**Cursor专用安全措施：**",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "使用隐藏API的专用提示词文件",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "配置项目级Rules避免意外暴露",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "利用Git版本控制回滚不当修改",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**来源：** Moore助教、Min、小明助教等多人协作整理",
+          "source": null
+        }
+      ]
+    },
+    "实战经验": {
+      "raw": "Cursor使用最佳实践\n**工作流优化：**\n1. ask模式 + 免费模型：问题分析和理解\n2. agent模式 + 付费模型：具体代码执行\n3. 复杂修改前：让AI先提供思路和步骤\n4. 遇到卡顿：直接询问AI\"你卡住了吗？\"\n\n**Rules配置技巧：**\n- 使用/gen cursor rule命令自动生成\n- 参考官方文档和社区目录\n- 配合Shadcn UI最佳实践文档使用\n\n**来源：** Moore助教系统化总结",
+      "parsed": [
+        {
+          "type": "section",
+          "title": "实战经验",
+          "cases": [
+            {
+              "title": "Cursor使用最佳实践",
+              "method": "Cursor使用最佳实践\n**工作流优化：**\n1. ask模式 + 免费模型：问题分析和理解\n2. agent模式 + 付费模型：具体代码执行\n3. 复杂修改前：让AI先提供思路和步骤\n4. 遇到卡顿：直接询问AI\"你卡住了吗？\"",
+              "insight": "",
+              "source": null
+            },
+            {
+              "title": "**Rules配置技巧：**",
+              "method": "**Rules配置技巧：**\n- 使用/gen cursor rule命令自动生成\n- 参考官方文档和社区目录\n- 配合Shadcn UI最佳实践文档使用",
+              "insight": "",
+              "source": null
+            }
+          ]
+        }
+      ]
+    },
+    "行业情报": {
+      "raw": "1. Cursor高级功能深度探索\n   - MCP插件可扩展Cursor单次请求为3-5轮对话\n   - Rules配置支持/gen cursor rule命令自动生成\n   - 模型选择策略：免费模型分析+付费模型执行\n\n2. 图像生成API新突破\n   - Flux Kontext Pro被推荐为\"史上最强图像生成模型\"之一\n   - 效果媲美GPT-image-1且无需组织认证\n   - 即梦API免费活动即将结束，需抓紧使用\n\n3. API安全管理标准化流程\n   - 使用.env.local文件存储敏感信息\n   - 正确配置.gitignore避免泄露\n   - Next.js官方环境变量文档成为重要参考\\n\\n视频音频处理\nAssembly AI\n- 功能：YouTube视频转录\n- 优势：$50免费体验额度\n- 使用方法：先提取音频再STT\n- 来源：进击的竹子、不晚分享\n\nGoogle Gemini API\n- 功能：视频理解和摘要\n- 文档：https://ai.google.dev/gemini-api/docs/video-understanding\n- Perry分享了Python代码示例\n- 来源：Moore助教推荐\n\n微信聊天记录智能分析\n工具方案：\n- MemoTrace（已被封，需寻找替代）\n- GitHub ChatLog项目\n- Coze工作流 + 自定义Prompt\n\n实践经验：\n一大口米分享了使用Coze工作流和PUA GPT进行群聊精华提取的具体方法，可自动生成需求列表和高价值信息梳理。\n\n来源： 潇湘妃子、一大口米等学员讨论\n\n学员项目创新亮点\n本日新增项目包括：\n- AI RPG文字冒险游戏：银河星游开发的沉浸式游戏体验\n- 配色网站：北开发的设计师工具\n- Echo Soulmate AI：涤生的AI伴侣应用\n- 自我觉察小工具：好甜的心理健康应用\n\nDeepSeek R1模型评测\n- 性能提升明显，但在复杂逻辑处理上仍有不足\n- 小排老师认为距离真正实用还有差距\n- 学员可持续关注后续版本迭代\n\n域名和SSL证书资源\n- spaceship.com支持支付宝购买域名\n- tld-list.com提供域名比价服务\n- Vercel和Cloudflare提供免费SSL证书\\n\\nCursor增强插件生态\n学员们积极探索Cursor扩展能力，银河星游分享的interactive-feedback-mcp插件可将单次调用扩展为3-5次对话，袁气森林的Review-Gate项目也能扩展请求次数。Moore助教强调通过官方Rules文档和社区目录获取最佳实践。\\n\\n1. Cursor高级功能深度探索\n   - MCP插件可扩展Cursor单次请求为3-5轮对话\n   - Rules配置支持/gen cursor rule命令自动生成\n   - 模型选择策略：免费模型分析+付费模型执行\n\n2. 图像生成API新突破\n   - Flux Kontext Pro被推荐为\"史上最强图像生成模型\"之一\n   - 效果媲美GPT-image-1且无需组织认证\n   - 即梦API免费活动即将结束，需抓紧使用\n\n3. API安全管理标准化流程\n   - 使用.env.local文件存储敏感信息\n   - 正确配置.gitignore避免泄露\n   - Next.js官方环境变量文档成为重要参考\\n视频音频处理\nAssembly AI\n- 功能：YouTube视频转录\n- 优势：$50免费体验额度\n- 使用方法：先提取音频再STT\n- 来源：进击的竹子、不晚分享\n\nGoogle Gemini API\n- 功能：视频理解和摘要\n- 文档：https://ai.google.dev/gemini-api/docs/video-understanding\n- Perry分享了Python代码示例\n- 来源：Moore助教推荐\n\n微信聊天记录智能分析\n工具方案：\n- MemoTrace（已被封，需寻找替代）\n- GitHub ChatLog项目\n- Coze工作流 + 自定义Prompt\n\n实践经验：\n一大口米分享了使用Coze工作流和PUA GPT进行群聊精华提取的具体方法，可自动生成需求列表和高价值信息梳理。\n\n来源： 潇湘妃子、一大口米等学员讨论\n\n学员项目创新亮点\n本日新增项目包括：\n- AI RPG文字冒险游戏：银河星游开发的沉浸式游戏体验\n- 配色网站：北开发的设计师工具\n- Echo Soulmate AI：涤生的AI伴侣应用\n- 自我觉察小工具：好甜的心理健康应用\n\nDeepSeek R1模型评测\n- 性能提升明显，但在复杂逻辑处理上仍有不足\n- 小排老师认为距离真正实用还有差距\n- 学员可持续关注后续版本迭代\n\n域名和SSL证书资源\n- spaceship.com支持支付宝购买域名\n- tld-list.com提供域名比价服务\n- Vercel和Cloudflare提供免费SSL证书\\n\\nAPI资源整合与分享\n社群内API资源分享达到新高度，涵盖图像生成（Flux Kontext Pro、即梦API）、视频处理（Google Gemini API、Assembly AI）、音乐生成（Suno API）等多个领域，为学员项目提供了丰富的技术支撑。\n\nAI编程工具\nCursor优化工具集\n- interactive-feedback-mcp：扩展单次调用为3-5轮对话\n- Review-Gate：扩展Cursor请求次数\n- ClickVibe插件：网页元素转Prompt，方便复刻网页\n- 来源：银河星游、袁气森林、大铭🌱\n\n模型选择策略\n- 免费模型：Gemini Flash 2.0/2.5, GPT-4o-mini, Grok 3-mini, DeepSeek\n- 付费模型：Claude 4.0/3.7 Sonnet（0.5-0.75倍请求计费）\n- 建议：ask模式用免费模型分析，agent模式用付费模型执行\n- 来源：Moore助教经验分享\n\n图像生成API\nFlux Kontext Pro ⭐推荐\n- 特点：史上最强图像生成模型之一，效果媲美GPT-image-1\n- 优势：无需组织认证，比GPT-image-1更易获取\n- 平台：Replicate (https://replicate.com/black-forest-labs/flux-kontext-pro)\n- 来源：Moore助教大力推荐\n\n即梦API\n- 用途：漫画生成、图像创作\n- 状态：免费活动即将结束\n- 链接：https://www.dmxapi.cn/seedream\n- 来源：李澹归提醒\n\nAPI Key安全管理完整方案\n标准化流程：\n1. 使用.env.local文件存储所有API Key\n2. 在.gitignore中添加.env.local规则\n3. 区分开发和生产环境配置\n4. 使用Next.js官方环境变量文档作为参考\n\nCursor专用安全措施：\n- 使用隐藏API的专用提示词文件\n- 配置项目级Rules避免意外暴露\n- 利用Git版本控制回滚不当修改\n\n来源： Moore助教、Min、小明助教等多人协作整理\\n\\nCursor使用最佳实践\n工作流优化：\n1. ask模式 + 免费模型：问题分析和理解\n2. agent模式 + 付费模型：具体代码执行\n3. 复杂修改前：让AI先提供思路和步骤\n4. 遇到卡顿：直接询问AI\"你卡住了吗？\"\n\nRules配置技巧：\n- 使用/gen cursor rule命令自动生成\n- 参考官方文档和社区目录\n- 配合Shadcn UI最佳实践文档使用\n\n来源： Moore助教系统化总结\\n\\nCursor增强插件生态\n学员们积极探索Cursor扩展能力，银河星游分享的interactive-feedback-mcp插件可将单次调用扩展为3-5次对话，袁气森林的Review-Gate项目也能扩展请求次数。Moore助教强调通过官方Rules文档和社区目录获取最佳实践。\\n\\n1. Cursor高级功能深度探索\n   - MCP插件可扩展Cursor单次请求为3-5轮对话\n   - Rules配置支持/gen cursor rule命令自动生成\n   - 模型选择策略：免费模型分析+付费模型执行\n\n2. 图像生成API新突破\n   - Flux Kontext Pro被推荐为\"史上最强图像生成模型\"之一\n   - 效果媲美GPT-image-1且无需组织认证\n   - 即梦API免费活动即将结束，需抓紧使用\n\n3. API安全管理标准化流程\n   - 使用.env.local文件存储敏感信息\n   - 正确配置.gitignore避免泄露\n   - Next.js官方环境变量文档成为重要参考\\n视频音频处理\nAssembly AI\n- 功能：YouTube视频转录\n- 优势：$50免费体验额度\n- 使用方法：先提取音频再STT\n- 来源：进击的竹子、不晚分享\n\nGoogle Gemini API\n- 功能：视频理解和摘要\n- 文档：https://ai.google.dev/gemini-api/docs/video-understanding\n- Perry分享了Python代码示例\n- 来源：Moore助教推荐\n\n微信聊天记录智能分析\n工具方案：\n- MemoTrace（已被封，需寻找替代）\n- GitHub ChatLog项目\n- Coze工作流 + 自定义Prompt\n\n实践经验：\n一大口米分享了使用Coze工作流和PUA GPT进行群聊精华提取的具体方法，可自动生成需求列表和高价值信息梳理。\n\n来源： 潇湘妃子、一大口米等学员讨论\n\n学员项目创新亮点\n本日新增项目包括：\n- AI RPG文字冒险游戏：银河星游开发的沉浸式游戏体验\n- 配色网站：北开发的设计师工具\n- Echo Soulmate AI：涤生的AI伴侣应用\n- 自我觉察小工具：好甜的心理健康应用\n\nDeepSeek R1模型评测\n- 性能提升明显，但在复杂逻辑处理上仍有不足\n- 小排老师认为距离真正实用还有差距\n- 学员可持续关注后续版本迭代\n\n域名和SSL证书资源\n- spaceship.com支持支付宝购买域名\n- tld-list.com提供域名比价服务\n- Vercel和Cloudflare提供免费SSL证书\\nAPI资源整合与分享\n社群内API资源分享达到新高度，涵盖图像生成（Flux Kontext Pro、即梦API）、视频处理（Google Gemini API、Assembly AI）、音乐生成（Suno API）等多个领域，为学员项目提供了丰富的技术支撑。\n\nAI编程工具\nCursor优化工具集\n- interactive-feedback-mcp：扩展单次调用为3-5轮对话\n- Review-Gate：扩展Cursor请求次数\n- ClickVibe插件：网页元素转Prompt，方便复刻网页\n- 来源：银河星游、袁气森林、大铭🌱\n\n模型选择策略\n- 免费模型：Gemini Flash 2.0/2.5, GPT-4o-mini, Grok 3-mini, DeepSeek\n- 付费模型：Claude 4.0/3.7 Sonnet（0.5-0.75倍请求计费）\n- 建议：ask模式用免费模型分析，agent模式用付费模型执行\n- 来源：Moore助教经验分享\n\n图像生成API\nFlux Kontext Pro ⭐推荐\n- 特点：史上最强图像生成模型之一，效果媲美GPT-image-1\n- 优势：无需组织认证，比GPT-image-1更易获取\n- 平台：Replicate (https://replicate.com/black-forest-labs/flux-kontext-pro)\n- 来源：Moore助教大力推荐\n\n即梦API\n- 用途：漫画生成、图像创作\n- 状态：免费活动即将结束\n- 链接：https://www.dmxapi.cn/seedream\n- 来源：李澹归提醒\n\nAPI Key安全管理完整方案\n标准化流程：\n1. 使用.env.local文件存储所有API Key\n2. 在.gitignore中添加.env.local规则\n3. 区分开发和生产环境配置\n4. 使用Next.js官方环境变量文档作为参考\n\nCursor专用安全措施：\n- 使用隐藏API的专用提示词文件\n- 配置项目级Rules避免意外暴露\n- 利用Git版本控制回滚不当修改\n\n来源： Moore助教、Min、小明助教等多人协作整理\\nCursor使用最佳实践\n工作流优化：\n1. ask模式 + 免费模型：问题分析和理解\n2. agent模式 + 付费模型：具体代码执行\n3. 复杂修改前：让AI先提供思路和步骤\n4. 遇到卡顿：直接询问AI\"你卡住了吗？\"\n\nRules配置技巧：\n- 使用/gen cursor rule命令自动生成\n- 参考官方文档和社区目录\n- 配合Shadcn UI最佳实践文档使用\n\n来源： Moore助教系统化总结\\n\\nQ1: Cursor与GitHub集成同步不一致怎么办？\nA: 建议使用GitHub Desktop作为备选方案。核心是理解Git版本控制的重要性，AI辅助编程时尤其需要Git来回滚不当修改。可以参考七天假分享的Git教程。\n\nQ2: 如何选择合适的图像生成API？\nA: 推荐Flux Kontext Pro，效果媲美GPT-image-1且无需组织认证。即梦API适合漫画生成但免费活动即将结束。根据项目需求和预算选择合适的服务商。\n\nQ3: Cursor Rules配置有什么技巧？\nA: 使用/gen cursor rule命令自动生成基础规则，然后参考官方文档和社区目录进行优化。结合Shadcn UI最佳实践文档可以获得更好的代码重构效果。\\n\\n1. Cursor高级功能深度探索\n   - MCP插件可扩展Cursor单次请求为3-5轮对话\n   - Rules配置支持/gen cursor rule命令自动生成\n   - 模型选择策略：免费模型分析+付费模型执行\n\n2. 图像生成API新突破\n   - Flux Kontext Pro被推荐为\"史上最强图像生成模型\"之一\n   - 效果媲美GPT-image-1且无需组织认证\n   - 即梦API免费活动即将结束，需抓紧使用\n\n3. API安全管理标准化流程\n   - 使用.env.local文件存储敏感信息\n   - 正确配置.gitignore避免泄露\n   - Next.js官方环境变量文档成为重要参考\\n视频音频处理\nAssembly AI\n- 功能：YouTube视频转录\n- 优势：$50免费体验额度\n- 使用方法：先提取音频再STT\n- 来源：进击的竹子、不晚分享\n\nGoogle Gemini API\n- 功能：视频理解和摘要\n- 文档：https://ai.google.dev/gemini-api/docs/video-understanding\n- Perry分享了Python代码示例\n- 来源：Moore助教推荐\n\n微信聊天记录智能分析\n工具方案：\n- MemoTrace（已被封，需寻找替代）\n- GitHub ChatLog项目\n- Coze工作流 + 自定义Prompt\n\n实践经验：\n一大口米分享了使用Coze工作流和PUA GPT进行群聊精华提取的具体方法，可自动生成需求列表和高价值信息梳理。\n\n来源： 潇湘妃子、一大口米等学员讨论\n\n学员项目创新亮点\n本日新增项目包括：\n- AI RPG文字冒险游戏：银河星游开发的沉浸式游戏体验\n- 配色网站：北开发的设计师工具\n- Echo Soulmate AI：涤生的AI伴侣应用\n- 自我觉察小工具：好甜的心理健康应用\n\nDeepSeek R1模型评测\n- 性能提升明显，但在复杂逻辑处理上仍有不足\n- 小排老师认为距离真正实用还有差距\n- 学员可持续关注后续版本迭代\n\n域名和SSL证书资源\n- spaceship.com支持支付宝购买域名\n- tld-list.com提供域名比价服务\n- Vercel和Cloudflare提供免费SSL证书\\n\\nAPI资源整合与分享\n社群内API资源分享达到新高度，涵盖图像生成（Flux Kontext Pro、即梦API）、视频处理（Google Gemini API、Assembly AI）、音乐生成（Suno API）等多个领域，为学员项目提供了丰富的技术支撑。\n\nAI编程工具\nCursor优化工具集\n- interactive-feedback-mcp：扩展单次调用为3-5轮对话\n- Review-Gate：扩展Cursor请求次数\n- ClickVibe插件：网页元素转Prompt，方便复刻网页\n- 来源：银河星游、袁气森林、大铭🌱\n\n模型选择策略\n- 免费模型：Gemini Flash 2.0/2.5, GPT-4o-mini, Grok 3-mini, DeepSeek\n- 付费模型：Claude 4.0/3.7 Sonnet（0.5-0.75倍请求计费）\n- 建议：ask模式用免费模型分析，agent模式用付费模型执行\n- 来源：Moore助教经验分享\n\n图像生成API\nFlux Kontext Pro ⭐推荐\n- 特点：史上最强图像生成模型之一，效果媲美GPT-image-1\n- 优势：无需组织认证，比GPT-image-1更易获取\n- 平台：Replicate (https://replicate.com/black-forest-labs/flux-kontext-pro)\n- 来源：Moore助教大力推荐\n\n即梦API\n- 用途：漫画生成、图像创作\n- 状态：免费活动即将结束\n- 链接：https://www.dmxapi.cn/seedream\n- 来源：李澹归提醒\n\nAPI Key安全管理完整方案\n标准化流程：\n1. 使用.env.local文件存储所有API Key\n2. 在.gitignore中添加.env.local规则\n3. 区分开发和生产环境配置\n4. 使用Next.js官方环境变量文档作为参考\n\nCursor专用安全措施：\n- 使用隐藏API的专用提示词文件\n- 配置项目级Rules避免意外暴露\n- 利用Git版本控制回滚不当修改\n\n来源： Moore助教、Min、小明助教等多人协作整理\\n\\nCursor使用最佳实践\n工作流优化：\n1. ask模式 + 免费模型：问题分析和理解\n2. agent模式 + 付费模型：具体代码执行\n3. 复杂修改前：让AI先提供思路和步骤\n4. 遇到卡顿：直接询问AI\"你卡住了吗？\"\n\nRules配置技巧：\n- 使用/gen cursor rule命令自动生成\n- 参考官方文档和社区目录\n- 配合Shadcn UI最佳实践文档使用\n\n来源： Moore助教系统化总结\\n\\n1. Cursor高级功能深度探索\n   - MCP插件可扩展Cursor单次请求为3-5轮对话\n   - Rules配置支持/gen cursor rule命令自动生成\n   - 模型选择策略：免费模型分析+付费模型执行\n\n2. 图像生成API新突破\n   - Flux Kontext Pro被推荐为\"史上最强图像生成模型\"之一\n   - 效果媲美GPT-image-1且无需组织认证\n   - 即梦API免费活动即将结束，需抓紧使用\n\n3. API安全管理标准化流程\n   - 使用.env.local文件存储敏感信息\n   - 正确配置.gitignore避免泄露\n   - Next.js官方环境变量文档成为重要参考\\n视频音频处理\nAssembly AI\n- 功能：YouTube视频转录\n- 优势：$50免费体验额度\n- 使用方法：先提取音频再STT\n- 来源：进击的竹子、不晚分享\n\nGoogle Gemini API\n- 功能：视频理解和摘要\n- 文档：https://ai.google.dev/gemini-api/docs/video-understanding\n- Perry分享了Python代码示例\n- 来源：Moore助教推荐\n\n微信聊天记录智能分析\n工具方案：\n- MemoTrace（已被封，需寻找替代）\n- GitHub ChatLog项目\n- Coze工作流 + 自定义Prompt\n\n实践经验：\n一大口米分享了使用Coze工作流和PUA GPT进行群聊精华提取的具体方法，可自动生成需求列表和高价值信息梳理。\n\n来源： 潇湘妃子、一大口米等学员讨论\n\n学员项目创新亮点\n本日新增项目包括：\n- AI RPG文字冒险游戏：银河星游开发的沉浸式游戏体验\n- 配色网站：北开发的设计师工具\n- Echo Soulmate AI：涤生的AI伴侣应用\n- 自我觉察小工具：好甜的心理健康应用\n\nDeepSeek R1模型评测\n- 性能提升明显，但在复杂逻辑处理上仍有不足\n- 小排老师认为距离真正实用还有差距\n- 学员可持续关注后续版本迭代\n\n域名和SSL证书资源\n- spaceship.com支持支付宝购买域名\n- tld-list.com提供域名比价服务\n- Vercel和Cloudflare提供免费SSL证书\\nAPI资源整合与分享\n社群内API资源分享达到新高度，涵盖图像生成（Flux Kontext Pro、即梦API）、视频处理（Google Gemini API、Assembly AI）、音乐生成（Suno API）等多个领域，为学员项目提供了丰富的技术支撑。\n\nAI编程工具\nCursor优化工具集\n- interactive-feedback-mcp：扩展单次调用为3-5轮对话\n- Review-Gate：扩展Cursor请求次数\n- ClickVibe插件：网页元素转Prompt，方便复刻网页\n- 来源：银河星游、袁气森林、大铭🌱\n\n模型选择策略\n- 免费模型：Gemini Flash 2.0/2.5, GPT-4o-mini, Grok 3-mini, DeepSeek\n- 付费模型：Claude 4.0/3.7 Sonnet（0.5-0.75倍请求计费）\n- 建议：ask模式用免费模型分析，agent模式用付费模型执行\n- 来源：Moore助教经验分享\n\n图像生成API\nFlux Kontext Pro ⭐推荐\n- 特点：史上最强图像生成模型之一，效果媲美GPT-image-1\n- 优势：无需组织认证，比GPT-image-1更易获取\n- 平台：Replicate (https://replicate.com/black-forest-labs/flux-kontext-pro)\n- 来源：Moore助教大力推荐\n\n即梦API\n- 用途：漫画生成、图像创作\n- 状态：免费活动即将结束\n- 链接：https://www.dmxapi.cn/seedream\n- 来源：李澹归提醒\n\nAPI Key安全管理完整方案\n标准化流程：\n1. 使用.env.local文件存储所有API Key\n2. 在.gitignore中添加.env.local规则\n3. 区分开发和生产环境配置\n4. 使用Next.js官方环境变量文档作为参考\n\nCursor专用安全措施：\n- 使用隐藏API的专用提示词文件\n- 配置项目级Rules避免意外暴露\n- 利用Git版本控制回滚不当修改\n\n来源： Moore助教、Min、小明助教等多人协作整理\\nCursor使用最佳实践\n工作流优化：\n1. ask模式 + 免费模型：问题分析和理解\n2. agent模式 + 付费模型：具体代码执行\n3. 复杂修改前：让AI先提供思路和步骤\n4. 遇到卡顿：直接询问AI\"你卡住了吗？\"\n\nRules配置技巧：\n- 使用/gen cursor rule命令自动生成\n- 参考官方文档和社区目录\n- 配合Shadcn UI最佳实践文档使用\n\n来源： Moore助教系统化总结\\n\\nQ1: Cursor与GitHub集成同步不一致怎么办？\nA: 建议使用GitHub Desktop作为备选方案。核心是理解Git版本控制的重要性，AI辅助编程时尤其需要Git来回滚不当修改。可以参考七天假分享的Git教程。\n\nQ2: 如何选择合适的图像生成API？\nA: 推荐Flux Kontext Pro，效果媲美GPT-image-1且无需组织认证。即梦API适合漫画生成但免费活动即将结束。根据项目需求和预算选择合适的服务商。\n\nQ3: Cursor Rules配置有什么技巧？\nA: 使用/gen cursor rule命令自动生成基础规则，然后参考官方文档和社区目录进行优化。结合Shadcn UI最佳实践文档可以获得更好的代码重构效果。",
+      "parsed": {
+        "companies": [],
+        "products": [
+          {
+            "type": "product",
+            "name": "- 模型选择策略",
+            "description": "免费模型分析+付费模型执行",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 功能",
+            "description": "YouTube视频转录",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 优势",
+            "description": "$50免费体验额度",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 使用方法",
+            "description": "先提取音频再STT",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 来源",
+            "description": "进击的竹子、不晚分享",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 功能",
+            "description": "视频理解和摘要",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 文档",
+            "description": "https://ai.google.dev/gemini-api/docs/video-understanding",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 来源",
+            "description": "Moore助教推荐",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "工具方案",
+            "description": "",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "实践经验",
+            "description": "",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "来源",
+            "description": "潇湘妃子、一大口米等学员讨论",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "本日新增项目包括",
+            "description": "",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- AI RPG文字冒险游戏",
+            "description": "银河星游开发的沉浸式游戏体验",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 配色网站",
+            "description": "北开发的设计师工具",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- Echo Soulmate AI",
+            "description": "涤生的AI伴侣应用",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 自我觉察小工具",
+            "description": "好甜的心理健康应用",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 模型选择策略",
+            "description": "免费模型分析+付费模型执行",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 功能",
+            "description": "YouTube视频转录",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 优势",
+            "description": "$50免费体验额度",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 使用方法",
+            "description": "先提取音频再STT",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 来源",
+            "description": "进击的竹子、不晚分享",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 功能",
+            "description": "视频理解和摘要",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 文档",
+            "description": "https://ai.google.dev/gemini-api/docs/video-understanding",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 来源",
+            "description": "Moore助教推荐",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "工具方案",
+            "description": "",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "实践经验",
+            "description": "",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "来源",
+            "description": "潇湘妃子、一大口米等学员讨论",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "本日新增项目包括",
+            "description": "",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- AI RPG文字冒险游戏",
+            "description": "银河星游开发的沉浸式游戏体验",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 配色网站",
+            "description": "北开发的设计师工具",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- Echo Soulmate AI",
+            "description": "涤生的AI伴侣应用",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 自我觉察小工具",
+            "description": "好甜的心理健康应用",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- interactive-feedback-mcp",
+            "description": "扩展单次调用为3-5轮对话",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- Review-Gate",
+            "description": "扩展Cursor请求次数",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- ClickVibe插件",
+            "description": "网页元素转Prompt，方便复刻网页",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 来源",
+            "description": "银河星游、袁气森林、大铭🌱",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 免费模型",
+            "description": "Gemini Flash 2.0/2.5, GPT-4o-mini, Grok 3-mini, DeepSeek",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 付费模型",
+            "description": "Claude 4.0/3.7 Sonnet（0.5-0.75倍请求计费）",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 建议",
+            "description": "ask模式用免费模型分析，agent模式用付费模型执行",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 来源",
+            "description": "Moore助教经验分享",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 特点",
+            "description": "史上最强图像生成模型之一，效果媲美GPT-image-1",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 优势",
+            "description": "无需组织认证，比GPT-image-1更易获取",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 平台",
+            "description": "Replicate (https://replicate.com/black-forest-labs/flux-kontext-pro)",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 来源",
+            "description": "Moore助教大力推荐",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 用途",
+            "description": "漫画生成、图像创作",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 状态",
+            "description": "免费活动即将结束",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 链接",
+            "description": "https://www.dmxapi.cn/seedream",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 来源",
+            "description": "李澹归提醒",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "标准化流程",
+            "description": "",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "Cursor专用安全措施",
+            "description": "",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "来源",
+            "description": "Moore助教、Min、小明助教等多人协作整理\\n\\nCursor使用最佳实践",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "工作流优化",
+            "description": "",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "1. ask模式 + 免费模型",
+            "description": "问题分析和理解",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "2. agent模式 + 付费模型",
+            "description": "具体代码执行",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "3. 复杂修改前",
+            "description": "让AI先提供思路和步骤",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "4. 遇到卡顿",
+            "description": "直接询问AI\"你卡住了吗？\"",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "Rules配置技巧",
+            "description": "",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "来源",
+            "description": "Moore助教系统化总结\\n\\nCursor增强插件生态",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 模型选择策略",
+            "description": "免费模型分析+付费模型执行",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 功能",
+            "description": "YouTube视频转录",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 优势",
+            "description": "$50免费体验额度",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 使用方法",
+            "description": "先提取音频再STT",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 来源",
+            "description": "进击的竹子、不晚分享",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 功能",
+            "description": "视频理解和摘要",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 文档",
+            "description": "https://ai.google.dev/gemini-api/docs/video-understanding",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 来源",
+            "description": "Moore助教推荐",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "工具方案",
+            "description": "",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "实践经验",
+            "description": "",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "来源",
+            "description": "潇湘妃子、一大口米等学员讨论",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "本日新增项目包括",
+            "description": "",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- AI RPG文字冒险游戏",
+            "description": "银河星游开发的沉浸式游戏体验",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 配色网站",
+            "description": "北开发的设计师工具",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- Echo Soulmate AI",
+            "description": "涤生的AI伴侣应用",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 自我觉察小工具",
+            "description": "好甜的心理健康应用",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- interactive-feedback-mcp",
+            "description": "扩展单次调用为3-5轮对话",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- Review-Gate",
+            "description": "扩展Cursor请求次数",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- ClickVibe插件",
+            "description": "网页元素转Prompt，方便复刻网页",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 来源",
+            "description": "银河星游、袁气森林、大铭🌱",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 免费模型",
+            "description": "Gemini Flash 2.0/2.5, GPT-4o-mini, Grok 3-mini, DeepSeek",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 付费模型",
+            "description": "Claude 4.0/3.7 Sonnet（0.5-0.75倍请求计费）",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 建议",
+            "description": "ask模式用免费模型分析，agent模式用付费模型执行",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 来源",
+            "description": "Moore助教经验分享",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 特点",
+            "description": "史上最强图像生成模型之一，效果媲美GPT-image-1",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 优势",
+            "description": "无需组织认证，比GPT-image-1更易获取",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 平台",
+            "description": "Replicate (https://replicate.com/black-forest-labs/flux-kontext-pro)",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 来源",
+            "description": "Moore助教大力推荐",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 用途",
+            "description": "漫画生成、图像创作",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 状态",
+            "description": "免费活动即将结束",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 链接",
+            "description": "https://www.dmxapi.cn/seedream",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 来源",
+            "description": "李澹归提醒",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "标准化流程",
+            "description": "",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "Cursor专用安全措施",
+            "description": "",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "来源",
+            "description": "Moore助教、Min、小明助教等多人协作整理\\nCursor使用最佳实践",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "工作流优化",
+            "description": "",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "1. ask模式 + 免费模型",
+            "description": "问题分析和理解",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "2. agent模式 + 付费模型",
+            "description": "具体代码执行",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "3. 复杂修改前",
+            "description": "让AI先提供思路和步骤",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "4. 遇到卡顿",
+            "description": "直接询问AI\"你卡住了吗？\"",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "Rules配置技巧",
+            "description": "",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "来源",
+            "description": "Moore助教系统化总结\\n\\nQ1: Cursor与GitHub集成同步不一致怎么办？",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 模型选择策略",
+            "description": "免费模型分析+付费模型执行",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 功能",
+            "description": "YouTube视频转录",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 优势",
+            "description": "$50免费体验额度",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 使用方法",
+            "description": "先提取音频再STT",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 来源",
+            "description": "进击的竹子、不晚分享",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 功能",
+            "description": "视频理解和摘要",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 文档",
+            "description": "https://ai.google.dev/gemini-api/docs/video-understanding",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 来源",
+            "description": "Moore助教推荐",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "工具方案",
+            "description": "",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "实践经验",
+            "description": "",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "来源",
+            "description": "潇湘妃子、一大口米等学员讨论",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "本日新增项目包括",
+            "description": "",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- AI RPG文字冒险游戏",
+            "description": "银河星游开发的沉浸式游戏体验",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 配色网站",
+            "description": "北开发的设计师工具",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- Echo Soulmate AI",
+            "description": "涤生的AI伴侣应用",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 自我觉察小工具",
+            "description": "好甜的心理健康应用",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- interactive-feedback-mcp",
+            "description": "扩展单次调用为3-5轮对话",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- Review-Gate",
+            "description": "扩展Cursor请求次数",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- ClickVibe插件",
+            "description": "网页元素转Prompt，方便复刻网页",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 来源",
+            "description": "银河星游、袁气森林、大铭🌱",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 免费模型",
+            "description": "Gemini Flash 2.0/2.5, GPT-4o-mini, Grok 3-mini, DeepSeek",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 付费模型",
+            "description": "Claude 4.0/3.7 Sonnet（0.5-0.75倍请求计费）",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 建议",
+            "description": "ask模式用免费模型分析，agent模式用付费模型执行",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 来源",
+            "description": "Moore助教经验分享",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 特点",
+            "description": "史上最强图像生成模型之一，效果媲美GPT-image-1",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 优势",
+            "description": "无需组织认证，比GPT-image-1更易获取",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 平台",
+            "description": "Replicate (https://replicate.com/black-forest-labs/flux-kontext-pro)",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 来源",
+            "description": "Moore助教大力推荐",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 用途",
+            "description": "漫画生成、图像创作",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 状态",
+            "description": "免费活动即将结束",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 链接",
+            "description": "https://www.dmxapi.cn/seedream",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 来源",
+            "description": "李澹归提醒",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "标准化流程",
+            "description": "",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "Cursor专用安全措施",
+            "description": "",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "来源",
+            "description": "Moore助教、Min、小明助教等多人协作整理\\n\\nCursor使用最佳实践",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "工作流优化",
+            "description": "",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "1. ask模式 + 免费模型",
+            "description": "问题分析和理解",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "2. agent模式 + 付费模型",
+            "description": "具体代码执行",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "3. 复杂修改前",
+            "description": "让AI先提供思路和步骤",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "4. 遇到卡顿",
+            "description": "直接询问AI\"你卡住了吗？\"",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "Rules配置技巧",
+            "description": "",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "来源",
+            "description": "Moore助教系统化总结\\n\\n1. Cursor高级功能深度探索",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 模型选择策略",
+            "description": "免费模型分析+付费模型执行",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 功能",
+            "description": "YouTube视频转录",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 优势",
+            "description": "$50免费体验额度",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 使用方法",
+            "description": "先提取音频再STT",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 来源",
+            "description": "进击的竹子、不晚分享",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 功能",
+            "description": "视频理解和摘要",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 文档",
+            "description": "https://ai.google.dev/gemini-api/docs/video-understanding",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 来源",
+            "description": "Moore助教推荐",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "工具方案",
+            "description": "",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "实践经验",
+            "description": "",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "来源",
+            "description": "潇湘妃子、一大口米等学员讨论",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "本日新增项目包括",
+            "description": "",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- AI RPG文字冒险游戏",
+            "description": "银河星游开发的沉浸式游戏体验",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 配色网站",
+            "description": "北开发的设计师工具",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- Echo Soulmate AI",
+            "description": "涤生的AI伴侣应用",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 自我觉察小工具",
+            "description": "好甜的心理健康应用",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- interactive-feedback-mcp",
+            "description": "扩展单次调用为3-5轮对话",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- Review-Gate",
+            "description": "扩展Cursor请求次数",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- ClickVibe插件",
+            "description": "网页元素转Prompt，方便复刻网页",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 来源",
+            "description": "银河星游、袁气森林、大铭🌱",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 免费模型",
+            "description": "Gemini Flash 2.0/2.5, GPT-4o-mini, Grok 3-mini, DeepSeek",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 付费模型",
+            "description": "Claude 4.0/3.7 Sonnet（0.5-0.75倍请求计费）",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 建议",
+            "description": "ask模式用免费模型分析，agent模式用付费模型执行",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 来源",
+            "description": "Moore助教经验分享",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 特点",
+            "description": "史上最强图像生成模型之一，效果媲美GPT-image-1",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 优势",
+            "description": "无需组织认证，比GPT-image-1更易获取",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 平台",
+            "description": "Replicate (https://replicate.com/black-forest-labs/flux-kontext-pro)",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 来源",
+            "description": "Moore助教大力推荐",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 用途",
+            "description": "漫画生成、图像创作",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 状态",
+            "description": "免费活动即将结束",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 链接",
+            "description": "https://www.dmxapi.cn/seedream",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "- 来源",
+            "description": "李澹归提醒",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "标准化流程",
+            "description": "",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "Cursor专用安全措施",
+            "description": "",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "来源",
+            "description": "Moore助教、Min、小明助教等多人协作整理\\nCursor使用最佳实践",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "工作流优化",
+            "description": "",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "1. ask模式 + 免费模型",
+            "description": "问题分析和理解",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "2. agent模式 + 付费模型",
+            "description": "具体代码执行",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "3. 复杂修改前",
+            "description": "让AI先提供思路和步骤",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "4. 遇到卡顿",
+            "description": "直接询问AI\"你卡住了吗？\"",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "Rules配置技巧",
+            "description": "",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "来源",
+            "description": "Moore助教系统化总结\\n\\nQ1: Cursor与GitHub集成同步不一致怎么办？",
+            "source": null
+          }
+        ],
+        "revenue": []
+      }
+    },
+    "实用资源": {
+      "raw": "- AI模型/API相关：\n    - DeepSeek R1评测文章 (by Xyy-QQQ): 链接\n    - Assembly AI (视频转文字，有$50体验金): 进击的竹子、不晚提及\n    - yt-dlp (Python库，YouTube字幕提取): 不晚分享\n    - Google Gemini API视频理解文档 (by Moore): https://ai.google.dev/gemini-api/docs/video-understanding?hl=zh-cn\n    - Flux Kontext Pro图像编辑API (by Moore): Replicate: https://replicate.com/black-forest-labs/flux-kontext-pro, 官方: https://bfl.ai/models/flux-kontext\n    - OpenAI Image API指南 (by Moore): https://platform.openai.com/docs/guides/image-generation?image-generation-model=gpt-image-1\n    - Suno API GitHub (by Xyy-QQQ): https://github.com/gcui-art/suno-api/blob/main/README_CN.md\n    - 即梦API (by 李澹归): https://www.dmxapi.cn/seedream\n    - IPQuality脚本 (IP质量检测, by shine_forever): https://github.com/xykt/IPQuality\n    - Coze工作流及群聊精华提取Prompt (by 一大口米): 聊天记录 (PUA GPT获取需求列表)\n  - Cursor增强与教程：\n    - Cursor Rules官方文档 (by Moore): https://docs.cursor.com/context/rules\n    - Cursor Rules社区目录 (by Moore): https://cursor.directory/\n    - Cursor使用技巧Bilibili教程 (by 蒙奇): https://www.bilibili.com/video/BV1ZvEDzKEQb/, https://www.bilibili.com/video/BV1yorUYWEGD/\n    - Cursor MCP插件 - interactive-feedback-mcp (by 银河星游): https://github.com/noopstudios/interactive-feedback-mcp (含配置命令)\n    - Cursor MCP插件 - Review-Gate (by 袁气森林): https://github.com/LakshmanTurlapati/Review-Gate\n    - ClickVibe插件 (网页元素转Prompt, by 大铭🌱): 群内分享了zip安装包 (v0.2.1, v0.2.2, v0.2.3)\n    - 隐藏API Key的Cursor提示词 (by Min): 群内分享了.md文件\n    - Shadcn UI最佳实践 for Cursor (by 李江): 群内分享了.md文件\n  - 账号/支付/域名：\n    - 1美金/月住宅ISP教程 (by Wendy): https://wm1881zs6s.feishu.cn/docx/TXsadzLkXog9QixeoGtccwKWnxe\n    - PockytShop (支付宝小程序，充值美区Apple ID): DieselNiu, 夕远提及\n    - Spaceship.com (域名购买，支持支付宝): 银河星游分享\n    - tld-list.com (域名比价): 银河星游分享\n    - Lovart.ai邀请码: 国际范～, 轨迹, 孙金鑫分享\n    - Flowith.net邀请码: 姚盛旺, 舒未读分享\n  - 其他实用文章/工具：\n    - 刘小排老师文章《如何提高做产品的成功率？》 (by 陈旭): 链接\n    - Lovable官方视频 - 8分钟修复糟糕网站 (by Moore): https://lovable.dev/video/can-ai-fix-the-worst-website-in-8-minutes\n    - 群聊历史智能搜索助手 (by 袁气森林): https://chat.shenhaiquan.org/",
+      "parsed": [
+        {
+          "type": "text",
+          "text": "- AI模型/API相关：\n    - DeepSeek R1评测文章 (by Xyy-QQQ): 链接\n    - Assembly AI (视频转文字，有$50体验金): 进击的竹子、不晚提及\n    - yt-dlp (Python库，YouTube字幕提取): 不晚分享\n    - Google Gemini API视频理解文档 (by Moore): https://ai.google.dev/gemini-api/docs/video-understanding?hl=zh-cn\n    - Flux Kontext Pro图像编辑API (by Moore): Replicate: https://replicate.com/black-forest-labs/flux-kontext-pro, 官方: https://bfl.ai/models/flux-kontext\n    - OpenAI Image API指南 (by Moore): https://platform.openai.com/docs/guides/image-generation?image-generation-model=gpt-image-1\n    - Suno API GitHub (by Xyy-QQQ): https://github.com/gcui-art/suno-api/blob/main/README_CN.md\n    - 即梦API (by 李澹归): https://www.dmxapi.cn/seedream\n    - IPQuality脚本 (IP质量检测, by shine_forever): https://github.com/xykt/IPQuality\n    - Coze工作流及群聊精华提取Prompt (by 一大口米): 聊天记录 (PUA GPT获取需求列表)\n  - Cursor增强与教程：\n    - Cursor Rules官方文档 (by Moore): https://docs.cursor.com/context/rules\n    - Cursor Rules社区目录 (by Moore): https://cursor.directory/\n    - Cursor使用技巧Bilibili教程 (by 蒙奇): https://www.bilibili.com/video/BV1ZvEDzKEQb/, https://www.bilibili.com/video/BV1yorUYWEGD/\n    - Cursor MCP插件 - interactive-feedback-mcp (by 银河星游): https://github.com/noopstudios/interactive-feedback-mcp (含配置命令)\n    - Cursor MCP插件 - Review-Gate (by 袁气森林): https://github.com/LakshmanTurlapati/Review-Gate\n    - ClickVibe插件 (网页元素转Prompt, by 大铭🌱): 群内分享了zip安装包 (v0.2.1, v0.2.2, v0.2.3)\n    - 隐藏API Key的Cursor提示词 (by Min): 群内分享了.md文件\n    - Shadcn UI最佳实践 for Cursor (by 李江): 群内分享了.md文件\n  - 账号/支付/域名：\n    - 1美金/月住宅ISP教程 (by Wendy): https://wm1881zs6s.feishu.cn/docx/TXsadzLkXog9QixeoGtccwKWnxe\n    - PockytShop (支付宝小程序，充值美区Apple ID): DieselNiu, 夕远提及\n    - Spaceship.com (域名购买，支持支付宝): 银河星游分享\n    - tld-list.com (域名比价): 银河星游分享\n    - Lovart.ai邀请码: 国际范～, 轨迹, 孙金鑫分享\n    - Flowith.net邀请码: 姚盛旺, 舒未读分享\n  - 其他实用文章/工具：\n    - 刘小排老师文章《如何提高做产品的成功率？》 (by 陈旭): 链接\n    - Lovable官方视频 - 8分钟修复糟糕网站 (by Moore): https://lovable.dev/video/can-ai-fix-the-worst-website-in-8-minutes\n    - 群聊历史智能搜索助手 (by 袁气森林): https://chat.shenhaiquan.org/"
+        }
+      ]
+    },
+    "价格情报站": {
+      "raw": "    - Assembly AI： 进击的竹子和不晚分享了使用Assembly AI进行YouTube视频转录的经验（先提取音频再STT），并提及有$50免费活动额度。\n    - Assembly AI (视频转文字，有$50体验金): 进击的竹子、不晚提及\n- 前端框架与技术栈选择： React+Vite与Next.js的差异，以及项目迁移的技术成本。",
+      "parsed": [
+        {
+          "type": "text",
+          "text": "- Assembly AI： 进击的竹子和不晚分享了使用Assembly AI进行YouTube视频转录的经验（先提取音频再STT），并提及有$50免费活动额度。"
+        },
+        {
+          "type": "text",
+          "text": "- Assembly AI (视频转文字，有$50体验金): 进击的竹子、不晚提及"
+        },
+        {
+          "type": "text",
+          "text": "- 前端框架与技术栈选择： React+Vite与Next.js的差异，以及项目迁移的技术成本。"
+        }
+      ]
+    },
+    "热门问答": {
+      "raw": "- API Key安全与环境变量配置： 仍然是学员关注的重点，尤其是在Vercel部署时如何正确配置环境变量。\n- Cursor与GitHub集成： Max等学员遇到Cursor提交与GitHub Desktop同步不一致的问题。\n- Cursor高级功能使用： Stagewise插件的稳定性、MCP插件的配置与效果、Rules的正确编写和应用。\n- 工具/API的 क्षेत्रीय限制与网络问题： 如OpenRouter连接失败，部分服务需特定节点访问。\n- AI辅助编程的局限性： Cursor等工具在修改UI或复杂逻辑时可能破坏原有功能，需要人工判断和Git回滚。\n- 前端框架与技术栈选择： React+Vite与Next.js的差异，以及项目迁移的技术成本。\n【社群动态与官方指导】\n- 学员分享会： 一生荣禄晚间进行了“0代码0英语基础新手第一个AI Demo”的分享，获得了学员的积极反馈。\n- 资源共建与共享： 大铭🌱分享自研的ClickVibe插件，多位学员分享Cursor MCP配置经验和各类API、工具的邀请码及教程，体现了社群的互助精神。\n- 官方答疑与指导： 刘小排老师、Moore助教、小明助教等持续在群内解答学员的技术疑问，提供学习路径和资源指引，强调了独立思考和利用AI解决问题的重要性。\n【待关注问题】\n- API Key安全配置的标准化流程： 针对不同开发工具和部署平台，提供更清晰、标准化的API Key管理教程。\n- Cursor高级功能（MCP、Rules）的系统化教学： 帮助学员更好地利用这些功能提升编程效率。\n- 前端技术栈选择与迁移指南： 对于不同原型工具生成的技术栈，提供更明确的优劣对比和迁移到Next.js等主流框架的指导。\n- 网络环境与工具访问： 持续关注并收集学员在访问海外AI服务时遇到的网络问题，提供可行的解决方案或备选资源。",
+      "parsed": [
+        {
+          "type": "text",
+          "text": "- API Key安全与环境变量配置： 仍然是学员关注的重点，尤其是在Vercel部署时如何正确配置环境变量。\n- Cursor与GitHub集成： Max等学员遇到Cursor提交与GitHub Desktop同步不一致的问题。\n- Cursor高级功能使用： Stagewise插件的稳定性、MCP插件的配置与效果、Rules的正确编写和应用。\n- 工具/API的 क्षेत्रीय限制与网络问题： 如OpenRouter连接失败，部分服务需特定节点访问。\n- AI辅助编程的局限性： Cursor等工具在修改UI或复杂逻辑时可能破坏原有功能，需要人工判断和Git回滚。\n- 前端框架与技术栈选择： React+Vite与Next.js的差异，以及项目迁移的技术成本。\n【社群动态与官方指导】\n- 学员分享会： 一生荣禄晚间进行了“0代码0英语基础新手第一个AI Demo”的分享，获得了学员的积极反馈。\n- 资源共建与共享： 大铭🌱分享自研的ClickVibe插件，多位学员分享Cursor MCP配置经验和各类API、工具的邀请码及教程，体现了社群的互助精神。\n- 官方答疑与指导： 刘小排老师、Moore助教、小明助教等持续在群内解答学员的技术疑问，提供学习路径和资源指引，强调了独立思考和利用AI解决问题的重要性。\n【待关注问题】\n- API Key安全配置的标准化流程： 针对不同开发工具和部署平台，提供更清晰、标准化的API Key管理教程。\n- Cursor高级功能（MCP、Rules）的系统化教学： 帮助学员更好地利用这些功能提升编程效率。\n- 前端技术栈选择与迁移指南： 对于不同原型工具生成的技术栈，提供更明确的优劣对比和迁移到Next.js等主流框架的指导。\n- 网络环境与工具访问： 持续关注并收集学员在访问海外AI服务时遇到的网络问题，提供可行的解决方案或备选资源。"
+        }
+      ]
+    },
+    "风险提醒": {
+      "raw": "风险类型：工具依赖风险\n影响范围：过度依赖AI工具可能影响基础编程能力\n应对建议：保持传统编程技能的训练，合理使用AI辅助工具",
+      "parsed": [
+        {
+          "type": "text",
+          "text": "风险类型：工具依赖风险",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "影响范围：过度依赖AI工具可能影响基础编程能力",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "应对建议：保持传统编程技能的训练，合理使用AI辅助工具",
+          "source": null
+        }
+      ]
+    }
+  },
+  "source": "原始文档",
+  "originalFile": "2025-05-30.md"
+}

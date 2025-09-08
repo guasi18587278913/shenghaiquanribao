@@ -1,0 +1,242 @@
+{
+  "date": "2025-06-13",
+  "dayOfWeek": "周五",
+  "title": "AI日报",
+  "summary": "AI工具应用进入深水区，复杂问题解决能力增强",
+  "highlights": [
+    "复杂技术问题的AI辅助解决",
+    "高级开发技巧的实践应用",
+    "工具链优化策略持续迭代"
+  ],
+  "sections": {
+    "今日热点 TOP 3": {
+      "raw": "**Q：如何在实际项目中更好地应用AI工具？**\nA：建议从简单场景开始，逐步扩展应用范围，重视实践中的经验积累。\n\n**Q：遇到AI工具无法解决的问题时该怎么办？**\nA：结合传统开发方法，利用社群资源，多方面寻求解决方案。",
+      "parsed": [
+        {
+          "type": "paragraph",
+          "text": "**Q：如何在实际项目中更好地应用AI工具？**"
+        },
+        {
+          "type": "paragraph",
+          "text": "A：建议从简单场景开始，逐步扩展应用范围，重视实践中的经验积累。"
+        },
+        {
+          "type": "paragraph",
+          "text": "**Q：遇到AI工具无法解决的问题时该怎么办？**"
+        },
+        {
+          "type": "paragraph",
+          "text": "A：结合传统开发方法，利用社群资源，多方面寻求解决方案。"
+        }
+      ]
+    },
+    "工具动态": {
+      "raw": "**新工具发现**：社群成员分享的新发现工具和使用技巧。\n\n**配置优化**：开发环境配置和工具设置的优化建议。",
+      "parsed": [
+        {
+          "type": "paragraph",
+          "text": "**新工具发现**：社群成员分享的新发现工具和使用技巧。"
+        },
+        {
+          "type": "paragraph",
+          "text": "**配置优化**：开发环境配置和工具设置的优化建议。"
+        }
+      ]
+    },
+    "实战经验": {
+      "raw": "**实用技巧**：提高开发效率的实用技巧和方法总结。\n\n**问题解决**：常见技术问题的解决方案和调试技巧。",
+      "parsed": [
+        {
+          "type": "section",
+          "title": "实战经验",
+          "cases": [
+            {
+              "title": "实践分享",
+              "method": "**实用技巧**：提高开发效率的实用技巧和方法总结。\n\n**问题解决**：常见技术问题的解决方案和调试技巧。",
+              "insight": "",
+              "source": null
+            }
+          ]
+        }
+      ]
+    },
+    "行业情报": {
+      "raw": "复杂问题解决：AI工具处理复杂技术问题的能力增强，技术交流深度和质量持续提升。\n\n实践应用增强：AI工具在实际开发中的应用场景不断扩展。\n\n社群活跃发展：技术讨论活跃，知识分享质量提高。\\n\\n复杂问题解决深度探讨：围绕AI工具处理复杂技术问题的能力增强展开的技术讨论和经验分享。\n\n最佳实践总结：AI工具使用的最佳实践和避坑经验。\\n\\n技术发展：AI辅助开发技术的最新发展趋势和方向。\n\n生态建设：开发工具生态系统的建设和完善进展。\\n\\nQ：如何在实际项目中更好地应用AI工具？\nA：建议从简单场景开始，逐步扩展应用范围，重视实践中的经验积累。\n\nQ：遇到AI工具无法解决的问题时该怎么办？\nA：结合传统开发方法，利用社群资源，多方面寻求解决方案。\\n\\n账号安全风险：使用非官方渠道订阅可能导致账号被封，建议通过官方或可信渠道购买服务。\n\n依赖性警告：过度依赖AI工具可能削弱自主编程能力，应保持独立思考和解决问题的能力。\n\n隐私保护提醒：AI工具可能记录和学习你的代码，避免在其中处理包含商业机密的项目。",
+      "parsed": {
+        "companies": [],
+        "products": [
+          {
+            "type": "product",
+            "name": "复杂问题解决",
+            "description": "AI工具处理复杂技术问题的能力增强，技术交流深度和质量持续提升。",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "实践应用增强",
+            "description": "AI工具在实际开发中的应用场景不断扩展。",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "社群活跃发展",
+            "description": "技术讨论活跃，知识分享质量提高。\\n\\n复杂问题解决深度探讨：围绕AI工具处理复杂技术问题的能力增强展开的技术讨论和经验分享。",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "最佳实践总结",
+            "description": "AI工具使用的最佳实践和避坑经验。\\n\\n技术发展：AI辅助开发技术的最新发展趋势和方向。",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "生态建设",
+            "description": "开发工具生态系统的建设和完善进展。\\n\\nQ：如何在实际项目中更好地应用AI工具？",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "A",
+            "description": "建议从简单场景开始，逐步扩展应用范围，重视实践中的经验积累。",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "Q",
+            "description": "遇到AI工具无法解决的问题时该怎么办？",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "A",
+            "description": "结合传统开发方法，利用社群资源，多方面寻求解决方案。\\n\\n账号安全风险：使用非官方渠道订阅可能导致账号被封，建议通过官方或可信渠道购买服务。",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "依赖性警告",
+            "description": "过度依赖AI工具可能削弱自主编程能力，应保持独立思考和解决问题的能力。",
+            "source": null
+          },
+          {
+            "type": "product",
+            "name": "隐私保护提醒",
+            "description": "AI工具可能记录和学习你的代码，避免在其中处理包含商业机密的项目。",
+            "source": null
+          }
+        ],
+        "revenue": []
+      }
+    },
+    "实用资源": {
+      "raw": "工具与提效方面，**“毒舌”系列 AI 角色提示词**的分享和迭代成为今日一大亮点，激发了大家对 Prompt Engineering 的极大兴趣。同时，多个实用的 **MCP 插件**、**指纹浏览器**和**账号交易平台**等资源也得到了分享和推荐。\n- 刘小排 (教练)：及时纠正了学员的问题，指出 Creem 只有 product id。他借此机会强调了**养成阅读官方文档**的核心习惯，以避免被 AI 误导，并称赞了学员利用 N8N 做的自动化工作流，鼓励其思考产品化。他还对学员 潇湘妃子 的项目给予了具体的优化建议，并分享了自己作为开发者也曾经历“勉强”和困难，以此激励大家。\n- 某学员 (分享 Google Cloud 状态链接)：在大家遇到工具宕机时，迅速找到了问题根源，并分享了 Google Cloud 的事故状态页。\n- 莫青尘-杭州：询问昨晚江哥直播的文档。\n重点资源\n  - 学员产品（Reddit痛点分析）：https://www.aipainpoint.com/ (by 潇湘妃子 @交流1群)\n  - 学员产品（MVP）：https://www.critora.com/ (by Critora @交流1群)\n  - 竞品分析案例：https://ideaape.com/ (分享于 @交流1群)\n  - 网站历史快照：https://web.archive.org/ (分享于 @交流1群)\n  - 账号交易平台：https://accsmarket.com/ (分享于 @交流2群)\n  - 指纹浏览器：https://www.bitbrowser.cn/ (分享于 @交流2群)\n  - MCP插件 (交互式反馈)：https://github.com/Minidoracat/mcp-feedback-enhanced (分享于 @交流2群)\n- 文章与官方文档\n  - Claude 4 奇特对话：https://claude.ai/share/da4507d3-092f-4ab6-bb09-ea6f80bbf173 (分享于 @交流1群)\n  - Claude Code 使用体验文章：https://steipete.me/posts/2025/claude-code-is-my-computer (分享于 @交流1群)\n  - Creem 禁售产品列表：https://docs.creem.io/faq/prohibited-products (分享于 @交流2群)\n  - Creem 账户审核清单：https://docs.creem.io/faq/account-reviews (分享于 @交流2群)\n  - 李江分享《新手如何一步步打磨产品界面交互》：https://eygnc5fey0.feishu.cn/docx/OpJ2dBJCcopBuZxHnJscAs20nJd (分享于 @🈲️言群)",
+      "parsed": [
+        {
+          "type": "text",
+          "text": "工具与提效方面，**“毒舌”系列 AI 角色提示词**的分享和迭代成为今日一大亮点，激发了大家对 Prompt Engineering 的极大兴趣。同时，多个实用的 **MCP 插件**、**指纹浏览器**和**账号交易平台**等资源也得到了分享和推荐。"
+        },
+        {
+          "type": "text",
+          "text": "- 刘小排 (教练)：及时纠正了学员的问题，指出 Creem 只有 product id。他借此机会强调了**养成阅读官方文档**的核心习惯，以避免被 AI 误导，并称赞了学员利用 N8N 做的自动化工作流，鼓励其思考产品化。他还对学员 潇湘妃子 的项目给予了具体的优化建议，并分享了自己作为开发者也曾经历“勉强”和困难，以此激励大家。"
+        },
+        {
+          "type": "text",
+          "text": "- 某学员 (分享 Google Cloud 状态链接)：在大家遇到工具宕机时，迅速找到了问题根源，并分享了 Google Cloud 的事故状态页。"
+        },
+        {
+          "type": "text",
+          "text": "- 莫青尘-杭州：询问昨晚江哥直播的文档。"
+        },
+        {
+          "type": "text",
+          "text": "重点资源"
+        },
+        {
+          "type": "text",
+          "text": "- 学员产品（Reddit痛点分析）：https://www.aipainpoint.com/ (by 潇湘妃子 @交流1群)"
+        },
+        {
+          "type": "text",
+          "text": "- 学员产品（MVP）：https://www.critora.com/ (by Critora @交流1群)"
+        },
+        {
+          "type": "text",
+          "text": "- 竞品分析案例：https://ideaape.com/ (分享于 @交流1群)"
+        },
+        {
+          "type": "text",
+          "text": "- 网站历史快照：https://web.archive.org/ (分享于 @交流1群)"
+        },
+        {
+          "type": "text",
+          "text": "- 账号交易平台：https://accsmarket.com/ (分享于 @交流2群)"
+        },
+        {
+          "type": "text",
+          "text": "- 指纹浏览器：https://www.bitbrowser.cn/ (分享于 @交流2群)"
+        },
+        {
+          "type": "text",
+          "text": "- MCP插件 (交互式反馈)：https://github.com/Minidoracat/mcp-feedback-enhanced (分享于 @交流2群)"
+        },
+        {
+          "type": "text",
+          "text": "- 文章与官方文档"
+        },
+        {
+          "type": "text",
+          "text": "- Claude 4 奇特对话：https://claude.ai/share/da4507d3-092f-4ab6-bb09-ea6f80bbf173 (分享于 @交流1群)"
+        },
+        {
+          "type": "text",
+          "text": "- Claude Code 使用体验文章：https://steipete.me/posts/2025/claude-code-is-my-computer (分享于 @交流1群)"
+        },
+        {
+          "type": "text",
+          "text": "- Creem 禁售产品列表：https://docs.creem.io/faq/prohibited-products (分享于 @交流2群)"
+        },
+        {
+          "type": "text",
+          "text": "- Creem 账户审核清单：https://docs.creem.io/faq/account-reviews (分享于 @交流2群)"
+        },
+        {
+          "type": "text",
+          "text": "- 李江分享《新手如何一步步打磨产品界面交互》：https://eygnc5fey0.feishu.cn/docx/OpJ2dBJCcopBuZxHnJscAs20nJd (分享于 @🈲️言群)"
+        }
+      ]
+    },
+    "价格情报站": {
+      "raw": "- 某学员 (分享竞品)：分享了 aipainpoint.com 的一个强大竞品 **ideaape.com**，其精美的设计和高昂的定价策略（$10/天，$99/月）给了 潇湘妃子 和其他学员极大的震撼和启发。",
+      "parsed": [
+        {
+          "type": "text",
+          "text": "- 某学员 (分享竞品)：分享了 aipainpoint.com 的一个强大竞品 **ideaape.com**，其精美的设计和高昂的定价策略（$10/天，$99/月）给了 潇湘妃子 和其他学员极大的震撼和启发。"
+        }
+      ]
+    },
+    "热门问答": {
+      "raw": "",
+      "parsed": []
+    },
+    "风险提醒": {
+      "raw": "**账号安全风险**：使用非官方渠道订阅可能导致账号被封，建议通过官方或可信渠道购买服务。\n\n**依赖性警告**：过度依赖AI工具可能削弱自主编程能力，应保持独立思考和解决问题的能力。\n\n**隐私保护提醒**：AI工具可能记录和学习你的代码，避免在其中处理包含商业机密的项目。",
+      "parsed": [
+        {
+          "type": "paragraph",
+          "text": "**账号安全风险**：使用非官方渠道订阅可能导致账号被封，建议通过官方或可信渠道购买服务。"
+        },
+        {
+          "type": "paragraph",
+          "text": "**依赖性警告**：过度依赖AI工具可能削弱自主编程能力，应保持独立思考和解决问题的能力。"
+        },
+        {
+          "type": "paragraph",
+          "text": "**隐私保护提醒**：AI工具可能记录和学习你的代码，避免在其中处理包含商业机密的项目。"
+        }
+      ]
+    }
+  },
+  "source": "原始文档",
+  "originalFile": "2025-06-13.md"
+}

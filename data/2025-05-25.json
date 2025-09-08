@@ -1,0 +1,84 @@
+{
+  "date": "2025-05-25",
+  "title": "AI编程学习日报",
+  "description": "【群聊概览】\n今日两大AI编程交流群热度持续，学员们围绕AI工具的选购与配置、项目开发实践、API调用及账号问题进行了深入的交流和积极的互助。项目方面，“吵架包赢”系列应用依旧是热门主题，同时涌现了如“AI面试官”、“图片编辑器”、“哄女友助手”、“末日生存游戏”、“美国地址生成器”以及更为实用向的“中小学生课堂点名系统”、“JSON转Dart代码生成器”等多样化作品。技术探讨重点集中在前端原型工...",
+  "sections": {
+    "今日热点 TOP 3": {
+      "raw": "【群聊概览】\n【高价值信息梳理】",
+      "parsed": [
+        {
+          "title": "要点1",
+          "content": "【群聊概览】\n【高价值信息梳理】",
+          "source": null
+        }
+      ]
+    },
+    "工具动态": {
+      "raw": "今日两大AI编程交流群热度持续，学员们围绕AI工具的选购与配置、项目开发实践、API调用及账号问题进行了深入的交流和积极的互助。项目方面，“吵架包赢”系列应用依旧是热门主题，同时涌现了如“AI面试官”、“图片编辑器”、“哄女友助手”、“末日生存游戏”、“美国地址生成器”以及更为实用向的“中小学生课堂点名系统”、“JSON转Dart代码生成器”等多样化作品。技术探讨重点集中在前端原型工具（特别是Bolt的稳定性问题及Lovable、V0.dev的良好体验）、AI编程辅助工具（Cursor的额度管理、模型选择和问题解决）、API的选择与调试（如OpenRouter、DeepSeek）以及各类账号（Dia、Cursor教育优惠）的获取与使用。社群成员自发组织的“作业导航站”和“群聊信息学习网站”获得了积极反响，进一步提升了社群的学习效率和知识沉淀。\n工具选择与使用心得：\n- 原型/前端生成：\n- Bolt.new： 依然是学员们尝试的首选之一，但API调用和部署报错问题频发，导致许多学员受挫。博子分享了用Bolt制作的多个小游戏和应用，但也提及了其不稳定性。宋仪Lora、浮生、Noah Wong等都遇到了Bolt的报错或额度耗尽问题。小排老师再次强调Bolt不适合处理API后端逻辑。有学员反馈某鱼有100元/年的兑换码（来自Lenny's Newsletter）。\n- Cursor：\n- 计费与模型选择： 讨论了年度会员（如Xyy-QQQ的150元版）和教育优惠（徐文清、青竹等在闲鱼寻找）。Liz遇到20刀额度不足问题，乐天建议关闭按量收费和Max模型。小李F刀分享了对快速/慢速请求和模型消耗的理解。Moore助教指出Claude 4.0 有Think模式(0.75x)和普通模式(0.5x)。小陈老师提问如何不按次数扣费。\n- 问题与技巧： 毛韩反映切换账号后一度很慢。Noah Wong遇到Cursor修改Bolt代码长时间运行无果（杏仁建议新开会话）。叫我果果遇到Cursor瞎改代码的问题（“我也不知道叫啥好”建议添加Cursor Rules）。张柯Ker强调氪金后Claude 4.0比3.7效率高得多。\n- 配置： 浮梦遇到Cursor生成的规则无法自用的问题（后通过设置解决）。\n- Dia浏览器：\n- 邀请码/注册： 仍有学员求邀请码（轨迹、小飞、阿村伊、Planetpics、轩辕、如实、Gary孙）。多位学员（PeterZEN、🌊、云一、蘑菇ᯤ⁶ᴳ、张热烈啊、袁气森林、半尘、浮梦）提供邀请或指出可直接用edu邮箱注册，邀请码非必需。云一发现邀请码可让Google邮箱用户注册。\n- API选择与调用：\n- 服务商与模型：\n- OpenRouter： HP遇到API调用失败（李毅指出DeepSeek V3免费额度可用）。徐文清遇到API Key失效且充值无效，Moore助教指导了正确使用方法。\n- DeepSeek： 莫青尘反映DeepSeek R1较慢（刘小排建议不用Thinking模式，换V3）。正义小黄分享了Bolt成功对接DeepSeek V3的经验。\n- GPT-4o： Joker遇到个人Key与项目Key的疑问，书虫和沉风、劝欢提供了关于野卡、2233.ai的解决方案。\n- Gemini： Virgo用其API做车标识别。乐天遇到Gemini Pro购买地区限制问题（Moore助教指出需美国IP和账号）。\n- API Key管理： 昨天的重点，今天主要体现在具体调用报错上。\n- 特定API讨论：\n- OCR： 巴黎城下的小铁匠分享了免费OCR API (ocr.space)。\n- 工具组合： 普遍认同先用原型工具（Lovable/V0）生成基础，再用Cursor精细化。Bolt产生的问题代码也常导入Cursor修改。\n- 问题排查： 鼓励先自行尝试或与AI沟通解决。刘小排演示了如何用GPT-o3分析截图问题。安宇轩｜进阶版~分享了用Monica等独立AI工具排查部署报错的经验。\n- 正义小黄 (群1, 11:07:41)： 分享了Bolt使用DeepSeek API的飞书教程 (https://l66hoe1yyj.feishu.cn/docx/ILlQdAAxrosfXfxY9jJc6W97nGd)。\n- Gary曹淦丨AI内容出海🚢 (群1, 11:51:37)： 分享了多个IP纯净度检测网站 (ping0.cc, ipjiance.com, ipinfo.io, ip2location.com/demo/)。\n- 巴黎城下的小铁匠 (群1, 22:23:49)： 分享了免费OCR API (https://ocr.space/ocrapi/freekey)。\n- 叫我果果（潇洒版）(群1, 17:10:03)： 提示沉浸式翻译插件新增GitHub场景优化。\n- Insight (群2, 12:30:48)： 分享了谷歌下拉词枚举工具 (https://searchsuggest.tips/)。\n- SunDay (群2, 22:27:51)： 分享了Cursor MCP搭建教程 (https://linux.do/t/topic/676104)。\n- 木白 (群2, 17:29:30)： 分享了国内手机号注册Gmail的多种方法。\n- 博子：心理按摩师、财富游戏、记忆翻卡游戏、创意食谱生成器、海王捞鱼工具、思维模型网站、吵架包赢（多版本）、Deep Reach主题研究、恋爱大师聊天回复器、丐版应用、马斯克等名人参谋、脑筋急转弯、七彩彩虹屁、Streak Forge Journal、通用AI编程提示词生成器、Voice of Reasoning。\n- GavinHawk：专注大挑战 (Bolt)。\n- HP：吵架包赢 (V0，含郭德纲、鲁迅、赵本山、王熙凤、李诞风格，增加场景)、哄哄女朋友 (V0)、末日生存模拟器 (V0)、美国地址生成器 (V0, https://www.google.com/search?q=%E5%B7%B2%E4%B8%8A%E7%BA%BFmeiquid.com)。\n- 兔子Molly：包你过面试 (UI精美)。\n- 巴黎城下的小铁匠：吵架包赢 (10种风格，新增OCR截图开吵功能)。\n- 碗团：新·键仙传说 (文字游戏，复古风)。\n- 李可：吵架包赢、实时工资生成器。\n- Kyro：图片编辑器 (支持尺寸调整、压缩、格式转换)。\n- 陈旭：恋爱聊天智能回复。\n- 十方：蔡康永式高情商回答。\n- Liz：编程词汇大白话解释器。\n- 周彦君 Heidi：打折AI工具薅羊毛MVP。\n- 银河星游：懂她心 (哄女友个性化回复)。\n- Neo：群聊信息学习网站2.0版 (groupchatlearner.vercel.app)。\n- Shrek (糖饼)：心理强大测试工具。\n- 叫我果果（潇洒版）：吵架包赢 (V0)，飞书复盘。\n- 一大口米：中小学生课堂在线点名系统 (Lovable)。\n- 杏仁：大碗鸡汤 (鼠标特效)。\n- Virgo：车标识别 (Lovable, Gemini API)。\n- 浙大吴美律：吵架包赢 (Lovable)。\n- 朱强：JSON转Dart代码生成器 (json2dart.dev, Cursor生成)。\n- 就这个昵称吧：专业辩论网站 (Bolt)。\n- 群聊2：\n- smonkey：宝宝成长测试 (Bolt)。\n- 钢铁的铁：粒子动画 (Gemini+Cursor+Netlify)，吵架包赢 (Lovable)。\n- Mr Hu：Same.new生成的演示网站。\n- 木哲：吵架包赢 (Lovable)。\n- 冯小夏：动一动碎片化锻炼 (Lovable)，Stitch前端设计。\n- 吴海晖®：MBTI测试网站 (Lovable/Bolt)。\n- 一夕：吵架包赢 (Bolt)。\n- 小李F刀：转盘艺术 (Bolt+Cursor)。\n- 橙：亲密关系冲突沟通AI助手 (heart-talk.vercel.app)。\n- 米乐¹³¹⁴：瘦身助手 (Lovable)。\n- Water：吵架包赢 (Bolt)。\n- 宇古：呼吸冥想 (breathing-meditation-dun.vercel.app)。\n- 肥鱼(光脚踢球)：吵架包赢 (Lovable)。\n- 陳Frank：吵架包赢 (Lovable)。\n- AMY🐱：肯定语轮盘 (Lovable, Bolt, V0, Same.new对比)。\n- 阿Lin：吵架包赢 (Lovable)。\n- 明远：销售话术版吵架包赢 (Lovable)。\n- 大黄蜂：聊天记录情感分析 (heartchat.homes)。\n- 祁莉：花瓣告诉我 (简单API应用)。\n- 雾中观星：吵架包赢 (Lovable，带用户反馈)。\n- API相关：\n- Bolt内API调用极不稳定，报错频发。\n- OpenRouter API Key有效性及充值问题。\n- 模型响应速度（如DeepSeek R1）。\n- GPT-4o等官方API的Key类型及付费额度问题。\n- 新手对API示例代码（Python vs Node.js）的理解和转换。\n- 工具使用：\n- Bolt.new： 今日被集中吐槽，生成失败、API调用失败、部署失败、额度消耗快。许多学员转向Lovable或V0.dev。\n- Cursor： 额度管理（Fast requests vs Slow, Max模型扣费），Claude 4/Sonnet模型访问与付费提示，AI修改代码失控，项目路径索引问题。\n- 各类AI工具（Cursor, Bolt等）的教育优惠、年度订阅购买渠道及可靠性（如闲鱼）。\n- 野卡支付OpenAI/ChatGPT Plus遇到的信用卡被拒问题。\n- Google Gemini Pro购买的地区与账号限制。\n- Dia教育邮箱注册门槛。\n【社群动态与官方指导】\n- 工具选择新趋势： Lovable和V0.dev因其稳定性和易用性受到学员广泛好评，Bolt问题较多，Same.new作为潜力股被助教推荐。\n- API选择与调试： Moore助教和小排老师持续提供API选择和问题排查的指导，强调理解API文档和正确配置的重要性。\n- 学习方法强调： 小排老师和助教们鼓励学员积极动手、勇于试错，优先尝试AI解决问题，并强调付费工具带来的时间效率。\n- 社区共建成果显著：\n- 袁气森林创建的“深海圈作业导航站” (shenhaiquan.org)，方便学员展示和互评作业，快速迭代增加了点赞和评论功能。\n- Cursor额度与模型选择： 学员对Cursor的多种计费模式、模型（Fast/Slow, Pro内模型）的具体消耗仍感困惑，期待更清晰的官方指南。\n- 新手友好度： API调用、GitHub操作、环境配置等对编程新手仍有较高门槛，需要持续的指导和简化方案。\n- 账号获取与支付： 国内用户在获取和支付海外AI服务方面依然面临挑战。\n- 原型工具的付费选择： 在Bolt体验不佳后，学员对于Lovable、V0.dev、Same.new等工具的付费意愿和选择需要更多参考信息。\n希望这份总结能帮助大家更好地回顾和学习5.25的群聊内容！",
+      "parsed": [
+        {
+          "type": "topic",
+          "title": "工具更新",
+          "items": [
+            "今日两大AI编程交流群热度持续，学员们围绕AI工具的选购与配置、项目开发实践、API调用及账号问题进行了深入的交流和积极的互助。项目方面，“吵架包赢”系列应用依旧是热门主题，同时涌现了如“AI面试官”、“图片编辑器”、“哄女友助手”、“末日生存游戏”、“美国地址生成器”以及更为实用向的“中小学生课堂点名系统”、“JSON转Dart代码生成器”等多样化作品。技术探讨重点集中在前端原型工具（特别是Bolt的稳定性问题及Lovable、V0.dev的良好体验）、AI编程辅助工具（Cursor的额度管理、模型选择和问题解决）、API的选择与调试（如OpenRouter、DeepSeek）以及各类账号（Dia、Cursor教育优惠）的获取与使用。社群成员自发组织的“作业导航站”和“群聊信息学习网站”获得了积极反响，进一步提升了社群的学习效率和知识沉淀。",
+            "工具选择与使用心得：",
+            "- 原型/前端生成：",
+            "- Bolt.new： 依然是学员们尝试的首选之一，但API调用和部署报错问题频发，导致许多学员受挫。博子分享了用Bolt制作的多个小游戏和应用，但也提及了其不稳定性。宋仪Lora、浮生、Noah Wong等都遇到了Bolt的报错或额度耗尽问题。小排老师再次强调Bolt不适合处理API后端逻辑。有学员反馈某鱼有100元/年的兑换码（来自Lenny's Newsletter）。",
+            "- Cursor："
+          ],
+          "source": null
+        }
+      ]
+    },
+    "实战经验": {
+      "raw": "- Lovable.dev： 今日口碑极佳，多位学员（如钢铁的铁、木哲、一大口米、吴海晖®、BRIANYJ、肥鱼、陳Frank）反馈使用Lovable生成应用体验远超Bolt，成功率高，UI美观，部署流畅。AMY🐱认为其体验优于Bolt和V0。\n- V0.dev： 作为Bolt的有力替代品，HP使用V0成功制作了“吵架包赢”应用。博子认为V0做小游戏效果优于Bolt。叫我果果也用V0部署了作业。\n- Same.new： Moore助教和Mr Hu再次推荐，认为其能自动获取网络信息，冷启动快，能自动修复bug。\n- 部署与域名：\n- Vercel： 🌊遇到部署卡顿。叫我果果遇到部署成功但应用报错。安宇轩｜进阶版~ 解决域名访问微信端重定向过多问题（清缓存）。萤火虫遇到GitHub账号注册Vercel失败。\n- Netlify： 仍作为Vercel的替代方案被使用。\n- 域名购买与配置： https://www.google.com/search?q=%E5%A4%A9%E8%BE%89%E8%AF%A2%E9%97%AEone.com，https://www.google.com/search?q=YS%E5%8F%8D%E6%98%A0space.com域名涨价。HP将美国地址生成器上线了meiquid.com。\n- 学习与开发流程建议：\n- 版本控制： 强调了AI修改代码时Git的重要性。\n【学员项目进展与分享】\n- 群聊1：\n- 林志鹏：作业项目 (UI获赞)。\n- 许山山：Clapback Pro (吵架包赢)。\n- TC～：颜值评价网站 (Lovable)。\n- BRIANYJ：动态效果项目 (Lovable，图片参考)。\n- 部署与环境：\n- Vercel部署报错（如client-side exception），GitHub与Vercel同步问题。\n- localhost预览失败（代理、端口占用、代码错误）。\n- 官方答疑与激励： 刘小排老师和Moore等助教在群内对学员问题进行了解答，并对优秀学员和项目进行了表扬和鼓励。小排老师特别点赞了年龄较大的学员的积极性。\n- Bolt.new的稳定性： 持续的报错和部署失败严重影响学员体验，官方亟需改进或提供更明确的使用边界说明。",
+      "parsed": [
+        {
+          "title": "要点1",
+          "content": "- Lovable.dev： 今日口碑极佳，多位学员（如钢铁的铁、木哲、一大口米、吴海晖®、BRIANYJ、肥鱼、陳Frank）反馈使用Lovable生成应用体验远超Bolt，成功率高，UI美观，部署流畅。AMY🐱认为其体验优于Bolt和V0。\n- V0.dev： 作为Bolt的有力替代品，HP使用V0成功制作了“吵架包赢”应用。博子认为V0做小游戏效果优于Bolt。叫我果果也用V0部署了作业。\n- Same.new： Moore助教和Mr Hu再次推荐，认为其能自动获取网络信息，冷启动快，能自动修复bug。\n- 部署与域名：\n- Vercel： 🌊遇到部署卡顿。叫我果果遇到部署成功但应用报错。安宇轩｜进阶版~ 解决域名访问微信端重定向过多问题（清缓存）。萤火虫遇到GitHub账号注册Vercel失败。\n- Netlify： 仍作为Vercel的替代方案被使用。\n- 域名购买与配置： https://www.google.com/search?q=%E5%A4%A9%E8%BE%89%E8%AF%A2%E9%97%AEone.com，https://www.google.com/search?q=YS%E5%8F%8D%E6%98%A0space.com域名涨价。HP将美国地址生成器上线了meiquid.com。\n- 学习与开发流程建议：\n- 版本控制： 强调了AI修改代码时Git的重要性。\n【学员项目进展与分享】\n- 群聊1：\n- 林志鹏：作业项目 (UI获赞)。\n- 许山山：Clapback Pro (吵架包赢)。\n- TC～：颜值评价网站 (Lovable)。\n- BRIANYJ：动态效果项目 (Lovable，图片参考)。\n- 部署与环境：\n- Vercel部署报错（如client-side exception），GitHub与Vercel同步问题。\n- localhost预览失败（代理、端口占用、代码错误）。\n- 官方答疑与激励： 刘小排老师和Moore等助教在群内对学员问题进行了解答，并对优秀学员和项目进行了表扬和鼓励。小排老师特别点赞了年龄较大的学员的积极性。\n- Bolt.new的稳定性： 持续的报错和部署失败严重影响学员体验，官方亟需改进或提供更明确的使用边界说明。",
+          "source": null
+        }
+      ]
+    },
+    "行业情报": {
+      "raw": "",
+      "parsed": []
+    },
+    "实用资源": {
+      "raw": "- 重要资源分享：\n- 毛韩 (群1, 01:07:24)： 分享了生财关于自建节点的帖子 (https://scys.com/articleDetail/xq_topic/4848281458458528)。\n- 书虫 (群1, 23:52:01)： 分享了吵架包赢（含多种模型调用）的飞书教程 (https://bwvzbvg3i3.feishu.cn/docx/Jk0Bd5FO1oNBjCxX9arcG433nWh)。\n- 袁气森林 (群1, 17:49:35)： 创建并分享了深海圈作业导航站 (https://shenhaiquan.org/)，后增加了评论功能。\n- Neo (群1, 23:28:42)： 分享了群聊信息学习网站2.0版 (https://groupchatlearner.vercel.app/)，支持按日期查看总结。\n- 阿信 (群2, 09:35:08)： 分享了红杉AI峰会纪要链接。\n- Lovable.dev/V0.dev： 体验普遍较好，成功率高，但V0免费额度较少，Lovable部分学员遇到免费额度用尽后发布链接失效。\n- GitHub： 新手注册验证困难，与Vercel等平台连接不畅。\n- Stitch： 图片加载不全或无法使用。\n- 账号与支付：",
+      "parsed": [
+        {
+          "title": "要点1",
+          "content": "- 重要资源分享：\n- 毛韩 (群1, 01:07:24)： 分享了生财关于自建节点的帖子 (https://scys.com/articleDetail/xq_topic/4848281458458528)。\n- 书虫 (群1, 23:52:01)： 分享了吵架包赢（含多种模型调用）的飞书教程 (https://bwvzbvg3i3.feishu.cn/docx/Jk0Bd5FO1oNBjCxX9arcG433nWh)。\n- 袁气森林 (群1, 17:49:35)： 创建并分享了深海圈作业导航站 (https://shenhaiquan.org/)，后增加了评论功能。\n- Neo (群1, 23:28:42)： 分享了群聊信息学习网站2.0版 (https://groupchatlearner.vercel.app/)，支持按日期查看总结。\n- 阿信 (群2, 09:35:08)： 分享了红杉AI峰会纪要链接。\n- Lovable.dev/V0.dev： 体验普遍较好，成功率高，但V0免费额度较少，Lovable部分学员遇到免费额度用尽后发布链接失效。\n- GitHub： 新手注册验证困难，与Vercel等平台连接不畅。\n- Stitch： 图片加载不全或无法使用。\n- 账号与支付：",
+          "source": null
+        }
+      ]
+    },
+    "价格情报站": {
+      "raw": "",
+      "parsed": []
+    },
+    "热门问答": {
+      "raw": "- Stitch.withgoogle.com： 兔子Molly用于美化页面，有学员遇到英国节点才可用的问题。冯小夏也用其设计前端。小排老师指出其全免费。\n- AI编程/辅助：\n- 登录/使用： 牧羊人遇到登录问题，切换美国节点解决。憨遇到网络问题导致登录认证失败。李润芝注册时遇到验证码无法加载。\n- 若水坤：沟通助手 (V0，解决职场沟通问题)。\n- 安宇轩｜进阶版~：吵架包赢 (anyuxuan.top，prompt分享)。\n- 王日升：相亲聊天记录分析 (含与AI深度交流功能)。\n- 徐文清：AI面试官 (mianzhe.store，已增加语音输入)。\n- 东淼：吵架必赢 (方言+文明脏话版)。\n- 星辰@轮回：吵架包赢、暧昧聊天大师、图片增强。\n- wh (憨)：砍价大师。\n【常见问题与挑战】\n- 微信内置浏览器访问Vercel等链接可能存在重定向或缓存问题。\n- Dia浏览器： 邀请码需求持续，部分用户登录需特定节点，偶有验证码加载问题。\n- Neo同学的“群聊信息学习网站” (groupchatlearner.vercel.app) 2.0版，提供每日群聊总结，解决信息Fomo。\n- 线下组队热潮： 多个城市（杭州、深圳、广州、北京等）的学员自发组织线下学习小组，响应了小排老师关于组队提升学习效率的建议。\n【待关注问题】",
+      "parsed": [
+        {
+          "question": "今日讨论要点",
+          "answer": "- Stitch.withgoogle.com： 兔子Molly用于美化页面，有学员遇到英国节点才可用的问题。冯小夏也用其设计前端。小排老师指出其全免费。\n- AI编程/辅助：\n- 登录/使用： 牧羊人遇到登录问题，切换美国节点解决。憨遇到网络问题导致登录认证失败。李润芝注册时遇到验证码无法加载。\n- 若水坤：沟通助手 (V0，解决职场沟通问题)。\n- 安宇轩｜进阶版~：吵架包赢 (anyuxuan.top，prompt分享)。\n- 王日升：相亲聊天记录分析 (含与AI深度交流功能)。\n- 徐文清：AI面试官 (mianzhe.store，已增加语音输入)。\n- 东淼：吵架必赢 (方言+文明脏话版)。\n- 星辰@轮回：吵架包赢、暧昧聊天大师、图片增强。\n- wh (憨)：砍价大师。\n【常见问题与挑战】\n- 微信内置浏览器访问Vercel等链接可能存在重定向或缓存问题。\n- Dia浏览器： 邀请码需求持续，部分用户登录需特定节点，偶有验证码加载问题。\n- Neo同学的“群聊信息学习网站” (groupchatlearner.vercel.app) 2.0版，提供每日群聊总结，解决信息Fo",
+          "source": null
+        }
+      ]
+    },
+    "风险提醒": {
+      "raw": "",
+      "parsed": []
+    }
+  },
+  "rawContent": "\n## 今日要点\n\n- **前端原型工具体验升级**：Lovable和V0.dev因稳定性和易用性超越Bolt，成为学员首选\n- **API速度与成本优化**：Gemini Flash被广泛推荐，速度快且成本低，OpenRouter和SiliconFlow受好评\n- **社群协作成果丰富**：作业导航站、群聊学习网站等社区工具获得积极反响\n\n## 热门话题\n\n### 原型工具大比拼\n- **Lovable崛起**：多位学员反馈使用体验远超Bolt，成功率高、UI美观、部署流畅\n- **V0.dev稳定**：作为Bolt替代品表现出色，特别适合制作小游戏和应用原型\n- **Bolt问题频发**：API调用和部署报错问题导致学员受挫，稳定性亟需改进\n\n### Cursor使用技巧分享\n- **模型选择策略**：编程选Claude 4.0，UI审美调整仍推荐3.7版本\n- **额度管理**：Max模式消耗快，建议设置消费上限或关闭按量收费\n- **问题解决**：遇到连接失败建议切换网络节点或新开会话\n\n## 工具情报\n\n### 新兴平台推荐\n- **Same.new**：自动获取网络信息，冷启动快，能自动修复bug（来源：Moore助教推荐）\n- **Stitch.withgoogle.com**：页面美化工具，全免费，英国节点可用（来源：小排老师）\n- **OCR.space**：免费OCR API服务，适合图片文字识别项目\n\n### API服务商对比\n- **OpenRouter**：支持模型多，DeepSeek V3免费额度可用\n- **DeepSeek**：R1模式较慢，建议使用V3版本\n- **Gemini**：API做车标识别效果好，Pro版需美国IP和账号\n\n## 实战干货\n\n### 开发流程最佳实践\n1. **工具组合策略**：先用原型工具（Lovable/V0）生成基础，再用Cursor精细化\n2. **版本控制重要性**：AI修改代码时务必使用Git进行版本管理\n3. **问题排查方法**：鼓励先自行尝试或与AI沟通，利用GPT-o3分析截图问题\n\n### API Key安全管理\n- 使用.env.local文件存储API Key\n- 将.env.local加入.gitignore避免上传GitHub\n- Vercel部署时需在环境变量中正确配置\n\n## 行业动态\n\n### 教育优惠获取渠道\n- Cursor年度会员可通过闲鱼等渠道获取教育优惠\n- Dia浏览器支持edu邮箱直接注册，邀请码非必需\n- 多平台API服务成本对比成为关注焦点\n\n### 社群学习模式创新\n- 作业导航站（shenhaiquan.org）方便学员展示和互评作业\n- 群聊信息学习网站提供每日总结，解决信息FOMO\n- 线下组队学习在多个城市兴起\n\n## 问答精选\n\n**Q：Bolt部署总是失败，有什么替代方案？**\nA：推荐使用Lovable或V0.dev，体验更稳定。Lovable被称为\"一键到底\"，V0.dev特别适合截图生成UI。也可以考虑Same.new，冷启动快且能自动修复bug。\n\n**Q：Cursor的Claude 4.0和3.7版本有什么区别？**\nA：Claude 4.0效率更高，但3.7在UI审美调整方面仍有优势。编程建议用4.0，Think模式消耗0.75x，普通模式0.5x。可以设置消费上限避免额度快速消耗。\n\n**Q：如何选择合适的API服务商？**\nA：OpenRouter支持模型多且支付方便，DeepSeek V3免费版可用但速度相对较慢，Gemini适合特定场景如图像识别。建议根据具体需求和成本考量选择。",
+  "dayOfWeek": "周日",
+  "summary": "【群聊概览】\n【高价值信息梳理】 | 工具更新：今日两大AI编程交流群热度持续，学员们围绕AI工具的选购与配置、项目开发实践、API调用及账号问题进 | 实战分享：- Lovable.dev： 今日口碑极佳，多位学员（如钢铁的铁、木哲、一大口米、吴海晖®、BRIA",
+  "highlights": [
+    "【群聊概览】\n【高价值信息梳理】",
+    "🛠 今日两大AI编程交流群热度持续，学员们围绕AI工具的选购与配",
+    "💡 要点1"
+  ]
+}

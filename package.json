@@ -1,0 +1,39 @@
+{
+  "name": "ai-daily-report",
+  "version": "1.0.0",
+  "description": "AI行业群聊日报在线阅读站",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "npm run fix-json && next build",
+    "start": "next start",
+    "export": "next export",
+    "deploy": "npm run build",
+    "fix-json": "node scripts/fix-chinese-punctuation.js",
+    "validate-json": "node scripts/validate-json.js",
+    "validate-data": "node scripts/validate-report-data.js",
+    "validate-all": "npm run validate-json && npm run validate-data",
+    "sync-index": "node scripts/sync-index.js",
+    "batch-process": "node scripts/batch-process-all.js",
+    "process-all": "npm run batch-process && npm run sync-index && npm run build",
+    "prebuild": "npm run fix-json && npm run validate-data",
+    "pre-deploy": "node scripts/pre-deploy-check.js",
+    "deploy:vercel": "npm run pre-deploy && vercel --prod",
+    "deploy:netlify": "npm run pre-deploy && netlify deploy --prod",
+    "deploy:preview": "vercel",
+    "netlify:preview": "netlify deploy"
+  },
+  "dependencies": {
+    "framer-motion": "^10.16.0",
+    "gray-matter": "^4.0.3",
+    "lucide-react": "^0.539.0",
+    "marked": "^11.0.0",
+    "next": "^14.0.0",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}

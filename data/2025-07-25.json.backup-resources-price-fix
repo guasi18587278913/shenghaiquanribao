@@ -1,0 +1,351 @@
+{
+  "date": "2025-07-25",
+  "dayOfWeek": "周五",
+  "title": "AI日报",
+  "summary": "Claude Code重磅更新\"子智能体(Sub agents)\"功能，引爆开发新范式，网络代理工具成刚需，社区战略向流量获取转型",
+  "highlights": [
+    "Claude Code发布Sub agents功能，实现复杂任务模块化处理",
+    "Clash Verge Rev成为稳定代理工具首选，解决网络访问问题",
+    "深海圈社区重心转向流量获取和产品裂变，9月开启新阶段"
+  ],
+  "sections": {
+    "今日热点 TOP 3": {
+      "raw": "Q1: Claude Code重磅更新\"子智能体(Sub agents)\"功能，引爆开发新范式\n核心内容：Anthropic为Claude Code（简称CC）推出了\"Sub agents\"功能，允许开发者创建具有独立上下文和工作流的子任务智能体。这一更新极大地增强了任务的模块化和专业化处理能力，可以轻松复现类似Kiro的复杂工作流，标志着\"规范驱动开发\"进入新阶段。\n关键数据：B站相关介绍视频播放量迅速达到800+。\n重要观点：\"cc出sub agents了！可以独立上下文，配工作流！以后可以不用roocode了，直接cc搞定呀！\"\n\nQ2: \"网络大动脉\"告急，稳定代理工具成为AI从业者刚需\n核心内容：大量群友反映，由于代理工具（\"梯子\"）不稳定，导致无法正常访问Claude、GPT等核心生产力工具，严重影响工作效率。Clash Verge Rev因其持续更新、全平台支持和出色的协议优化而备受推崇。\n关键数据：多名用户反馈切换后连接质量显著提升（\"全屏都绿了\"）。\n重要观点：\"我昨天换了个稳定的clash 版本...这个还是持续维护，大多数的clash都不维护了。\"\n\nQ3: 社区战略转型：从\"埋头开发\"到\"抬头搞流量\"\n核心内容：随着大部分成员具备独立开发AI产品的能力，深海圈和生财有术的重心开始向流量获取和产品裂变转移。社区计划在9月份开始组织流量相关的分享和活动。\n关键数据：社区战略调整时间节点：9月份开启新阶段。\n重要观点：从技术驱动向市场驱动的社区发展转型。",
+      "parsed": [
+        {
+          "title": "Claude Code重磅更新\"子智能体(Sub agents)\"功能，引爆开发新范式",
+          "content": "核心内容：Anthropic为Claude Code推出了Sub agents功能，允许开发者创建具有独立上下文和工作流的子任务智能体。这一更新极大地增强了任务的模块化和专业化处理能力，可以轻松复现类似Kiro的复杂工作流，标志着\"规范驱动开发\"进入新阶段。\n关键数据：B站相关介绍视频播放量迅速达到800+。\n重要观点：\"cc出sub agents了！可以独立上下文，配工作流！以后可以不用roocode了，直接cc搞定呀！\"",
+          "source": null
+        },
+        {
+          "title": "\"网络大动脉\"告急，稳定代理工具成为AI从业者刚需",
+          "content": "核心内容：大量群友反映，由于代理工具（\"梯子\"）不稳定，导致无法正常访问Claude、GPT等核心生产力工具，严重影响工作效率。Clash Verge Rev因其持续更新、全平台支持和出色的协议优化而备受推崇。\n关键数据：多名用户反馈切换后连接质量显著提升（\"全屏都绿了\"）。\n重要观点：\"我昨天换了个稳定的clash 版本...这个还是持续维护，大多数的clash都不维护了。\"",
+          "source": null
+        },
+        {
+          "title": "社区战略转型：从\"埋头开发\"到\"抬头搞流量\"",
+          "content": "核心内容：随着大部分成员具备独立开发AI产品的能力，深海圈和生财有术的重心开始向流量获取和产品裂变转移。社区计划在9月份开始组织流量相关的分享和活动。\n关键数据：社区战略调整时间节点：9月份开启新阶段。\n重要观点：从技术驱动向市场驱动的社区发展转型。",
+          "source": null
+        }
+      ]
+    },
+    "工具动态": {
+      "raw": "新工具/新功能\n\nClaude Code - Sub agents\n功能描述：允许在主Agent中定义多个子Agent，每个子Agent拥有独立的上下文和工作流，专注于特定任务，最后由主Agent整合结果。\n亮点：实现复杂任务的模块化，极大提升代码生成和工作流自动化的可控性与专业性，可复现Kiro等高级Agent框架。\n使用方法：在Claude Code中定义 sub_agents 结构，配置每个agent的name, instructions, 和 tools。\n用户反馈：\"Amazing！规范驱动开发时代正式到来。\"\n\nTraffic.cv - 流量查询工具\n功能描述：由AITDK作者开发的独立流量查询网站，支持单个/批量域名查询、多后缀查询、关键词查询等。\n亮点：功能专注，查询便捷。数据源为Similarweb。\n获取方式：https://traffic.cv/\n用户反馈：\"作者前段时间把 AITDK 官网的流量查询功能独立出来了。\"\n\nSubmitdirs.com - 产品提交平台\n功能描述：同样由AITDK作者开发，用于将新产品批量提交到各大产品目录网站。\n亮点：简化产品冷启动时的分发流程。\n获取方式：https://submitdirs.com/\n用户反馈：有成员发现并分享，但暂无使用反馈。\n\n工具对比与迁移\n\nClash Verge Rev vs. 其他Clash客户端\n迁移原因：许多旧版Clash客户端（如Clash Meta内核）已停止维护，存在网络变卡、无响应等bug。\nClash Verge Rev优势：持续维护、跨平台（Mac/Windows/Ubuntu）、协议优化好、性能稳定。\n解决方案：Mac用户可通过brew直接安装。其他用户可从其GitHub页面下载。\nGitHub: https://github.com/clash-verge-rev/clash-verge-rev\n\n实用技巧与问题解决\n\n问题：无法创建Gemini API Key或领取$300免费额度。\n解决过程：用户尝试多种登录方式（Google, GitHub, Amazon Builder）失败，后发现是IP地址问题。\n最终方案：使用**指纹浏览器**配合**美国住宅IP**成功创建API Key。领取免费额度时，国内VISA卡可能失败，需尝试其他支付方式或寻求代操作。\n知识点：主流AI服务商对IP地址的风控日益严格，普通机房IP易被识别，住宅IP是解决访问和注册问题的关键。\n\n问题：PC网络异常，仅微信/知识星球能用，网页无法打开。\n解决过程：群友诊断为典型的代理配置问题。\n最终方案：代理客户端开启了\"系统代理\"，但代理服务本身未正常连接或已关闭。在代理软件中**关闭\"自动配置系统代理\"或\"设置为系统代理\"**选项即可恢复网络。\n知识点：该现象是由于所有HTTP/HTTPS流量被强制通过一个无效的代理端口导致，而微信等应用可能走其他协议，不受影响。",
+      "parsed": [
+        {
+          "type": "topic",
+          "title": "新工具/新功能",
+          "items": [],
+          "source": null
+        },
+        {
+          "type": "topic",
+          "title": "Claude Code - Sub agents",
+          "items": [
+            {
+              "type": "list",
+              "prefix": "-",
+              "text": "功能描述：允许在主Agent中定义多个子Agent，每个子Agent拥有独立的上下文和工作流，专注于特定任务，最后由主Agent整合结果。",
+              "source": null
+            },
+            {
+              "type": "list",
+              "prefix": "-",
+              "text": "亮点：实现复杂任务的模块化，极大提升代码生成和工作流自动化的可控性与专业性，可复现Kiro等高级Agent框架。",
+              "source": null
+            },
+            {
+              "type": "list",
+              "prefix": "-",
+              "text": "使用方法：在Claude Code中定义 sub_agents 结构，配置每个agent的name, instructions, 和 tools。",
+              "source": null
+            },
+            {
+              "type": "list",
+              "prefix": "-",
+              "text": "用户反馈：\"Amazing！规范驱动开发时代正式到来。\"",
+              "source": null
+            }
+          ],
+          "source": null
+        },
+        {
+          "type": "topic",
+          "title": "Traffic.cv - 流量查询工具",
+          "items": [
+            {
+              "type": "list",
+              "prefix": "-",
+              "text": "功能描述：由AITDK作者开发的独立流量查询网站，支持单个/批量域名查询、多后缀查询、关键词查询等。",
+              "source": null
+            },
+            {
+              "type": "list",
+              "prefix": "-",
+              "text": "亮点：功能专注，查询便捷。数据源为Similarweb。",
+              "source": null
+            },
+            {
+              "type": "list",
+              "prefix": "-",
+              "text": "获取方式：https://traffic.cv/",
+              "source": null
+            },
+            {
+              "type": "list",
+              "prefix": "-",
+              "text": "用户反馈：\"作者前段时间把 AITDK 官网的流量查询功能独立出来了。\"",
+              "source": null
+            }
+          ],
+          "source": null
+        },
+        {
+          "type": "topic",
+          "title": "Submitdirs.com - 产品提交平台",
+          "items": [
+            {
+              "type": "list",
+              "prefix": "-",
+              "text": "功能描述：同样由AITDK作者开发，用于将新产品批量提交到各大产品目录网站。",
+              "source": null
+            },
+            {
+              "type": "list",
+              "prefix": "-",
+              "text": "亮点：简化产品冷启动时的分发流程。",
+              "source": null
+            },
+            {
+              "type": "list",
+              "prefix": "-",
+              "text": "获取方式：https://submitdirs.com/",
+              "source": null
+            },
+            {
+              "type": "list",
+              "prefix": "-",
+              "text": "用户反馈：有成员发现并分享，但暂无使用反馈。",
+              "source": null
+            }
+          ],
+          "source": null
+        },
+        {
+          "type": "topic",
+          "title": "工具对比与迁移",
+          "items": [],
+          "source": null
+        },
+        {
+          "type": "topic",
+          "title": "Clash Verge Rev vs. 其他Clash客户端",
+          "items": [
+            {
+              "type": "list",
+              "prefix": "-",
+              "text": "迁移原因：许多旧版Clash客户端（如Clash Meta内核）已停止维护，存在网络变卡、无响应等bug。",
+              "source": null
+            },
+            {
+              "type": "list",
+              "prefix": "-",
+              "text": "Clash Verge Rev优势：持续维护、跨平台（Mac/Windows/Ubuntu）、协议优化好、性能稳定。",
+              "source": null
+            },
+            {
+              "type": "list",
+              "prefix": "-",
+              "text": "解决方案：Mac用户可通过brew直接安装。其他用户可从其GitHub页面下载。",
+              "source": null
+            },
+            {
+              "type": "list",
+              "prefix": "-",
+              "text": "GitHub: https://github.com/clash-verge-rev/clash-verge-rev",
+              "source": null
+            }
+          ],
+          "source": null
+        },
+        {
+          "type": "topic",
+          "title": "实用技巧与问题解决",
+          "items": [],
+          "source": null
+        },
+        {
+          "type": "topic",
+          "title": "无法创建Gemini API Key或领取$300免费额度。",
+          "items": [
+            {
+              "type": "list",
+              "prefix": "-",
+              "text": "解决过程：用户尝试多种登录方式（Google, GitHub, Amazon Builder）失败，后发现是IP地址问题。",
+              "source": null
+            },
+            {
+              "type": "list",
+              "prefix": "-",
+              "text": "最终方案：使用**指纹浏览器**配合**美国住宅IP**成功创建API Key。领取免费额度时，国内VISA卡可能失败，需尝试其他支付方式或寻求代操作。",
+              "source": null
+            },
+            {
+              "type": "list",
+              "prefix": "-",
+              "text": "知识点：主流AI服务商对IP地址的风控日益严格，普通机房IP易被识别，住宅IP是解决访问和注册问题的关键。",
+              "source": null
+            }
+          ],
+          "source": null
+        },
+        {
+          "type": "topic",
+          "title": "PC网络异常，仅微信/知识星球能用，网页无法打开。",
+          "items": [
+            {
+              "type": "list",
+              "prefix": "-",
+              "text": "解决过程：群友诊断为典型的代理配置问题。",
+              "source": null
+            },
+            {
+              "type": "list",
+              "prefix": "-",
+              "text": "最终方案：代理客户端开启了\"系统代理\"，但代理服务本身未正常连接或已关闭。在代理软件中**关闭\"自动配置系统代理\"或\"设置为系统代理\"**选项即可恢复网络。",
+              "source": null
+            },
+            {
+              "type": "list",
+              "prefix": "-",
+              "text": "知识点：该现象是由于所有HTTP/HTTPS流量被强制通过一个无效的代理端口导致，而微信等应用可能走其他协议，不受影响。",
+              "source": null
+            }
+          ],
+          "source": null
+        }
+      ]
+    },
+    "实战经验": {
+      "raw": "案例名称：解决Supabase多表操作的事务不一致问题\n实现方法：当使用supabase-js在一个函数内执行多个表的update或insert时，默认操作不具备原子性。为了保证数据一致性，建议的生产级方案是使用PostgreSQL的rpc（远程过程调用）。将多步数据库操作封装在一个数据库函数中，然后在前端通过supabase.rpc('your_function_name', {params})一次性调用，确保事务完整性。\n可复用经验：让Cursor或O3等AI工具根据你的数据库表结构和业务逻辑，直接生成rpc函数的SQL代码，能极大提高效率。\n\n项目/产品：注册美国公司以解决收款和订阅难题\n关键数据：总花费$154完成公司注册、EIN申请和BOI文件提交。后续年审维护费约$85/年。\n成功要素：通过注册美国公司，成功开通了Mercury（水星银行）账户。相比Wise，Mercury对地址验证更严格（需水电账单等），但被认为是更稳定可靠的商业收款方案。\n可借鉴点：对于需要稳定收取美元或订阅海外服务的独立开发者，这是一条清晰、成本可控的路径。",
+      "parsed": [
+        {
+          "title": "解决Supabase多表操作的事务不一致问题",
+          "method": "当使用supabase-js在一个函数内执行多个表的update或insert时，默认操作不具备原子性。为了保证数据一致性，建议的生产级方案是使用PostgreSQL的rpc（远程过程调用）。将多步数据库操作封装在一个数据库函数中，然后在前端通过supabase.rpc('your_function_name', {params})一次性调用，确保事务完整性。",
+          "insights": "让Cursor或O3等AI工具根据你的数据库表结构和业务逻辑，直接生成rpc函数的SQL代码，能极大提高效率。",
+          "source": null
+        },
+        {
+          "title": "注册美国公司以解决收款和订阅难题",
+          "keyData": "总花费$154完成公司注册、EIN申请和BOI文件提交。后续年审维护费约$85/年。",
+          "successFactors": "通过注册美国公司，成功开通了Mercury（水星银行）账户。相比Wise，Mercury对地址验证更严格（需水电账单等），但被认为是更稳定可靠的商业收款方案。",
+          "learnings": "对于需要稳定收取美元或订阅海外服务的独立开发者，这是一条清晰、成本可控的路径。",
+          "source": null
+        }
+      ]
+    },
+    "行业情报": {
+      "raw": "Claude Code重磅更新\"子智能体(Sub agents)\"功能：Anthropic为Claude Code推出了Sub agents功能，允许开发者创建具有独立上下文和工作流的子任务智能体。这一更新极大地增强了任务的模块化和专业化处理能力，可以轻松复现类似Kiro的复杂工作流，标志着\"规范驱动开发\"进入新阶段。\n\n\"网络大动脉\"告急，稳定代理工具成为刚需：大量群友反映代理工具不稳定，导致无法正常访问Claude、GPT等核心生产力工具。Clash Verge Rev因其持续更新、全平台支持和出色的协议优化而备受推崇，成为解决网络问题的首选。\n\n社区战略转型：从\"埋头开发\"到\"抬头搞流量\"：随着大部分成员具备独立开发AI产品的能力，深海圈和生财有术的重心开始向流量获取和产品裂变转移。社区计划在9月份开始组织流量相关的分享和活动。\\n\\nClaude Code重磅更新\"子智能体(Sub agents)\"功能，引爆开发新范式\n核心内容：Anthropic为Claude Code（简称CC）推出了\"Sub agents\"功能，允许开发者创建具有独立上下文和工作流的子任务智能体。这一更新极大地增强了任务的模块化和专业化处理能力，可以轻松复现类似Kiro的复杂工作流，标志着\"规范驱动开发\"进入新阶段。\n关键数据：B站相关介绍视频播放量迅速达到800+。\n重要观点：\"cc出sub agents了！可以独立上下文，配工作流！以后可以不用roocode了，直接cc搞定呀！\"\n\n\"网络大动脉\"告急，稳定代理工具成为AI从业者刚需\n核心内容：大量群友反映，由于代理工具（\"梯子\"）不稳定，导致无法正常访问Claude、GPT等核心生产力工具，严重影响工作效率。Clash Verge Rev因其持续更新、全平台支持和出色的协议优化而备受推崇。\n关键数据：多名用户反馈切换后连接质量显著提升（\"全屏都绿了\"）。\n重要观点：\"我昨天换了个稳定的clash 版本...这个还是持续维护，大多数的clash都不维护了。\"\\n\\nAnthropic (Claude Code)：发布\"Sub agents\"功能，标志着其在AI代码生成和Agent能力上迈出重要一步，直接对标甚至可能超越Cursor等竞品在复杂任务处理上的能力。\nOpenAI (ChatGPT)：近期界面UI调整，引入\"研究和搜索模式\"并压缩思考过程显示，部分用户反馈模型回答质量下降，不如GPT-4o。\\n\\nClaude Code - Sub agents\n功能描述：允许在主Agent中定义多个子Agent，每个子Agent拥有独立的上下文和工作流，专注于特定任务，最后由主Agent整合结果。\n亮点：实现复杂任务的模块化，极大提升代码生成和工作流自动化的可控性与专业性，可复现Kiro等高级Agent框架。\n使用方法：在Claude Code中定义 sub_agents 结构，配置每个agent的name, instructions, 和 tools。\n用户反馈：\"Amazing！规范驱动开发时代正式到来。\"\n\nTraffic.cv - 流量查询工具\n功能描述：由AITDK作者开发的独立流量查询网站，支持单个/批量域名查询、多后缀查询、关键词查询等。\n亮点：功能专注，查询便捷。数据源为Similarweb。\n获取方式：https://traffic.cv/\\n\\nClaude Code使用成本：重度用户日消耗$150-$400，月度账单记录高达$4000-$9000。使用技巧：使用 /model 命令强制切换至Opus，避免系统自动降级到Sonnet。\n注册美国公司成本：总花费$154完成注册，后续年审维护费约$85/年。\nMercury银行账户：对地址验证要求较高，需要水电账单等证明文件。\\n\\n案例名称：解决Supabase多表操作的事务不一致问题\n实现方法：当使用supabase-js在一个函数内执行多个表的update或insert时，默认操作不具备原子性。为了保证数据一致性，建议的生产级方案是使用PostgreSQL的rpc（远程过程调用）。将多步数据库操作封装在一个数据库函数中，然后在前端通过supabase.rpc('your_function_name', {params})一次性调用，确保事务完整性。\n可复用经验：让Cursor或O3等AI工具根据你的数据库表结构和业务逻辑，直接生成rpc函数的SQL代码，能极大提高效率。\n\n项目/产品：注册美国公司以解决收款和订阅难题\n关键数据：总花费$154完成公司注册、EIN申请和BOI文件提交。后续年审维护费约$85/年。\n成功要素：通过注册美国公司，成功开通了Mercury（水星银行）账户。相比Wise，Mercury对地址验证更严格（需水电账单等），但被认为是更稳定可靠的商业收款方案。\n可借鉴点：对于需要稳定收取美元或订阅海外服务的独立开发者，这是一条清晰、成本可控的路径。\\n\\nClaude Code使用成本：重度用户日消耗$150-$400，月度账单记录高达$4000-$9000。使用技巧：使用 /model 命令强制切换至Opus，避免系统自动降级到Sonnet。\n注册美国公司成本：总花费$154完成注册，后续年审维护费约$85/年。\nMercury银行账户：对地址验证要求较高，需要水电账单等证明文件。\\n案例名称：解决Supabase多表操作的事务不一致问题\n实现方法：当使用supabase-js在一个函数内执行多个表的update或insert时，默认操作不具备原子性。为了保证数据一致性，建议的生产级方案是使用PostgreSQL的rpc（远程过程调用）。将多步数据库操作封装在一个数据库函数中，然后在前端通过supabase.rpc('your_function_name', {params})一次性调用，确保事务完整性。\n可复用经验：让Cursor或O3等AI工具根据你的数据库表结构和业务逻辑，直接生成rpc函数的SQL代码，能极大提高效率。\n\n项目/产品：注册美国公司以解决收款和订阅难题\n关键数据：总花费$154完成公司注册、EIN申请和BOI文件提交。后续年审维护费约$85/年。\n成功要素：通过注册美国公司，成功开通了Mercury（水星银行）账户。相比Wise，Mercury对地址验证更严格（需水电账单等），但被认为是更稳定可靠的商业收款方案。\n可借鉴点：对于需要稳定收取美元或订阅海外服务的独立开发者，这是一条清晰、成本可控的路径。\\n\\n风险类型：代理工具稳定性风险\n影响范围：无法访问Claude、GPT等AI工具，严重影响工作效率\n应对建议：推荐使用Clash Verge Rev等持续维护的稳定版本\n\n风险类型：AI服务高成本风险  \n影响范围：Claude Code重度使用成本极高，日消耗可达数百美元\n应对建议：合理控制使用频率，学会使用/model命令优化成本",
+      "parsed": {
+        "companies": [
+          {
+            "company": "Claude Code",
+            "news": "重磅更新\"子智能体(Sub agents)\"功能，允许开发者创建具有独立上下文和工作流的子任务智能体。这一更新极大地增强了任务的模块化和专业化处理能力，可以轻松复现类似Kiro的复杂工作流，标志着\"规范驱动开发\"进入新阶段。B站相关介绍视频播放量迅速达到800+。",
+            "action": "product_update",
+            "source": null
+          },
+          {
+            "company": "Anthropic",
+            "news": "发布\"Sub agents\"功能，标志着其在AI代码生成和Agent能力上迈出重要一步，直接对标甚至可能超越Cursor等竞品在复杂任务处理上的能力。",
+            "action": "feature_release",
+            "source": null
+          },
+          {
+            "company": "OpenAI",
+            "news": "近期界面UI调整，引入\"研究和搜索模式\"并压缩思考过程显示，部分用户反馈模型回答质量下降，不如GPT-4o。",
+            "action": "ui_update",
+            "source": null
+          }
+        ],
+        "products": [
+          {
+            "name": "Clash Verge Rev",
+            "description": "稳定的代理工具，持续维护、跨平台支持（Mac/Windows/Ubuntu）、协议优化好、性能稳定。成为解决网络访问问题的首选工具。",
+            "source": null
+          },
+          {
+            "name": "Traffic.cv",
+            "description": "由AITDK作者开发的独立流量查询网站，支持单个/批量域名查询、多后缀查询、关键词查询等。数据源为Similarweb。",
+            "source": null
+          },
+          {
+            "name": "Mercury银行",
+            "description": "美国商业银行账户服务，对地址验证要求较高（需水电账单等证明文件），被认为是比Wise更稳定可靠的商业收款方案。",
+            "source": null
+          }
+        ],
+        "revenue": [
+          {
+            "item": "Claude Code使用成本",
+            "data": "重度用户日消耗$150-$400，月度账单记录高达$4000-$9000",
+            "source": null
+          },
+          {
+            "item": "注册美国公司成本",
+            "data": "总花费$154完成注册（包括公司注册、EIN申请和BOI文件提交），后续年审维护费约$85/年",
+            "source": null
+          }
+        ]
+      }
+    },
+    "实用资源": {
+      "raw": "",
+      "parsed": []
+    },
+    "价格情报站": {
+      "raw": "",
+      "parsed": []
+    },
+    "热门问答": {
+      "raw": "",
+      "parsed": []
+    },
+    "风险提醒": {
+      "raw": "风险类型：代理工具稳定性风险\n影响范围：无法访问Claude、GPT等AI工具，严重影响工作效率\n应对建议：推荐使用Clash Verge Rev等持续维护的稳定版本\n\n风险类型：AI服务高成本风险  \n影响范围：Claude Code重度使用成本极高，日消耗可达数百美元\n应对建议：合理控制使用频率，学会使用/model命令优化成本",
+      "parsed": [
+        {
+          "type": "text",
+          "text": "风险类型：代理工具稳定性风险",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "影响范围：无法访问Claude、GPT等AI工具，严重影响工作效率",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "应对建议：推荐使用Clash Verge Rev等持续维护的稳定版本",
+          "source": null
+        },
+        {
+          "type": "text",
+          "text": "风险类型：AI服务高成本风险",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "影响范围：Claude Code重度使用成本极高，日消耗可达数百美元",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "应对建议：合理控制使用频率，学会使用/model命令优化成本",
+          "source": null
+        }
+      ]
+    }
+  },
+  "source": "原始文档",
+  "originalFile": "2025-07-25(-27).md"
+}

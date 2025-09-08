@@ -1,0 +1,292 @@
+{
+  "date": "2025-05-27",
+  "dayOfWeek": "周二",
+  "title": "AI编程学习日报",
+  "summary": "API选择与成本优化策略，Cursor使用进阶技巧分享",
+  "highlights": [
+    "Gemini Flash成为新宠：因速度快成本低被广泛推荐，Gemini 2.5 Pro适合头脑风暴",
+    "Cursor使用技巧深化：Claude 4模型选择策略明确，MCP功能开始被关注",
+    "视频生成技术探索：学员开始尝试多API积木式组合，实现复杂的多媒体应用"
+  ],
+  "sections": {
+    "今日热点 TOP 3": {
+      "raw": "Q：为什么推荐Gemini Flash而不是DeepSeek V3？\nA：Gemini Flash 2.0/2.5在速度上比DeepSeek V3快3-9倍，且成本更低。特别适合需要快速响应的应用场景。DeepSeek V3在某些场景（如生成中文名）速度较慢，影响用户体验。\n\nQ：Cursor的Claude 4模型总是提示\"in high demand\"怎么办？\nA：这是模型繁忙的提示，可以尝试切换到Claude 4 Sonnet作为备选，或者等待高峰期过后再使用。建议关闭不必要的计费模型，合理设置可选模型。\n\nQ：如何解决Lovable生成的UI颜色异常问题？\nA：UI出现黄色背景等异常可以通过手动编辑代码解决，或者下载项目到Cursor进行修改。也可以利用Figma to Lovable的工作流程来优化设计效果。",
+      "parsed": [
+        {
+          "type": "paragraph",
+          "text": "Q：为什么推荐Gemini Flash而不是DeepSeek V3？",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "A：Gemini Flash 2.0/2.5在速度上比DeepSeek V3快3-9倍，且成本更低。特别适合需要快速响应的应用场景。DeepSeek V3在某些场景（如生成中文名）速度较慢，影响用户体验。",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "Q：Cursor的Claude 4模型总是提示\"in high demand\"怎么办？",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "A：这是模型繁忙的提示，可以尝试切换到Claude 4 Sonnet作为备选，或者等待高峰期过后再使用。建议关闭不必要的计费模型，合理设置可选模型。",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "Q：如何解决Lovable生成的UI颜色异常问题？",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "A：UI出现黄色背景等异常可以通过手动编辑代码解决，或者下载项目到Cursor进行修改。也可以利用Figma to Lovable的工作流程来优化设计效果。",
+          "source": null
+        }
+      ]
+    },
+    "工具动态": {
+      "raw": "API成本与速度优化战略\n- Gemini Flash优势明显：GavinHawk分享比DeepSeek V3快3-9倍且更便宜的实测数据\n- 模型适用场景细分：Gemini 2.5 Pro适合头脑风暴，Claude 4主力编程，O3用于对话推理\n- 成本控制策略：API调用按量付费如水电费，需要合理规划使用\n\n新兴工具推荐\n- NoCode.cn：美团出品的零代码应用生成工具，值得关注（来源：猫哥²推荐）\n- 即梦API：李澹归分享dmxapi.cn低成本图像生成方案\n- D-ID视频生成：兴同学展示视频生成项目，多API积木式组合\n\nAPI服务商对比更新\n- SiliconFlow：提供邀请码可获赠额度，小北分享邀请码ZQVmyCZD\n- OpenRouter：仍有学员遇到充值报错或免费额度问题\n- Replicate：讨论API文档查找和示例代码，网页直接测试也收费\n\nAPI Key安全与配置\n- 环境变量配置：Vercel部署时需在环境变量中正确配置API Key\n- 安全存储：继续强调.env.local文件存储，加入.gitignore避免上传\n- 调试技巧：学员分享Vercel配置环境变量时的常见问题解决方案",
+      "parsed": [
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "Gemini Flash优势明显：GavinHawk分享比DeepSeek V3快3-9倍且更便宜的实测数据",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "模型适用场景细分：Gemini 2.5 Pro适合头脑风暴，Claude 4主力编程，O3用于对话推理",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "成本控制策略：API调用按量付费如水电费，需要合理规划使用",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "NoCode.cn：美团出品的零代码应用生成工具，值得关注（来源：猫哥²推荐）",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "即梦API：李澹归分享dmxapi.cn低成本图像生成方案",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "D-ID视频生成：兴同学展示视频生成项目，多API积木式组合",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "SiliconFlow：提供邀请码可获赠额度，小北分享邀请码ZQVmyCZD",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "OpenRouter：仍有学员遇到充值报错或免费额度问题",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "Replicate：讨论API文档查找和示例代码，网页直接测试也收费",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "环境变量配置：Vercel部署时需在环境变量中正确配置API Key",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "安全存储：继续强调.env.local文件存储，加入.gitignore避免上传",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "调试技巧：学员分享Vercel配置环境变量时的常见问题解决方案",
+          "source": null
+        }
+      ]
+    },
+    "实战经验": {
+      "raw": "Lovable使用技巧升级\n- 美观度提升方案：Moore助教分享Figma to Lovable、组件集成、AI生成提示词等技巧\n- 付费方式讨论：Lenny's Newsletter兑换码涨价，需每月补差价\n- 常见问题解决：UI颜色显示异常（黄色背景）可通过手动编辑或下载到Cursor修改\n\nCursor进阶使用技巧\n1. 模型选择策略：编程用Claude 4.0，UI审美调整用3.7版本，Think模式0.75x消耗\n2. 上下文管理：长时间对话可能导致AI忘记上下文，建议用MD文档记录需求迭代\n3. 项目识别问题：新项目可能被错误识别，需新开聊天窗口并@文件夹\n4. MCP功能探索：开始有学员关注MCP在Cursor中的应用",
+      "parsed": [
+        {
+          "type": "section",
+          "title": "实战经验",
+          "cases": [
+            {
+              "title": "Lovable使用技巧升级",
+              "method": "Lovable使用技巧升级\n- 美观度提升方案：Moore助教分享Figma to Lovable、组件集成、AI生成提示词等技巧\n- 付费方式讨论：Lenny's Newsletter兑换码涨价，需每月补差价\n- 常见问题解决：UI颜色显示异常（黄色背景）可通过手动编辑或下载到Cursor修改",
+              "insight": "",
+              "source": null
+            },
+            {
+              "title": "Cursor进阶使用技巧",
+              "method": "Cursor进阶使用技巧\n1. 模型选择策略：编程用Claude 4.0，UI审美调整用3.7版本，Think模式0.75x消耗\n2. 上下文管理：长时间对话可能导致AI忘记上下文，建议用MD文档记录需求迭代\n3. 项目识别问题：新项目可能被错误识别，需新开聊天窗口并@文件夹\n4. MCP功能探索：开始有学员关注MCP在Cursor中的应用",
+              "insight": "",
+              "source": null
+            }
+          ]
+        }
+      ]
+    },
+    "行业情报": {
+      "raw": "- Gemini Flash成为新宠：因速度快成本低被广泛推荐，Gemini 2.5 Pro适合头脑风暴\n- Cursor使用技巧深化：Claude 4模型选择策略明确，MCP功能开始被关注\n- 视频生成技术探索：学员开始尝试多API积木式组合，实现复杂的多媒体应用\\n\\n视频生成技术突破\n- 多API组合：兴同学展示DeepSeek+ElevenLabs+D-ID的视频吵架项目\n- 自动API调用：Pay哥项目中Lovable自动调用Canva API成功替代FFmpeg\n- TTS技术应用：讨论TTS API来源（Replicate、Google等）的选择\n\n学习资源分享丰富\n- 官方文档推广：Moore助教分享Lovable官方文档、提示词手册、Reddit社群链接\n- 实用工具集合：Neo升级群聊信息收集网站到2.0版（fomofree.space）\n- 域名优化建议：笑声分享zh-hans.tld-list.com查找优惠域名\\n\\n\\n\\n视频生成技术突破\n- 多API组合：兴同学展示DeepSeek+ElevenLabs+D-ID的视频吵架项目\n- 自动API调用：Pay哥项目中Lovable自动调用Canva API成功替代FFmpeg\n- TTS技术应用：讨论TTS API来源（Replicate、Google等）的选择\n\n学习资源分享丰富\n- 官方文档推广：Moore助教分享Lovable官方文档、提示词手册、Reddit社群链接\n- 实用工具集合：Neo升级群聊信息收集网站到2.0版（fomofree.space）\n- 域名优化建议：笑声分享zh-hans.tld-list.com查找优惠域名\\n\\nAPI成本与速度优化战略\n- Gemini Flash优势明显：GavinHawk分享比DeepSeek V3快3-9倍且更便宜的实测数据\n- 模型适用场景细分：Gemini 2.5 Pro适合头脑风暴，Claude 4主力编程，O3用于对话推理\n- 成本控制策略：API调用按量付费如水电费，需要合理规划使用\n\n新兴工具推荐\n- NoCode.cn：美团出品的零代码应用生成工具，值得关注（来源：猫哥²推荐）\n- 即梦API：李澹归分享dmxapi.cn低成本图像生成方案\n- D-ID视频生成：兴同学展示视频生成项目，多API积木式组合\n\nAPI服务商对比更新\n- SiliconFlow：提供邀请码可获赠额度，小北分享邀请码ZQVmyCZD\n- OpenRouter：仍有学员遇到充值报错或免费额度问题\n- Replicate：讨论API文档查找和示例代码，网页直接测试也收费\n\nAPI Key安全与配置\n- 环境变量配置：Vercel部署时需在环境变量中正确配置API Key\n- 安全存储：继续强调.env.local文件存储，加入.gitignore避免上传\n- 调试技巧：学员分享Vercel配置环境变量时的常见问题解决方案\\n\\nLovable使用技巧升级\n- 美观度提升方案：Moore助教分享Figma to Lovable、组件集成、AI生成提示词等技巧\n- 付费方式讨论：Lenny's Newsletter兑换码涨价，需每月补差价\n- 常见问题解决：UI颜色显示异常（黄色背景）可通过手动编辑或下载到Cursor修改\n\nCursor进阶使用技巧\n1. 模型选择策略：编程用Claude 4.0，UI审美调整用3.7版本，Think模式0.75x消耗\n2. 上下文管理：长时间对话可能导致AI忘记上下文，建议用MD文档记录需求迭代\n3. 项目识别问题：新项目可能被错误识别，需新开聊天窗口并@文件夹\n4. MCP功能探索：开始有学员关注MCP在Cursor中的应用\\n\\n视频生成技术突破\n- 多API组合：兴同学展示DeepSeek+ElevenLabs+D-ID的视频吵架项目\n- 自动API调用：Pay哥项目中Lovable自动调用Canva API成功替代FFmpeg\n- TTS技术应用：讨论TTS API来源（Replicate、Google等）的选择\n\n学习资源分享丰富\n- 官方文档推广：Moore助教分享Lovable官方文档、提示词手册、Reddit社群链接\n- 实用工具集合：Neo升级群聊信息收集网站到2.0版（fomofree.space）\n- 域名优化建议：笑声分享zh-hans.tld-list.com查找优惠域名\\nAPI成本与速度优化战略\n- Gemini Flash优势明显：GavinHawk分享比DeepSeek V3快3-9倍且更便宜的实测数据\n- 模型适用场景细分：Gemini 2.5 Pro适合头脑风暴，Claude 4主力编程，O3用于对话推理\n- 成本控制策略：API调用按量付费如水电费，需要合理规划使用\n\n新兴工具推荐\n- NoCode.cn：美团出品的零代码应用生成工具，值得关注（来源：猫哥²推荐）\n- 即梦API：李澹归分享dmxapi.cn低成本图像生成方案\n- D-ID视频生成：兴同学展示视频生成项目，多API积木式组合\n\nAPI服务商对比更新\n- SiliconFlow：提供邀请码可获赠额度，小北分享邀请码ZQVmyCZD\n- OpenRouter：仍有学员遇到充值报错或免费额度问题\n- Replicate：讨论API文档查找和示例代码，网页直接测试也收费\n\nAPI Key安全与配置\n- 环境变量配置：Vercel部署时需在环境变量中正确配置API Key\n- 安全存储：继续强调.env.local文件存储，加入.gitignore避免上传\n- 调试技巧：学员分享Vercel配置环境变量时的常见问题解决方案\\nLovable使用技巧升级\n- 美观度提升方案：Moore助教分享Figma to Lovable、组件集成、AI生成提示词等技巧\n- 付费方式讨论：Lenny's Newsletter兑换码涨价，需每月补差价\n- 常见问题解决：UI颜色显示异常（黄色背景）可通过手动编辑或下载到Cursor修改\n\nCursor进阶使用技巧\n1. 模型选择策略：编程用Claude 4.0，UI审美调整用3.7版本，Think模式0.75x消耗\n2. 上下文管理：长时间对话可能导致AI忘记上下文，建议用MD文档记录需求迭代\n3. 项目识别问题：新项目可能被错误识别，需新开聊天窗口并@文件夹\n4. MCP功能探索：开始有学员关注MCP在Cursor中的应用\\n\\nQ：为什么推荐Gemini Flash而不是DeepSeek V3？\nA：Gemini Flash 2.0/2.5在速度上比DeepSeek V3快3-9倍，且成本更低。特别适合需要快速响应的应用场景。DeepSeek V3在某些场景（如生成中文名）速度较慢，影响用户体验。\n\nQ：Cursor的Claude 4模型总是提示\"in high demand\"怎么办？\nA：这是模型繁忙的提示，可以尝试切换到Claude 4 Sonnet作为备选，或者等待高峰期过后再使用。建议关闭不必要的计费模型，合理设置可选模型。\n\nQ：如何解决Lovable生成的UI颜色异常问题？\nA：UI出现黄色背景等异常可以通过手动编辑代码解决，或者下载项目到Cursor进行修改。也可以利用Figma to Lovable的工作流程来优化设计效果。\\n\\n- Gemini Flash成为新宠：因速度快成本低被广泛推荐，Gemini 2.5 Pro适合头脑风暴\n- Cursor使用技巧深化：Claude 4模型选择策略明确，MCP功能开始被关注\n- 视频生成技术探索：学员开始尝试多API积木式组合，实现复杂的多媒体应用\\n视频生成技术突破\n- 多API组合：兴同学展示DeepSeek+ElevenLabs+D-ID的视频吵架项目\n- 自动API调用：Pay哥项目中Lovable自动调用Canva API成功替代FFmpeg\n- TTS技术应用：讨论TTS API来源（Replicate、Google等）的选择\n\n学习资源分享丰富\n- 官方文档推广：Moore助教分享Lovable官方文档、提示词手册、Reddit社群链接\n- 实用工具集合：Neo升级群聊信息收集网站到2.0版（fomofree.space）\n- 域名优化建议：笑声分享zh-hans.tld-list.com查找优惠域名\\n\\nAPI成本与速度优化战略\n- Gemini Flash优势明显：GavinHawk分享比DeepSeek V3快3-9倍且更便宜的实测数据\n- 模型适用场景细分：Gemini 2.5 Pro适合头脑风暴，Claude 4主力编程，O3用于对话推理\n- 成本控制策略：API调用按量付费如水电费，需要合理规划使用\n\n新兴工具推荐\n- NoCode.cn：美团出品的零代码应用生成工具，值得关注（来源：猫哥²推荐）\n- 即梦API：李澹归分享dmxapi.cn低成本图像生成方案\n- D-ID视频生成：兴同学展示视频生成项目，多API积木式组合\n\nAPI服务商对比更新\n- SiliconFlow：提供邀请码可获赠额度，小北分享邀请码ZQVmyCZD\n- OpenRouter：仍有学员遇到充值报错或免费额度问题\n- Replicate：讨论API文档查找和示例代码，网页直接测试也收费\n\nAPI Key安全与配置\n- 环境变量配置：Vercel部署时需在环境变量中正确配置API Key\n- 安全存储：继续强调.env.local文件存储，加入.gitignore避免上传\n- 调试技巧：学员分享Vercel配置环境变量时的常见问题解决方案\\n\\nLovable使用技巧升级\n- 美观度提升方案：Moore助教分享Figma to Lovable、组件集成、AI生成提示词等技巧\n- 付费方式讨论：Lenny's Newsletter兑换码涨价，需每月补差价\n- 常见问题解决：UI颜色显示异常（黄色背景）可通过手动编辑或下载到Cursor修改\n\nCursor进阶使用技巧\n1. 模型选择策略：编程用Claude 4.0，UI审美调整用3.7版本，Think模式0.75x消耗\n2. 上下文管理：长时间对话可能导致AI忘记上下文，建议用MD文档记录需求迭代\n3. 项目识别问题：新项目可能被错误识别，需新开聊天窗口并@文件夹\n4. MCP功能探索：开始有学员关注MCP在Cursor中的应用\\n\\n- Gemini Flash成为新宠：因速度快成本低被广泛推荐，Gemini 2.5 Pro适合头脑风暴\n- Cursor使用技巧深化：Claude 4模型选择策略明确，MCP功能开始被关注\n- 视频生成技术探索：学员开始尝试多API积木式组合，实现复杂的多媒体应用\\n视频生成技术突破\n- 多API组合：兴同学展示DeepSeek+ElevenLabs+D-ID的视频吵架项目\n- 自动API调用：Pay哥项目中Lovable自动调用Canva API成功替代FFmpeg\n- TTS技术应用：讨论TTS API来源（Replicate、Google等）的选择\n\n学习资源分享丰富\n- 官方文档推广：Moore助教分享Lovable官方文档、提示词手册、Reddit社群链接\n- 实用工具集合：Neo升级群聊信息收集网站到2.0版（fomofree.space）\n- 域名优化建议：笑声分享zh-hans.tld-list.com查找优惠域名\\nAPI成本与速度优化战略\n- Gemini Flash优势明显：GavinHawk分享比DeepSeek V3快3-9倍且更便宜的实测数据\n- 模型适用场景细分：Gemini 2.5 Pro适合头脑风暴，Claude 4主力编程，O3用于对话推理\n- 成本控制策略：API调用按量付费如水电费，需要合理规划使用\n\n新兴工具推荐\n- NoCode.cn：美团出品的零代码应用生成工具，值得关注（来源：猫哥²推荐）\n- 即梦API：李澹归分享dmxapi.cn低成本图像生成方案\n- D-ID视频生成：兴同学展示视频生成项目，多API积木式组合\n\nAPI服务商对比更新\n- SiliconFlow：提供邀请码可获赠额度，小北分享邀请码ZQVmyCZD\n- OpenRouter：仍有学员遇到充值报错或免费额度问题\n- Replicate：讨论API文档查找和示例代码，网页直接测试也收费\n\nAPI Key安全与配置\n- 环境变量配置：Vercel部署时需在环境变量中正确配置API Key\n- 安全存储：继续强调.env.local文件存储，加入.gitignore避免上传\n- 调试技巧：学员分享Vercel配置环境变量时的常见问题解决方案\\nLovable使用技巧升级\n- 美观度提升方案：Moore助教分享Figma to Lovable、组件集成、AI生成提示词等技巧\n- 付费方式讨论：Lenny's Newsletter兑换码涨价，需每月补差价\n- 常见问题解决：UI颜色显示异常（黄色背景）可通过手动编辑或下载到Cursor修改\n\nCursor进阶使用技巧\n1. 模型选择策略：编程用Claude 4.0，UI审美调整用3.7版本，Think模式0.75x消耗\n2. 上下文管理：长时间对话可能导致AI忘记上下文，建议用MD文档记录需求迭代\n3. 项目识别问题：新项目可能被错误识别，需新开聊天窗口并@文件夹\n4. MCP功能探索：开始有学员关注MCP在Cursor中的应用\\n\\nQ：为什么推荐Gemini Flash而不是DeepSeek V3？\nA：Gemini Flash 2.0/2.5在速度上比DeepSeek V3快3-9倍，且成本更低。特别适合需要快速响应的应用场景。DeepSeek V3在某些场景（如生成中文名）速度较慢，影响用户体验。\n\nQ：Cursor的Claude 4模型总是提示\"in high demand\"怎么办？\nA：这是模型繁忙的提示，可以尝试切换到Claude 4 Sonnet作为备选，或者等待高峰期过后再使用。建议关闭不必要的计费模型，合理设置可选模型。\n\nQ：如何解决Lovable生成的UI颜色异常问题？\nA：UI出现黄色背景等异常可以通过手动编辑代码解决，或者下载项目到Cursor进行修改。也可以利用Figma to Lovable的工作流程来优化设计效果。",
+      "parsed": [
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "Gemini Flash成为新宠：因速度快成本低被广泛推荐，Gemini 2.5 Pro适合头脑风暴",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "Cursor使用技巧深化：Claude 4模型选择策略明确，MCP功能开始被关注",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "视频生成技术探索：学员开始尝试多API积木式组合，实现复杂的多媒体应用",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "多API组合：兴同学展示DeepSeek+ElevenLabs+D-ID的视频吵架项目",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "自动API调用：Pay哥项目中Lovable自动调用Canva API成功替代FFmpeg",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "TTS技术应用：讨论TTS API来源（Replicate、Google等）的选择",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "官方文档推广：Moore助教分享Lovable官方文档、提示词手册、Reddit社群链接",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "实用工具集合：Neo升级群聊信息收集网站到2.0版（fomofree.space）",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "域名优化建议：笑声分享zh-hans.tld-list.com查找优惠域名",
+          "source": null
+        }
+      ]
+    },
+    "实用资源": {
+      "raw": "- 来来说AI (群1, 00:01:01)： 分享了其飞书总结文档 (https://aigcstudy.feishu.cn/wiki/Q1pcw5lUzigo8qks0pncZfrunmv)\n  - Moore 助教 (群1, 多个时间点)： 分享了Lovable的官方文档、提示词手册、Prompt Assistant GPT、Reddit社群链接 (https://docs.lovable.dev/integrations/prompt-integrations, https://lovableprompts.app/, https://lovable.dev/blog/2025-01-16-lovable-prompting-handbook, https://chatgpt.com/g/g-67dd5fc7bdc08191995dc027dacaac53-loveable-prompt-assistant, https://www.reddit.com/r/lovable/)\n  - 国际范～ (群1, 00:54:37)： 分享了免费视频素材网站Pixabay (https://pixabay.com/zh/videos/)\n  - 博子 (群1, 00:07:52)： 分享了其知识星球复盘日记 (https://articles.zsxq.com/id_osi1dtkek1fo.html)\n  - HP (群1, 09:46:00)： 在知识星球分享了注册美区Apple ID教程 (https://t.zsxq.com/oi9wS)\n  - 笑声 (群1, 11:10:02)： 分享了域名价格查询网站 (https://zh-hans.tld-list.com/)\n  - 小北 (群1, 11:11:28)： 分享了硅基流动邀请码ZQVmyCZD。\n  - Moore 助教 (群2, 10:33:17)： 提示Gemini-2.5-Pro可在Google AI Studio免费使用 (https://aistudio.google.com/)\n  - 极客信条 (群2, 10:46:24)： 分享了知乎关于Cursor使用的热榜讨论 (https://www.zhihu.com/question/8262443681/answer/110065482300?share_code=6sFSxQyY1eOH&amp;utm_psn=1910647080730469019)\n  - R女士 (群2, 10:49:06)： 分享了小宇宙FM关于AI基金经理的播客。\n  - 李澹归 (群2, 21:03:13)： 分享了即梦API接口 (https://www.dmxapi.cn/seedream)\n  - Neo (群1, 22:45:31) / 小明-助教 (群1, 22:53:44; 群2, 22:54:19)： 分享了Neo制作的群聊信息收集网站2.0版 (https://www.fomofree.space/)\n  - 一大口米 (群1, 23:53:37)： 分享了解决Mac微信聊天记录导出的GitHub issue链接 (https://github.com/sjzar/chatlog/issues/131)",
+      "parsed": [
+        {
+          "type": "text",
+          "text": "- 来来说AI (群1, 00:01:01)： 分享了其飞书总结文档 (https://aigcstudy.feishu.cn/wiki/Q1pcw5lUzigo8qks0pncZfrunmv)\n  - Moore 助教 (群1, 多个时间点)： 分享了Lovable的官方文档、提示词手册、Prompt Assistant GPT、Reddit社群链接 (https://docs.lovable.dev/integrations/prompt-integrations, https://lovableprompts.app/, https://lovable.dev/blog/2025-01-16-lovable-prompting-handbook, https://chatgpt.com/g/g-67dd5fc7bdc08191995dc027dacaac53-loveable-prompt-assistant, https://www.reddit.com/r/lovable/)\n  - 国际范～ (群1, 00:54:37)： 分享了免费视频素材网站Pixabay (https://pixabay.com/zh/videos/)\n  - 博子 (群1, 00:07:52)： 分享了其知识星球复盘日记 (https://articles.zsxq.com/id_osi1dtkek1fo.html)\n  - HP (群1, 09:46:00)： 在知识星球分享了注册美区Apple ID教程 (https://t.zsxq.com/oi9wS)\n  - 笑声 (群1, 11:10:02)： 分享了域名价格查询网站 (https://zh-hans.tld-list.com/)\n  - 小北 (群1, 11:11:28)： 分享了硅基流动邀请码ZQVmyCZD。\n  - Moore 助教 (群2, 10:33:17)： 提示Gemini-2.5-Pro可在Google AI Studio免费使用 (https://aistudio.google.com/)\n  - 极客信条 (群2, 10:46:24)： 分享了知乎关于Cursor使用的热榜讨论 (https://www.zhihu.com/question/8262443681/answer/110065482300?share_code=6sFSxQyY1eOH&amp;utm_psn=1910647080730469019)\n  - R女士 (群2, 10:49:06)： 分享了小宇宙FM关于AI基金经理的播客。\n  - 李澹归 (群2, 21:03:13)： 分享了即梦API接口 (https://www.dmxapi.cn/seedream)\n  - Neo (群1, 22:45:31) / 小明-助教 (群1, 22:53:44; 群2, 22:54:19)： 分享了Neo制作的群聊信息收集网站2.0版 (https://www.fomofree.space/)\n  - 一大口米 (群1, 23:53:37)： 分享了解决Mac微信聊天记录导出的GitHub issue链接 (https://github.com/sjzar/chatlog/issues/131)"
+        }
+      ]
+    },
+    "价格情报站": {
+      "raw": "今日两个群组讨论热度不减，学员们围绕项目构建、工具选择、技术攻坚及账号和API付费等问题展开了积极交流。项目方面，“吵架包赢”、“实时工资计算器”、“朋友圈/社交媒体文案助手”等实用型和创意型应用持续涌现，并有学员开始探索结合视频生成、语音识别、乃至3D游戏的应用场景。技术探讨主要集中在前端框架（Lovable、V0.dev、Bolt、Same.new）的特性与选用、AI辅助编程工具（Cursor、Dia）的配置与问题解决、以及API的选择、调用优化（特别是Gemini Flash的速度与成本优势）和密钥管理。社群互助氛围依旧浓厚，助教和学员积极分享各类工具资源和问题解决方案。\n    - V0.dev： 因其$5免费额度及截图生成UI能力受到好评。讨论了其部署的网站国内访问可能需要VPN，以及更新内容后重新部署（redeploy）的问题。\n    - 速度与成本优化：\n      - 模型选择： Gemini Flash 2.0/2.5 被多位学员和助教推荐，因其速度快且成本相对较低（GavinHawk分享其比DeepSeek V3快3-9倍且更便宜）。DeepSeek V3被反映在某些场景（如生成中文名）速度较慢。\n      - 图像生成： 讨论了OpenRouter上的图像生成API（助教推荐chatGPT 4o image-1），李澹归分享了dmxapi.cn（即梦API）的低成本方案。\n      - X (Twitter) API： 讨论了其获取难度和高昂成本，以及替代方案（如twitterapi.io、爬虫、浏览器插件）。\n      - 优惠： 笑声分享了zh-hans.tld-list.com查找优惠域名。\n  - 笑声 (群1, 11:10:02)： 分享了域名价格查询网站 (https://zh-hans.tld-list.com/)\n  - Trae等工具的付费订阅讨论。\n- API选择指导： 助教Moore和GavinHawk等积极分享API选择经验，特别是Gemini Flash在速度和成本上的优势。",
+      "parsed": [
+        {
+          "type": "text",
+          "text": "今日两个群组讨论热度不减，学员们围绕项目构建、工具选择、技术攻坚及账号和API付费等问题展开了积极交流。项目方面，“吵架包赢”、“实时工资计算器”、“朋友圈/社交媒体文案助手”等实用型和创意型应用持续涌现，并有学员开始探索结合视频生成、语音识别、乃至3D游戏的应用场景。技术探讨主要集中在前端框架（Lovable、V0.dev、Bolt、Same.new）的特性与选用、AI辅助编程工具（Cursor、Dia）的配置与问题解决、以及API的选择、调用优化（特别是Gemini Flash的速度与成本优势）和密钥管理。社群互助氛围依旧浓厚，助教和学员积极分享各类工具资源和问题解决方案。"
+        },
+        {
+          "type": "text",
+          "text": "- V0.dev： 因其$5免费额度及截图生成UI能力受到好评。讨论了其部署的网站国内访问可能需要VPN，以及更新内容后重新部署（redeploy）的问题。"
+        },
+        {
+          "type": "text",
+          "text": "- 速度与成本优化："
+        },
+        {
+          "type": "text",
+          "text": "- 模型选择： Gemini Flash 2.0/2.5 被多位学员和助教推荐，因其速度快且成本相对较低（GavinHawk分享其比DeepSeek V3快3-9倍且更便宜）。DeepSeek V3被反映在某些场景（如生成中文名）速度较慢。"
+        },
+        {
+          "type": "text",
+          "text": "- 图像生成： 讨论了OpenRouter上的图像生成API（助教推荐chatGPT 4o image-1），李澹归分享了dmxapi.cn（即梦API）的低成本方案。"
+        },
+        {
+          "type": "text",
+          "text": "- X (Twitter) API： 讨论了其获取难度和高昂成本，以及替代方案（如twitterapi.io、爬虫、浏览器插件）。"
+        },
+        {
+          "type": "text",
+          "text": "- 优惠： 笑声分享了zh-hans.tld-list.com查找优惠域名。"
+        },
+        {
+          "type": "text",
+          "text": "- 笑声 (群1, 11:10:02)： 分享了域名价格查询网站 (https://zh-hans.tld-list.com/)"
+        },
+        {
+          "type": "text",
+          "text": "- Trae等工具的付费订阅讨论。"
+        },
+        {
+          "type": "text",
+          "text": "- API选择指导： 助教Moore和GavinHawk等积极分享API选择经验，特别是Gemini Flash在速度和成本上的优势。"
+        }
+      ]
+    },
+    "热门问答": {
+      "raw": "- API相关：\n  - 调用速度慢（特别是DeepSeek V3），等待时间长。\n  - API Key配置与安全（.env.local, .gitignore, Vercel环境变量）。\n  - 模型返回结果不理想，需要优化提示词或输出格式（如JSON）。\n  - 特定API（如Replicate）的文档和示例代码理解困难。\n  - ChatGPT等模型无法实时访问外部链接进行信息处理。\n  - DALL-E 3等模型对新账户的限制。\n- 部署与环境：\n  - Vercel部署失败，特别是API Key环境变量配置错误或代码更新后未能正确重新部署（redeploy）。\n  - Vercel生成的域名国内访问需VPN。\n  - Netlify部署出现“Site not found” (404错误)。\n  - 本地与线上环境API调用表现不一致。",
+      "parsed": [
+        {
+          "type": "text",
+          "text": "- API相关：\n  - 调用速度慢（特别是DeepSeek V3），等待时间长。\n  - API Key配置与安全（.env.local, .gitignore, Vercel环境变量）。\n  - 模型返回结果不理想，需要优化提示词或输出格式（如JSON）。\n  - 特定API（如Replicate）的文档和示例代码理解困难。\n  - ChatGPT等模型无法实时访问外部链接进行信息处理。\n  - DALL-E 3等模型对新账户的限制。\n- 部署与环境：\n  - Vercel部署失败，特别是API Key环境变量配置错误或代码更新后未能正确重新部署（redeploy）。\n  - Vercel生成的域名国内访问需VPN。\n  - Netlify部署出现“Site not found” (404错误)。\n  - 本地与线上环境API调用表现不一致。"
+        }
+      ]
+    },
+    "风险提醒": {
+      "raw": "风险类型：工具依赖风险\n影响范围：过度依赖AI工具可能影响基础编程能力\n应对建议：保持传统编程技能的训练，合理使用AI辅助工具",
+      "parsed": [
+        {
+          "type": "text",
+          "text": "风险类型：工具依赖风险",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "影响范围：过度依赖AI工具可能影响基础编程能力",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "应对建议：保持传统编程技能的训练，合理使用AI辅助工具",
+          "source": null
+        }
+      ]
+    }
+  },
+  "source": "原始文档",
+  "originalFile": "2025-05-27.md"
+}

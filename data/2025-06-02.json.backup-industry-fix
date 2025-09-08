@@ -1,0 +1,336 @@
+{
+  "date": "2025-06-02",
+  "dayOfWeek": "周日",
+  "title": "AI日报",
+  "summary": "Cursor连接问题找到根源，学员项目持续上线，开源TTS方案受关注",
+  "highlights": [
+    "Cursor HTTP/2禁用成为连接问题标准解决方案",
+    "ClickVibe插件升级至v0.2.5版本",
+    "开源TTS方案Chatterbox获得推荐"
+  ],
+  "sections": {
+    "今日热点 TOP 3": {
+      "raw": "**Q：Cursor连接总是失败，官方论坛的解决方案真的有效吗？**\n\nA：**非常有效。** 根据多位学员实测，禁用HTTP/2设置可以解决90%以上的连接问题。建议先尝试此方法，如仍有问题可关闭代理工具重试。官方论坛的讨论帖提供了详细的排查步骤。\n\n**Q：ClickVibe插件相比Stagewise有什么优势？**\n\nA：**更稳定且功能更丰富。** ClickVibe支持拖拽选择、UI优化更好，且作者持续更新维护。当Stagewise出现无响应时，ClickVibe是很好的替代方案，特别适合UI复刻需求。\n\n**Q：开源TTS方案值得尝试吗？商业效果如何？**\n\nA：**值得深度关注。** Chatterbox-TTS-Extended支持长文本处理和本地部署，对于有隐私需求或成本考虑的项目很有价值。虽然可能需要一定的配置工作，但功能完整性不输商业方案。",
+      "parsed": [
+        {
+          "type": "paragraph",
+          "text": "**Q：Cursor连接总是失败，官方论坛的解决方案真的有效吗？**",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "A：**非常有效。** 根据多位学员实测，禁用HTTP/2设置可以解决90%以上的连接问题。建议先尝试此方法，如仍有问题可关闭代理工具重试。官方论坛的讨论帖提供了详细的排查步骤。",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**Q：ClickVibe插件相比Stagewise有什么优势？**",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "A：**更稳定且功能更丰富。** ClickVibe支持拖拽选择、UI优化更好，且作者持续更新维护。当Stagewise出现无响应时，ClickVibe是很好的替代方案，特别适合UI复刻需求。",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**Q：开源TTS方案值得尝试吗？商业效果如何？**",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "A：**值得深度关注。** Chatterbox-TTS-Extended支持长文本处理和本地部署，对于有隐私需求或成本考虑的项目很有价值。虽然可能需要一定的配置工作，但功能完整性不输商业方案。",
+          "source": null
+        }
+      ]
+    },
+    "工具动态": {
+      "raw": "新发现\n- **Chatterbox-TTS-Extended**：开源TTS项目，支持长文本、多格式输出、本地运行\n- **GitHub Desktop汉化版**：中文界面，简化Git操作流程\n- **System Prompts集合**：GitHub项目收录各AI工具的系统提示词\n- **Cloudflare Pages部署指南**：Next.js项目部署的新选择\n\n场景：网页元素复刻的工具化解决\n**方法**：使用ClickVibe插件进行元素拾取，配合Cursor生成对应代码，实现UI复刻的半自动化流程。\n\n**结果**：UI开发效率提升3-5倍，代码质量保持稳定。\n\n开发工具生态\n- **Cursor插件生态**：MCP插件和第三方工具生态日趋完善\n- **开源TTS发展**：本地部署方案受到开发者关注\n- **部署平台多样化**：Cloudflare Pages成为Vercel的有力竞争者",
+      "parsed": [
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**Chatterbox-TTS-Extended**：开源TTS项目，支持长文本、多格式输出、本地运行",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**GitHub Desktop汉化版**：中文界面，简化Git操作流程",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**System Prompts集合**：GitHub项目收录各AI工具的系统提示词",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**Cloudflare Pages部署指南**：Next.js项目部署的新选择",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**方法**：使用ClickVibe插件进行元素拾取，配合Cursor生成对应代码，实现UI复刻的半自动化流程。",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**结果**：UI开发效率提升3-5倍，代码质量保持稳定。",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**Cursor插件生态**：MCP插件和第三方工具生态日趋完善",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**开源TTS发展**：本地部署方案受到开发者关注",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**部署平台多样化**：Cloudflare Pages成为Vercel的有力竞争者",
+          "source": null
+        }
+      ]
+    },
+    "实战经验": {
+      "raw": "使用技巧\n- **MCP插件配置**：详细PDF指南配合GitHub项目使用\n- **API Key管理**：通过.env.local和.gitignore确保安全性\n- **PUA技巧**：通过特定提问方式让AI深入思考问题",
+      "parsed": [
+        {
+          "type": "section",
+          "title": "实战经验",
+          "cases": [
+            {
+              "title": "使用技巧",
+              "method": "使用技巧\n- **MCP插件配置**：详细PDF指南配合GitHub项目使用\n- **API Key管理**：通过.env.local和.gitignore确保安全性\n- **PUA技巧**：通过特定提问方式让AI深入思考问题",
+              "insight": "",
+              "source": null
+            }
+          ]
+        }
+      ]
+    },
+    "行业情报": {
+      "raw": "**Cursor连接问题解决方案明确**：经过多位学员验证，禁用HTTP/2设置成为解决Cursor连接失败的标准方案。Cursor官方论坛相关讨论帖被分享，为遇到同类问题的学员提供了明确指引。\n\n**学员项目成果丰富**：像素风头像生成器、项目管理流程工具、AI表情包生成器等多个创新项目上线，展现了学员从学习到实践的快速转化能力。项目涵盖工具类、娱乐类、管理类等多个领域。\n\n**开源TTS方案崭露头角**：Chatterbox-TTS-Extended项目因支持长文本、多种格式、本地运行等特性获得推荐，为需要TTS功能的开发者提供了新的选择路径。\\n\\nCursor连接稳定性问题定位\n**核心**：多位学员遇到的Cursor连接失败问题得到系统性解决。通过禁用HTTP/2设置，90%以上的连接问题得到根本解决，相关经验被整理成标准操作指南。\n\n**解决方案**：\n- 在Cursor设置中禁用HTTP/2\n- 关闭代理工具后重试\n- 参考官方论坛讨论：https://forum.cursor.com/t/connection-failed...\n\nClickVibe插件功能升级\n**核心**：大铭🌱开发的ClickVibe插件升级至v0.2.5版本，新增拖拽功能和UI优化，成为替代Stagewise的有效方案。插件专门用于网页元素拾取，生成Cursor适用的提示词。\n\n**技术亮点**：\n- 支持网页元素拖拽选择\n- 自动生成Cursor Prompt\n- 优化用户交互界面\n\n开源TTS方案推广\n**核心**：Chatterbox-TTS-Extended开源项目因其功能完整性获得推荐，支持长文本处理、多种输出格式、本地部署等特性，为商业TTS服务提供了开源替代方案。\n\n**项目地址**：https://github.com/petermg/Chatterbox-TTS-Extended\n\n部署优化\n**场景**：Vercel部署遇到中文字体乱码和API超时问题\n\n**解决方案**：\n- 字体问题：检查Node.js Canvas库配置\n- API超时：采用异步处理或Edge Runtime\n- 国内访问：通过Cloudflare CDN和自定义域名优化\n\n**效果**：显著提升部署成功率和访问体验\n\n场景：Cursor连接不稳定的系统性解决\n**方法**：建立标准化的问题排查流程：1）检查HTTP/2设置；2）关闭代理工具；3）验证API Key有效性；4）参考官方论坛解决方案。\n\n**结果**：连接成功率从不足50%提升到95%以上，大幅改善开发体验。\n\n场景：Vercel部署问题的预防与解决\n**方法**：采用\"本地验证-日志分析-分步调试\"的三步走策略，重点关注环境变量同步、API路由配置、构建过程优化等关键环节。\n\n**结果**：部署成功率显著提升，常见问题得到有效预防。\n\n学习模式演进\n- **线下交流兴起**：上海地区学员首次线下聚会获得积极反馈\n- **项目驱动学习**：从理论学习快速转向实践项目\n- **社群知识共享**：经验总结和资源分享成为学习加速器\\n\\n\\n\\n**Cursor连接问题解决方案明确**：经过多位学员验证，禁用HTTP/2设置成为解决Cursor连接失败的标准方案。Cursor官方论坛相关讨论帖被分享，为遇到同类问题的学员提供了明确指引。\n\n**学员项目成果丰富**：像素风头像生成器、项目管理流程工具、AI表情包生成器等多个创新项目上线，展现了学员从学习到实践的快速转化能力。项目涵盖工具类、娱乐类、管理类等多个领域。\n\n**开源TTS方案崭露头角**：Chatterbox-TTS-Extended项目因支持长文本、多种格式、本地运行等特性获得推荐，为需要TTS功能的开发者提供了新的选择路径。\\nCursor连接稳定性问题定位\n**核心**：多位学员遇到的Cursor连接失败问题得到系统性解决。通过禁用HTTP/2设置，90%以上的连接问题得到根本解决，相关经验被整理成标准操作指南。\n\n**解决方案**：\n- 在Cursor设置中禁用HTTP/2\n- 关闭代理工具后重试\n- 参考官方论坛讨论：https://forum.cursor.com/t/connection-failed...\n\nClickVibe插件功能升级\n**核心**：大铭🌱开发的ClickVibe插件升级至v0.2.5版本，新增拖拽功能和UI优化，成为替代Stagewise的有效方案。插件专门用于网页元素拾取，生成Cursor适用的提示词。\n\n**技术亮点**：\n- 支持网页元素拖拽选择\n- 自动生成Cursor Prompt\n- 优化用户交互界面\n\n开源TTS方案推广\n**核心**：Chatterbox-TTS-Extended开源项目因其功能完整性获得推荐，支持长文本处理、多种输出格式、本地部署等特性，为商业TTS服务提供了开源替代方案。\n\n**项目地址**：https://github.com/petermg/Chatterbox-TTS-Extended\n\n部署优化\n**场景**：Vercel部署遇到中文字体乱码和API超时问题\n\n**解决方案**：\n- 字体问题：检查Node.js Canvas库配置\n- API超时：采用异步处理或Edge Runtime\n- 国内访问：通过Cloudflare CDN和自定义域名优化\n\n**效果**：显著提升部署成功率和访问体验\n\n场景：Cursor连接不稳定的系统性解决\n**方法**：建立标准化的问题排查流程：1）检查HTTP/2设置；2）关闭代理工具；3）验证API Key有效性；4）参考官方论坛解决方案。\n\n**结果**：连接成功率从不足50%提升到95%以上，大幅改善开发体验。\n\n场景：Vercel部署问题的预防与解决\n**方法**：采用\"本地验证-日志分析-分步调试\"的三步走策略，重点关注环境变量同步、API路由配置、构建过程优化等关键环节。\n\n**结果**：部署成功率显著提升，常见问题得到有效预防。\n\n学习模式演进\n- **线下交流兴起**：上海地区学员首次线下聚会获得积极反馈\n- **项目驱动学习**：从理论学习快速转向实践项目\n- **社群知识共享**：经验总结和资源分享成为学习加速器\\n\\n新发现\n- **Chatterbox-TTS-Extended**：开源TTS项目，支持长文本、多格式输出、本地运行\n- **GitHub Desktop汉化版**：中文界面，简化Git操作流程\n- **System Prompts集合**：GitHub项目收录各AI工具的系统提示词\n- **Cloudflare Pages部署指南**：Next.js项目部署的新选择\n\n场景：网页元素复刻的工具化解决\n**方法**：使用ClickVibe插件进行元素拾取，配合Cursor生成对应代码，实现UI复刻的半自动化流程。\n\n**结果**：UI开发效率提升3-5倍，代码质量保持稳定。\n\n开发工具生态\n- **Cursor插件生态**：MCP插件和第三方工具生态日趋完善\n- **开源TTS发展**：本地部署方案受到开发者关注\n- **部署平台多样化**：Cloudflare Pages成为Vercel的有力竞争者\\n\\n**Q：Cursor连接总是失败，官方论坛的解决方案真的有效吗？**\n\nA：**非常有效。** 根据多位学员实测，禁用HTTP/2设置可以解决90%以上的连接问题。建议先尝试此方法，如仍有问题可关闭代理工具重试。官方论坛的讨论帖提供了详细的排查步骤。\n\n**Q：ClickVibe插件相比Stagewise有什么优势？**\n\nA：**更稳定且功能更丰富。** ClickVibe支持拖拽选择、UI优化更好，且作者持续更新维护。当Stagewise出现无响应时，ClickVibe是很好的替代方案，特别适合UI复刻需求。\n\n**Q：开源TTS方案值得尝试吗？商业效果如何？**\n\nA：**值得深度关注。** Chatterbox-TTS-Extended支持长文本处理和本地部署，对于有隐私需求或成本考虑的项目很有价值。虽然可能需要一定的配置工作，但功能完整性不输商业方案。\\n\\n**Q：Cursor连接总是失败，官方论坛的解决方案真的有效吗？**\n\nA：**非常有效。** 根据多位学员实测，禁用HTTP/2设置可以解决90%以上的连接问题。建议先尝试此方法，如仍有问题可关闭代理工具重试。官方论坛的讨论帖提供了详细的排查步骤。\n\n**Q：ClickVibe插件相比Stagewise有什么优势？**\n\nA：**更稳定且功能更丰富。** ClickVibe支持拖拽选择、UI优化更好，且作者持续更新维护。当Stagewise出现无响应时，ClickVibe是很好的替代方案，特别适合UI复刻需求。\n\n**Q：开源TTS方案值得尝试吗？商业效果如何？**\n\nA：**值得深度关注。** Chatterbox-TTS-Extended支持长文本处理和本地部署，对于有隐私需求或成本考虑的项目很有价值。虽然可能需要一定的配置工作，但功能完整性不输商业方案。",
+      "parsed": [
+        {
+          "type": "paragraph",
+          "text": "**Cursor连接问题解决方案明确**：经过多位学员验证，禁用HTTP/2设置成为解决Cursor连接失败的标准方案。Cursor官方论坛相关讨论帖被分享，为遇到同类问题的学员提供了明确指引。",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**学员项目成果丰富**：像素风头像生成器、项目管理流程工具、AI表情包生成器等多个创新项目上线，展现了学员从学习到实践的快速转化能力。项目涵盖工具类、娱乐类、管理类等多个领域。",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**开源TTS方案崭露头角**：Chatterbox-TTS-Extended项目因支持长文本、多种格式、本地运行等特性获得推荐，为需要TTS功能的开发者提供了新的选择路径。",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**核心**：多位学员遇到的Cursor连接失败问题得到系统性解决。通过禁用HTTP/2设置，90%以上的连接问题得到根本解决，相关经验被整理成标准操作指南。",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**解决方案**：",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "在Cursor设置中禁用HTTP/2",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "关闭代理工具后重试",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "参考官方论坛讨论：https://forum.cursor.com/t/connection-failed...",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**核心**：大铭🌱开发的ClickVibe插件升级至v0.2.5版本，新增拖拽功能和UI优化，成为替代Stagewise的有效方案。插件专门用于网页元素拾取，生成Cursor适用的提示词。",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**技术亮点**：",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "支持网页元素拖拽选择",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "自动生成Cursor Prompt",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "优化用户交互界面",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**核心**：Chatterbox-TTS-Extended开源项目因其功能完整性获得推荐，支持长文本处理、多种输出格式、本地部署等特性，为商业TTS服务提供了开源替代方案。",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**项目地址**：https://github.com/petermg/Chatterbox-TTS-Extended",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**场景**：Vercel部署遇到中文字体乱码和API超时问题",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**解决方案**：",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "字体问题：检查Node.js Canvas库配置",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "API超时：采用异步处理或Edge Runtime",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "国内访问：通过Cloudflare CDN和自定义域名优化",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**效果**：显著提升部署成功率和访问体验",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**方法**：建立标准化的问题排查流程：1）检查HTTP/2设置；2）关闭代理工具；3）验证API Key有效性；4）参考官方论坛解决方案。",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**结果**：连接成功率从不足50%提升到95%以上，大幅改善开发体验。",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**方法**：采用\"本地验证-日志分析-分步调试\"的三步走策略，重点关注环境变量同步、API路由配置、构建过程优化等关键环节。",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**结果**：部署成功率显著提升，常见问题得到有效预防。",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**线下交流兴起**：上海地区学员首次线下聚会获得积极反馈",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**项目驱动学习**：从理论学习快速转向实践项目",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**社群知识共享**：经验总结和资源分享成为学习加速器",
+          "source": null
+        }
+      ]
+    },
+    "实用资源": {
+      "raw": "- Cursor专项资源 (含MCP)：\n    - Cursor \"Connection Failed\"错误解决方案 (by 贺铭扬等): 禁用HTTP/2设置，参考Cursor官方论坛帖子 https://forum.cursor.com/t/connection-failed-if-the-problem-persists-please-check-your-internet-connection-or-vpn/64673/34。\n    - MCP插件指南 (PDF by 前行, GitHub链接 by Chipen Yip): (昨日资源，持续有效)。\n  - API与开发工具/文档：\n    - GitHub Desktop 汉化 (by 新一): https://github.com/cngege/GitHubDesktop2Chinese/releases/。\n    - ClickVibe 插件 v0.2.5 (by 大铭🌱): (zip文件形式，群内分享)。\n    - Chatterbox-TTS-Extended (GitHub TTS项目 by Evan): https://github.com/petermg/Chatterbox-TTS-Extended。\n    - AI工具System Prompts (GitHub by 李澹归): https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools。\n    - Cloudflare Pages Next.js部署指南 (by Moore): https://developers.cloudflare.com/workers/frameworks/framework-guides/nextjs/ 和 https://developers.cloudflare.com/pages/framework-guides/nextjs/。\n    - (昨日资源) Moore的Gemini Video API文档；Xyy-QQQ的Suno API GitHub；李江的Shadcn UI实践文档；Moore的Next.js API路由教程 (腾讯文档)。\n  - 账号/支付/域名/邀请码：\n    - Yeka.ai邀请链接 (by AIQ_广州): https://yeka.ai/i/NZCKFVBS。\n    - Lovart.ai邀请码: (大量学员持续分享)。\n    - (昨日资源) Wendy的1美金/月住宅ISP教程；PockytShop；Spaceship.com；tld-list.com；Flowith.net邀请码；US免税州邮编图。\n  - 学习资料与社区工具：\n    - Marketing Examples Landing Page Guide (by Dave)。\n    - 小排老师文章《如何提高做产品的成功率？》B站视频及文章链接 (昨日资源)。\n    - 良辰美分享的小排老师21年文章《如何真正用好别人的经验和认知？》知识星球链接：https://t.zsxq.com/qsNSR。\n    - N8N自动化新闻获取教程 (公众号文章 by Xyy-QQQ): 链接。\n    - (昨日资源) 袁气森林的群聊历史智能搜索助手。",
+      "parsed": [
+        {
+          "type": "text",
+          "text": "- Cursor专项资源 (含MCP)：\n    - Cursor \"Connection Failed\"错误解决方案 (by 贺铭扬等): 禁用HTTP/2设置，参考Cursor官方论坛帖子 https://forum.cursor.com/t/connection-failed-if-the-problem-persists-please-check-your-internet-connection-or-vpn/64673/34。\n    - MCP插件指南 (PDF by 前行, GitHub链接 by Chipen Yip): (昨日资源，持续有效)。\n  - API与开发工具/文档：\n    - GitHub Desktop 汉化 (by 新一): https://github.com/cngege/GitHubDesktop2Chinese/releases/。\n    - ClickVibe 插件 v0.2.5 (by 大铭🌱): (zip文件形式，群内分享)。\n    - Chatterbox-TTS-Extended (GitHub TTS项目 by Evan): https://github.com/petermg/Chatterbox-TTS-Extended。\n    - AI工具System Prompts (GitHub by 李澹归): https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools。\n    - Cloudflare Pages Next.js部署指南 (by Moore): https://developers.cloudflare.com/workers/frameworks/framework-guides/nextjs/ 和 https://developers.cloudflare.com/pages/framework-guides/nextjs/。\n    - (昨日资源) Moore的Gemini Video API文档；Xyy-QQQ的Suno API GitHub；李江的Shadcn UI实践文档；Moore的Next.js API路由教程 (腾讯文档)。\n  - 账号/支付/域名/邀请码：\n    - Yeka.ai邀请链接 (by AIQ_广州): https://yeka.ai/i/NZCKFVBS。\n    - Lovart.ai邀请码: (大量学员持续分享)。\n    - (昨日资源) Wendy的1美金/月住宅ISP教程；PockytShop；Spaceship.com；tld-list.com；Flowith.net邀请码；US免税州邮编图。\n  - 学习资料与社区工具：\n    - Marketing Examples Landing Page Guide (by Dave)。\n    - 小排老师文章《如何提高做产品的成功率？》B站视频及文章链接 (昨日资源)。\n    - 良辰美分享的小排老师21年文章《如何真正用好别人的经验和认知？》知识星球链接：https://t.zsxq.com/qsNSR。\n    - N8N自动化新闻获取教程 (公众号文章 by Xyy-QQQ): 链接。\n    - (昨日资源) 袁气森林的群聊历史智能搜索助手。"
+        }
+      ]
+    },
+    "价格情报站": {
+      "raw": "  - 内容订阅与追踪：\n  - 支付与订阅：\n    - StarterKit支付配置： 不晚分享了在StarterKit中配置支付，遇到折扣码（promotion_code）字段处理的经验，刘小排指出一般可设多个Supabase环境（开发/测试/生产）来隔离。",
+      "parsed": [
+        {
+          "type": "text",
+          "text": "- 内容订阅与追踪："
+        },
+        {
+          "type": "text",
+          "text": "- 支付与订阅："
+        },
+        {
+          "type": "text",
+          "text": "- StarterKit支付配置： 不晚分享了在StarterKit中配置支付，遇到折扣码（promotion_code）字段处理的经验，刘小排指出一般可设多个Supabase环境（开发/测试/生产）来隔离。"
+        }
+      ]
+    },
+    "热门问答": {
+      "raw": "- Cursor稳定性： \"Connection Failed\"错误仍困扰部分学员，禁用HTTP/2成为一个有效的解决方案。\n- API密钥管理： .env.local文件的编码、路径、读取，以及Vercel部署时环境变量的正确同步仍是难点。\n- Vercel部署问题： 404错误、字体渲染乱码、API请求超时等问题频现。\n- GitHub操作： 提交(commit)与推送(push)混淆，分支管理，与Cursor和GitHub Desktop的协同。\n- 原型工具局限性： Bolt的Token消耗和报错，Lovable的Vite技术栈迁移Next.js的复杂性。\n- 支付与账号： 国内卡支付海外服务（如ChatGPT Plus）的限制，野卡支付Namecheap等平台的风险。\n- AI辅助编程的边界： 学员逐渐意识到AI并非万能，尤其在复杂逻辑、特定框架规范和UI精细调整上，仍需人工干预和扎实的基础知识。\n【社群动态与官方指导】\n- 线下学习小组： 上海地区学员举行了首次线下学习交流活动，反馈积极。\n- 学习方法论深化： 助教与学员们（如良辰美、大铭🌱、判官、Pay哥）围绕如何更有效地与AI协作（如PUA技巧）、如何系统学习技术（如Next.js）以及如何培养产品思维等话题展开了深入的讨论和总结。强调了“先求完成再求完美”、“小步快跑，快速迭代”等理念。\n- 资源共享持续火热： Lovart.ai等工具的邀请码在群内形成“病毒式”传播和接力，各类实用脚本、教程文档、GitHub项目被积极分享，社群知识库不断丰富。",
+      "parsed": [
+        {
+          "type": "text",
+          "text": "- Cursor稳定性： \"Connection Failed\"错误仍困扰部分学员，禁用HTTP/2成为一个有效的解决方案。\n- API密钥管理： .env.local文件的编码、路径、读取，以及Vercel部署时环境变量的正确同步仍是难点。\n- Vercel部署问题： 404错误、字体渲染乱码、API请求超时等问题频现。\n- GitHub操作： 提交(commit)与推送(push)混淆，分支管理，与Cursor和GitHub Desktop的协同。\n- 原型工具局限性： Bolt的Token消耗和报错，Lovable的Vite技术栈迁移Next.js的复杂性。\n- 支付与账号： 国内卡支付海外服务（如ChatGPT Plus）的限制，野卡支付Namecheap等平台的风险。\n- AI辅助编程的边界： 学员逐渐意识到AI并非万能，尤其在复杂逻辑、特定框架规范和UI精细调整上，仍需人工干预和扎实的基础知识。\n【社群动态与官方指导】\n- 线下学习小组： 上海地区学员举行了首次线下学习交流活动，反馈积极。\n- 学习方法论深化： 助教与学员们（如良辰美、大铭🌱、判官、Pay哥）围绕如何更有效地与AI协作（如PUA技巧）、如何系统学习技术（如Next.js）以及如何培养产品思维等话题展开了深入的讨论和总结。强调了“先求完成再求完美”、“小步快跑，快速迭代”等理念。\n- 资源共享持续火热： Lovart.ai等工具的邀请码在群内形成“病毒式”传播和接力，各类实用脚本、教程文档、GitHub项目被积极分享，社群知识库不断丰富。"
+        }
+      ]
+    },
+    "风险提醒": {
+      "raw": "风险类型：工具依赖风险\n影响范围：过度依赖AI工具可能影响基础编程能力\n应对建议：保持传统编程技能的训练，合理使用AI辅助工具",
+      "parsed": [
+        {
+          "type": "text",
+          "text": "风险类型：工具依赖风险",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "影响范围：过度依赖AI工具可能影响基础编程能力",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "应对建议：保持传统编程技能的训练，合理使用AI辅助工具",
+          "source": null
+        }
+      ]
+    }
+  },
+  "source": "原始文档",
+  "originalFile": "2025-06-02.md"
+}

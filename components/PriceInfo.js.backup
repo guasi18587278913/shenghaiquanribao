@@ -1,0 +1,435 @@
+import { renderHtml } from '../utils/textUtils';
+
+export default function PriceInfo({ data = [] }) {
+  console.log('PriceInfo received data:', data);
+  
+  if (!data || (Array.isArray(data) && data.length === 0)) {
+    return null;
+  }
+
+  // 根据数据结构判断渲染方式
+  const renderPriceContent = () => {
+    // 确保data是数组
+    const dataArray = Array.isArray(data) ? data : [];
+    
+    // 检查是否有新的结构化数据格式
+    const hasPriceTable = dataArray.some(item => item.type === 'priceTable');
+    const hasCostAnalysis = dataArray.some(item => item.type === 'costAnalysis');
+    
+    
+    if (hasPriceTable || hasCostAnalysis) {
+      // 使用小板块展示
+      return (
+        <div className="price-cards-container">
+          {dataArray.map((section, sectionIndex) => {
+            if (section.type === 'priceTable' && section.items) {
+              return (
+                <div key={sectionIndex} className="price-section">
+                  <h3 className="price-section-title">订阅服务价格对比</h3>
+                  <div className="price-cards">
+                    {section.items.map((item, index) => (
+                      <div key={index} className="price-card">
+                        <div className="price-card-header">
+                          <h4 className="product-name">{item.product}</h4>
+                          <div className="official-price">{item.officialPrice || '-'}</div>
+                        </div>
+                        <div className="price-card-body">
+                          {item.thirdParty && item.thirdParty !== '-' && (
+                            <div className="price-detail">
+                              <span className="label">第三方代充：</span>
+                              <span className="value">{item.thirdParty}</span>
+                            </div>
+                          )}
+                          {item.otherChannel && item.otherChannel !== '-' && (
+                            <div className="price-detail">
+                              <span className="label">其他渠道：</span>
+                              <span className="value">{item.otherChannel}</span>
+                            </div>
+                          )}
+                          {item.notes && (
+                            <div className="price-notes">
+                              <span className="notes-icon">💡</span>
+                              <span>{item.notes}</span>
+                            </div>
+                          )}
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              );
+            }
+            
+            if (section.type === 'costAnalysis' && section.items) {
+              return (
+                <div key={sectionIndex} className="price-section">
+                  <h3 className="price-section-title">成本分析</h3>
+                  <div className="cost-cards">
+                    {section.items.map((item, index) => (
+                      <div key={index} className="cost-card">
+                        <div className="cost-card-header">
+                          <h4 className="cost-item-name">{item.item}</h4>
+                        </div>
+                        <div className="cost-card-body">
+                          {item.totalCost && (
+                            <div className="cost-detail">
+                              <span className="label">总成本：</span>
+                              <span className="value highlight">{item.totalCost}</span>
+                            </div>
+                          )}
+                          {item.dailyCost && (
+                            <div className="cost-detail">
+                              <span className="label">日消耗：</span>
+                              <span className="value">{item.dailyCost}</span>
+                            </div>
+                          )}
+                          {item.monthlyCost && (
+                            <div className="cost-detail">
+                              <span className="label">月账单：</span>
+                              <span className="value">{item.monthlyCost}</span>
+                            </div>
+                          )}
+                          {item.maintenance && (
+                            <div className="cost-detail">
+                              <span className="label">维护费：</span>
+                              <span className="value">{item.maintenance}</span>
+                            </div>
+                          )}
+                          {item.channel && (
+                            <div className="cost-detail">
+                              <span className="label">推荐渠道：</span>
+                              <span className="value">{item.channel}</span>
+                            </div>
+                          )}
+                          {item.benefit && (
+                            <div className="cost-detail benefit">
+                              <span className="label">✅ 益处：</span>
+                              <span className="value">{item.benefit}</span>
+                            </div>
+                          )}
+                          {item.savingTips && (
+                            <div className="cost-detail tips">
+                              <span className="label">💰 省钱技巧：</span>
+                              <span className="value">{item.savingTips}</span>
+                            </div>
+                          )}
+                          {item.notes && (
+                            <div className="cost-notes">
+                              <span className="notes-icon">⚠️</span>
+                              <span>{item.notes}</span>
+                            </div>
+                          )}
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              );
+            }
+            
+            // 处理其他格式的数据
+            return null;
+          })}
+        </div>
+      );
+    }
+    
+    // 检查是否是7月28日的格式（有service字段）
+    const hasServiceFormat = dataArray.some(item => item.service);
+    
+    if (hasServiceFormat) {
+      // 处理7月28日格式的数据
+      return (
+        <div className="price-cards-container">
+          <div className="price-section">
+            <h3 className="price-section-title">服务价格对比</h3>
+            <div className="price-cards">
+              {dataArray.map((item, index) => (
+                <div key={index} className="price-card">
+                  <div className="price-card-header">
+                    <h4 className="product-name">{item.service}</h4>
+                  </div>
+                  <div className="price-card-body">
+                    {item.officialPrice && item.officialPrice !== '-' && (
+                      <div className="price-detail">
+                        <span className="label">官方价格：</span>
+                        <span className="value highlight">{item.officialPrice}</span>
+                      </div>
+                    )}
+                    {item.alternativePrice && (
+                      <div className="price-detail">
+                        <span className="label">第三方价格：</span>
+                        <span className="value">{item.alternativePrice}</span>
+                      </div>
+                    )}
+                    {item.notes && (
+                      <div className="price-notes">
+                        <span className="notes-icon">💡</span>
+                        <span>{item.notes}</span>
+                      </div>
+                    )}
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      );
+    }
+    
+    // 如果数据是字符串形式，尝试渲染
+    if (dataArray.length > 0 && typeof dataArray[0] === 'string') {
+      return (
+        <div className="pricing-list">
+          {dataArray.map((item, index) => (
+            <div key={index} className="pricing-item" dangerouslySetInnerHTML={renderHtml(item)}></div>
+          ))}
+        </div>
+      );
+    }
+    
+    // 如果数据格式无法识别，显示原始内容（避免[object Object]）
+    return (
+      <div className="pricing-list">
+        <div className="empty-state">价格情报数据格式暂不支持</div>
+      </div>
+    );
+  };
+
+  return (
+    <section id="pricing" className="section">
+      <div className="section-header">
+        <span className="section-icon">💰</span>
+        <h2 className="section-title">价格情报站</h2>
+      </div>
+      
+      {renderPriceContent()}
+      
+      <style jsx>{`
+        .price-cards-container {
+          padding: 20px 0;
+        }
+        
+        .price-section {
+          margin-bottom: 32px;
+        }
+        
+        .price-section-title {
+          font-size: 18px;
+          font-weight: 600;
+          color: #333;
+          margin-bottom: 16px;
+        }
+        
+        .price-cards {
+          display: grid;
+          grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+          gap: 16px;
+        }
+        
+        .price-card {
+          background: #fff;
+          border: 1px solid #e5e7eb;
+          border-radius: 12px;
+          padding: 16px;
+          transition: all 0.3s ease;
+        }
+        
+        .price-card:hover {
+          box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+          transform: translateY(-2px);
+        }
+        
+        .price-card-header {
+          border-bottom: 1px solid #f0f0f0;
+          padding-bottom: 12px;
+          margin-bottom: 12px;
+        }
+        
+        .product-name {
+          font-size: 16px;
+          font-weight: 600;
+          color: #1a1a1a;
+          margin: 0 0 8px 0;
+        }
+        
+        .official-price {
+          font-size: 20px;
+          font-weight: 700;
+          color: #059669;
+        }
+        
+        .price-card-body {
+          font-size: 14px;
+        }
+        
+        .price-detail {
+          display: flex;
+          justify-content: space-between;
+          margin-bottom: 8px;
+          line-height: 1.5;
+        }
+        
+        .price-detail .label {
+          color: #6b7280;
+          font-weight: 500;
+          flex-shrink: 0;
+        }
+        
+        .price-detail .value {
+          color: #374151;
+          text-align: right;
+          flex: 1;
+          margin-left: 8px;
+        }
+        
+        .price-notes {
+          background: #fef3c7;
+          border-radius: 8px;
+          padding: 8px 12px;
+          margin-top: 12px;
+          font-size: 13px;
+          line-height: 1.5;
+          display: flex;
+          align-items: flex-start;
+        }
+        
+        .notes-icon {
+          margin-right: 8px;
+          flex-shrink: 0;
+        }
+        
+        /* 成本分析卡片样式 */
+        .cost-cards {
+          display: grid;
+          grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+          gap: 16px;
+        }
+        
+        .cost-card {
+          background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+          border-radius: 12px;
+          padding: 20px;
+          color: white;
+          position: relative;
+          overflow: hidden;
+        }
+        
+        .cost-card::before {
+          content: '';
+          position: absolute;
+          top: -50%;
+          right: -50%;
+          width: 200%;
+          height: 200%;
+          background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+          animation: shimmer 3s ease-in-out infinite;
+        }
+        
+        @keyframes shimmer {
+          0%, 100% { transform: translate(50%, 50%) scale(1); opacity: 0.5; }
+          50% { transform: translate(50%, 50%) scale(1.1); opacity: 0.8; }
+        }
+        
+        .cost-card-header {
+          border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+          padding-bottom: 12px;
+          margin-bottom: 16px;
+        }
+        
+        .cost-item-name {
+          font-size: 18px;
+          font-weight: 600;
+          margin: 0;
+        }
+        
+        .cost-card-body {
+          position: relative;
+          z-index: 1;
+        }
+        
+        .cost-detail {
+          display: flex;
+          justify-content: space-between;
+          margin-bottom: 10px;
+          font-size: 14px;
+        }
+        
+        .cost-detail .label {
+          opacity: 0.9;
+        }
+        
+        .cost-detail .value {
+          font-weight: 600;
+          text-align: right;
+        }
+        
+        .cost-detail.highlight .value,
+        .price-detail .value.highlight {
+          font-size: 16px;
+          color: #059669;
+          font-weight: 700;
+        }
+        
+        .cost-detail.benefit .value,
+        .cost-detail.tips .value {
+          flex: 1;
+          margin-left: 8px;
+        }
+        
+        .cost-notes {
+          background: rgba(255, 255, 255, 0.2);
+          backdrop-filter: blur(10px);
+          border-radius: 8px;
+          padding: 10px 12px;
+          margin-top: 12px;
+          font-size: 13px;
+          line-height: 1.5;
+          display: flex;
+          align-items: flex-start;
+        }
+        
+        /* 深色模式适配 */
+        @media (prefers-color-scheme: dark) {
+          .price-card {
+            background: #1f2937;
+            border-color: #374151;
+          }
+          
+          .price-card-header {
+            border-color: #374151;
+          }
+          
+          .product-name {
+            color: #f9fafb;
+          }
+          
+          .price-detail .label {
+            color: #9ca3af;
+          }
+          
+          .price-detail .value {
+            color: #e5e7eb;
+          }
+          
+          .price-notes {
+            background: rgba(254, 243, 199, 0.1);
+            color: #fbbf24;
+          }
+          
+          .price-section-title {
+            color: #f9fafb;
+          }
+        }
+        
+        /* 响应式布局 */
+        @media (max-width: 768px) {
+          .price-cards,
+          .cost-cards {
+            grid-template-columns: 1fr;
+          }
+        }
+      `}</style>
+    </section>
+  );
+}

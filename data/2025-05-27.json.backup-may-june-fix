@@ -1,0 +1,272 @@
+{
+  "date": "2025-05-27",
+  "title": "AI编程学习日报",
+  "description": "API选择与成本优化策略，Cursor使用进阶技巧分享",
+  "sections": {
+    "今日要点": {
+      "raw": "- **Gemini Flash成为新宠**：因速度快成本低被广泛推荐，Gemini 2.5 Pro适合头脑风暴\n- **Cursor使用技巧深化**：Claude 4模型选择策略明确，MCP功能开始被关注\n- **视频生成技术探索**：学员开始尝试多API积木式组合，实现复杂的多媒体应用",
+      "parsed": [
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**Gemini Flash成为新宠**：因速度快成本低被广泛推荐，Gemini 2.5 Pro适合头脑风暴",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**Cursor使用技巧深化**：Claude 4模型选择策略明确，MCP功能开始被关注",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**视频生成技术探索**：学员开始尝试多API积木式组合，实现复杂的多媒体应用",
+          "source": null
+        }
+      ]
+    },
+    "热门话题": {
+      "raw": "",
+      "parsed": []
+    },
+    "API成本与速度优化战略": {
+      "raw": "- **Gemini Flash优势明显**：GavinHawk分享比DeepSeek V3快3-9倍且更便宜的实测数据\n- **模型适用场景细分**：Gemini 2.5 Pro适合头脑风暴，Claude 4主力编程，O3用于对话推理\n- **成本控制策略**：API调用按量付费如水电费，需要合理规划使用",
+      "parsed": [
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**Gemini Flash优势明显**：GavinHawk分享比DeepSeek V3快3-9倍且更便宜的实测数据",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**模型适用场景细分**：Gemini 2.5 Pro适合头脑风暴，Claude 4主力编程，O3用于对话推理",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**成本控制策略**：API调用按量付费如水电费，需要合理规划使用",
+          "source": null
+        }
+      ]
+    },
+    "Lovable使用技巧升级": {
+      "raw": "- **美观度提升方案**：Moore助教分享Figma to Lovable、组件集成、AI生成提示词等技巧\n- **付费方式讨论**：Lenny's Newsletter兑换码涨价，需每月补差价\n- **常见问题解决**：UI颜色显示异常（黄色背景）可通过手动编辑或下载到Cursor修改",
+      "parsed": [
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**美观度提升方案**：Moore助教分享Figma to Lovable、组件集成、AI生成提示词等技巧",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**付费方式讨论**：Lenny's Newsletter兑换码涨价，需每月补差价",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**常见问题解决**：UI颜色显示异常（黄色背景）可通过手动编辑或下载到Cursor修改",
+          "source": null
+        }
+      ]
+    },
+    "工具情报": {
+      "raw": "",
+      "parsed": []
+    },
+    "新兴工具推荐": {
+      "raw": "- **NoCode.cn**：美团出品的零代码应用生成工具，值得关注（来源：猫哥²推荐）\n- **即梦API**：李澹归分享dmxapi.cn低成本图像生成方案\n- **D-ID视频生成**：兴同学展示视频生成项目，多API积木式组合",
+      "parsed": [
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**NoCode.cn**：美团出品的零代码应用生成工具，值得关注（来源：猫哥²推荐）",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**即梦API**：李澹归分享dmxapi.cn低成本图像生成方案",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**D-ID视频生成**：兴同学展示视频生成项目，多API积木式组合",
+          "source": null
+        }
+      ]
+    },
+    "API服务商对比更新": {
+      "raw": "- **SiliconFlow**：提供邀请码可获赠额度，小北分享邀请码ZQVmyCZD\n- **OpenRouter**：仍有学员遇到充值报错或免费额度问题\n- **Replicate**：讨论API文档查找和示例代码，网页直接测试也收费",
+      "parsed": [
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**SiliconFlow**：提供邀请码可获赠额度，小北分享邀请码ZQVmyCZD",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**OpenRouter**：仍有学员遇到充值报错或免费额度问题",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**Replicate**：讨论API文档查找和示例代码，网页直接测试也收费",
+          "source": null
+        }
+      ]
+    },
+    "实战干货": {
+      "raw": "",
+      "parsed": []
+    },
+    "Cursor进阶使用技巧": {
+      "raw": "1. **模型选择策略**：编程用Claude 4.0，UI审美调整用3.7版本，Think模式0.75x消耗\n2. **上下文管理**：长时间对话可能导致AI忘记上下文，建议用MD文档记录需求迭代\n3. **项目识别问题**：新项目可能被错误识别，需新开聊天窗口并@文件夹\n4. **MCP功能探索**：开始有学员关注MCP在Cursor中的应用",
+      "parsed": [
+        {
+          "type": "list",
+          "prefix": "1.",
+          "text": "**模型选择策略**：编程用Claude 4.0，UI审美调整用3.7版本，Think模式0.75x消耗",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "2.",
+          "text": "**上下文管理**：长时间对话可能导致AI忘记上下文，建议用MD文档记录需求迭代",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "3.",
+          "text": "**项目识别问题**：新项目可能被错误识别，需新开聊天窗口并@文件夹",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "4.",
+          "text": "**MCP功能探索**：开始有学员关注MCP在Cursor中的应用",
+          "source": null
+        }
+      ]
+    },
+    "API Key安全与配置": {
+      "raw": "- **环境变量配置**：Vercel部署时需在环境变量中正确配置API Key\n- **安全存储**：继续强调.env.local文件存储，加入.gitignore避免上传\n- **调试技巧**：学员分享Vercel配置环境变量时的常见问题解决方案",
+      "parsed": [
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**环境变量配置**：Vercel部署时需在环境变量中正确配置API Key",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**安全存储**：继续强调.env.local文件存储，加入.gitignore避免上传",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**调试技巧**：学员分享Vercel配置环境变量时的常见问题解决方案",
+          "source": null
+        }
+      ]
+    },
+    "行业动态": {
+      "raw": "",
+      "parsed": []
+    },
+    "视频生成技术突破": {
+      "raw": "- **多API组合**：兴同学展示DeepSeek+ElevenLabs+D-ID的视频吵架项目\n- **自动API调用**：Pay哥项目中Lovable自动调用Canva API成功替代FFmpeg\n- **TTS技术应用**：讨论TTS API来源（Replicate、Google等）的选择",
+      "parsed": [
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**多API组合**：兴同学展示DeepSeek+ElevenLabs+D-ID的视频吵架项目",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**自动API调用**：Pay哥项目中Lovable自动调用Canva API成功替代FFmpeg",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**TTS技术应用**：讨论TTS API来源（Replicate、Google等）的选择",
+          "source": null
+        }
+      ]
+    },
+    "学习资源分享丰富": {
+      "raw": "- **官方文档推广**：Moore助教分享Lovable官方文档、提示词手册、Reddit社群链接\n- **实用工具集合**：Neo升级群聊信息收集网站到2.0版（fomofree.space）\n- **域名优化建议**：笑声分享zh-hans.tld-list.com查找优惠域名",
+      "parsed": [
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**官方文档推广**：Moore助教分享Lovable官方文档、提示词手册、Reddit社群链接",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**实用工具集合**：Neo升级群聊信息收集网站到2.0版（fomofree.space）",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**域名优化建议**：笑声分享zh-hans.tld-list.com查找优惠域名",
+          "source": null
+        }
+      ]
+    },
+    "问答精选": {
+      "raw": "**Q：为什么推荐Gemini Flash而不是DeepSeek V3？**\nA：Gemini Flash 2.0/2.5在速度上比DeepSeek V3快3-9倍，且成本更低。特别适合需要快速响应的应用场景。DeepSeek V3在某些场景（如生成中文名）速度较慢，影响用户体验。\n\n**Q：Cursor的Claude 4模型总是提示\"in high demand\"怎么办？**\nA：这是模型繁忙的提示，可以尝试切换到Claude 4 Sonnet作为备选，或者等待高峰期过后再使用。建议关闭不必要的计费模型，合理设置可选模型。\n\n**Q：如何解决Lovable生成的UI颜色异常问题？**\nA：UI出现黄色背景等异常可以通过手动编辑代码解决，或者下载项目到Cursor进行修改。也可以利用Figma to Lovable的工作流程来优化设计效果。",
+      "parsed": [
+        {
+          "type": "paragraph",
+          "text": "**Q：为什么推荐Gemini Flash而不是DeepSeek V3？**",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "A：Gemini Flash 2.0/2.5在速度上比DeepSeek V3快3-9倍，且成本更低。特别适合需要快速响应的应用场景。DeepSeek V3在某些场景（如生成中文名）速度较慢，影响用户体验。",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**Q：Cursor的Claude 4模型总是提示\"in high demand\"怎么办？**",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "A：这是模型繁忙的提示，可以尝试切换到Claude 4 Sonnet作为备选，或者等待高峰期过后再使用。建议关闭不必要的计费模型，合理设置可选模型。",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**Q：如何解决Lovable生成的UI颜色异常问题？**",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "A：UI出现黄色背景等异常可以通过手动编辑代码解决，或者下载项目到Cursor进行修改。也可以利用Figma to Lovable的工作流程来优化设计效果。",
+          "source": null
+        }
+      ]
+    }
+  },
+  "rawContent": "\n## 今日要点\n\n- **Gemini Flash成为新宠**：因速度快成本低被广泛推荐，Gemini 2.5 Pro适合头脑风暴\n- **Cursor使用技巧深化**：Claude 4模型选择策略明确，MCP功能开始被关注\n- **视频生成技术探索**：学员开始尝试多API积木式组合，实现复杂的多媒体应用\n\n## 热门话题\n\n### API成本与速度优化战略\n- **Gemini Flash优势明显**：GavinHawk分享比DeepSeek V3快3-9倍且更便宜的实测数据\n- **模型适用场景细分**：Gemini 2.5 Pro适合头脑风暴，Claude 4主力编程，O3用于对话推理\n- **成本控制策略**：API调用按量付费如水电费，需要合理规划使用\n\n### Lovable使用技巧升级\n- **美观度提升方案**：Moore助教分享Figma to Lovable、组件集成、AI生成提示词等技巧\n- **付费方式讨论**：Lenny's Newsletter兑换码涨价，需每月补差价\n- **常见问题解决**：UI颜色显示异常（黄色背景）可通过手动编辑或下载到Cursor修改\n\n## 工具情报\n\n### 新兴工具推荐\n- **NoCode.cn**：美团出品的零代码应用生成工具，值得关注（来源：猫哥²推荐）\n- **即梦API**：李澹归分享dmxapi.cn低成本图像生成方案\n- **D-ID视频生成**：兴同学展示视频生成项目，多API积木式组合\n\n### API服务商对比更新\n- **SiliconFlow**：提供邀请码可获赠额度，小北分享邀请码ZQVmyCZD\n- **OpenRouter**：仍有学员遇到充值报错或免费额度问题\n- **Replicate**：讨论API文档查找和示例代码，网页直接测试也收费\n\n## 实战干货\n\n### Cursor进阶使用技巧\n1. **模型选择策略**：编程用Claude 4.0，UI审美调整用3.7版本，Think模式0.75x消耗\n2. **上下文管理**：长时间对话可能导致AI忘记上下文，建议用MD文档记录需求迭代\n3. **项目识别问题**：新项目可能被错误识别，需新开聊天窗口并@文件夹\n4. **MCP功能探索**：开始有学员关注MCP在Cursor中的应用\n\n### API Key安全与配置\n- **环境变量配置**：Vercel部署时需在环境变量中正确配置API Key\n- **安全存储**：继续强调.env.local文件存储，加入.gitignore避免上传\n- **调试技巧**：学员分享Vercel配置环境变量时的常见问题解决方案\n\n## 行业动态\n\n### 视频生成技术突破\n- **多API组合**：兴同学展示DeepSeek+ElevenLabs+D-ID的视频吵架项目\n- **自动API调用**：Pay哥项目中Lovable自动调用Canva API成功替代FFmpeg\n- **TTS技术应用**：讨论TTS API来源（Replicate、Google等）的选择\n\n### 学习资源分享丰富\n- **官方文档推广**：Moore助教分享Lovable官方文档、提示词手册、Reddit社群链接\n- **实用工具集合**：Neo升级群聊信息收集网站到2.0版（fomofree.space）\n- **域名优化建议**：笑声分享zh-hans.tld-list.com查找优惠域名\n\n## 问答精选\n\n**Q：为什么推荐Gemini Flash而不是DeepSeek V3？**\nA：Gemini Flash 2.0/2.5在速度上比DeepSeek V3快3-9倍，且成本更低。特别适合需要快速响应的应用场景。DeepSeek V3在某些场景（如生成中文名）速度较慢，影响用户体验。\n\n**Q：Cursor的Claude 4模型总是提示\"in high demand\"怎么办？**\nA：这是模型繁忙的提示，可以尝试切换到Claude 4 Sonnet作为备选，或者等待高峰期过后再使用。建议关闭不必要的计费模型，合理设置可选模型。\n\n**Q：如何解决Lovable生成的UI颜色异常问题？**\nA：UI出现黄色背景等异常可以通过手动编辑代码解决，或者下载项目到Cursor进行修改。也可以利用Figma to Lovable的工作流程来优化设计效果。"
+}

@@ -1,0 +1,187 @@
+{
+  "date": "2025-07-17",
+  "dayOfWeek": "周四",
+  "title": "AI日报 - 2025-07-17",
+  "description": "AI行业最新动态与实战经验分享",
+  "sections": {
+    "今日热点 TOP 3": {
+      "raw": "- Claude Code 全球服务中断，引发开发者“断臂”哀嚎\n  核心内容：今日下午，大量用户反馈 Anthropic 旗下的明星产品 Claude Code 出现全球性服务中断。具体表现为任务执行中途-突然停止，或执行一句话就中断，无法完成连续的编码任务。此问题在 X 和 Reddit 等社交平台也引发了广泛讨论，全球开发者均受影响。\n  关键数据：故障从下午开始大规模出现，影响范围包括 $250/月的 Max 付费用户。\n  重要观点：“全世界都遇到了这个问题，大家都有这个问题我就放心了，以为操作失误被封了哈哈哈。”、“全球平均代码能力下降90%。”\n    \n- Cursor 升级区域封锁，网络“TUN 模式”成通关秘钥\n  核心内容：大量用户反馈 Cursor 无法使用 Claude 及 Gemini 模型，提示“This model provider doesn't serve your region.”。经群友实测，这是 Cursor 针对中国大陆及香港IP的区域封锁升级。简单的切换节点已无法解决问题，必须使用支持“TUN 模式”（或称增强模式）的VPN客户端，才能绕过封锁。\n  关键数据：6 月底起，Cursor 服务器对大陆 IP 及 +86 手机号用户隐藏/禁用 Claude 选项。\n  重要观点：“花些时间了解一下vpn 知识，出海网络没搞好，等于没出海。”、“o3 思考了十几秒后给出的答案：...两位新出现的贡献者...在短短几天内只提交了几行代码：判断用户手机号或 IP 属于中国大陆 → 若是则从前端菜单里移除 Claude。”\n    \n- Kimi (月之暗面) 发起$50额度病毒式营销，迅速引爆社群\n  核心内容：月之暗面为推广其 Kimi 2 模型 API，发起了一项营销活动：用户添加指定微信个人号“Kimi For Coder”，即可获赠 $50 的 API 额度并升级至 Tier 3。该活动迅速在开发者社群中传播，但由于参与人数过多，该微信号很快被判定为“账号违规”并限制添加。\n  关键数据：赠送 $50 额度，RPM 10W，用户等级提升至 Tier 3。\n  重要观点：“这营销好啊，但是为啥不上企微。”、“营销太秒了。”",
+      "parsed": [
+        {
+          "title": "- Claude Code 全球服务中断，引发开发者“断臂”哀嚎",
+          "content": "- Claude Code 全球服务中断，引发开发者“断臂”哀嚎\n  核心内容：今日下午，大量用户反馈 Anthropic 旗下的明星产品 Claude Code 出现全球性服务中断。具体表现为任务执行中途-突然停止，或执行一句话就中断，无法完成连续的编码任务。此问题在 X 和 Reddit 等社交平台也引发了广泛讨论，全球开发者均受影响。\n  关键数据：故障从下午开始大规模出现，影响范围包括 $250/月的 Max 付费用户。\n  重要观点：“全世界都遇到了这个问题，大家都有这个问题我就放心了，以为操作失误被封了哈哈哈。”、“全球平均代码能力下降90%。”\n    \n- Cursor 升级区域封锁，网络“TUN 模式”成通关秘钥\n  核心内容：大量用户反馈 Cursor 无法使用 Claude 及 Gemini 模型，提示“This model provider doesn't serve your region.”。经群友实测，这是 Cursor 针对中国大陆及香港IP的区域封锁升级。简单的切换节点已无法解决问题，必须使用支持“TUN 模式”（或称增强模式）的VPN客户端，才能绕过封锁。\n  关键数据：6 月底起，Cursor 服务器对大陆 IP 及 +86 手机号用户隐藏/禁用 Claude 选项。\n  重要观点：“花些时间了解一下vpn 知识，出海网络没搞好，等于没出海。”、“o3 思考了十几秒后给出的答案：...两位新出现的贡献者...在短短几天内只提交了几行代码：判断用户手机号或 IP 属于中国大陆 → 若是则从前端菜单里移除 Claude。”\n    \n- Kimi (月之暗面) 发起$50额度病毒式营销，迅速引爆社群\n  核心内容：月之暗面为推广其 Kimi 2 模型 API，发起了一项营销活动：用户添加指定微信个人号“Kimi For Coder”，即可获赠 $50 的 API 额度并升级至 Tier 3。该活动迅速在开发者社群中传播，但由于参与人数过多，该微信号很快被判定为“账号违规”并限制添加。\n  关键数据：赠送 $50 额度，RPM 10W，用户等级提升至 Tier 3。\n  重要观点：“这营销好啊，但是为啥不上企微。”、“营销太秒了。”",
+          "source": null
+        }
+      ]
+    },
+    "工具动态": {
+      "raw": "- 新工具/新功能\n工具名称：**Fast3D.io** - 快速 3D 模型生成器\n  亮点：由圈友“小排老师”发布于 Product Hunt 的新产品，主打快速文本到 3D 模型生成。\n  使用方法：访问 Product Hunt 页面 进行体验和 Upvote。\n  用户反馈：“小排老师高产！”、“[强][强]先upvote再学习[旺柴]”。\n    \n工具名称：Typing Practice Chrome Extension\n  亮点：一款可在 Reddit 上推广的 Chrome 插件，用于在任意网页上练习打字，对机械键盘爱好者有吸引力。\n  获取方式：Reddit 推广贴\n    \n- 工具对比与讨论\n在 Claude Code 宕机期间，开发者们讨论了以下替代方案和编码工作流：\n  Augment：被多人誉为当前最佳替代品，优点是稳定、成功率高、不乱改代码。**“用了几天augment后，连打开cursor动力都没了，成功率高，不乱改代码，抽风少，给人一个可靠，稳定的印象”**。\n  Kiro：颜值高，任务完成度好（“做任务慢但一遍通过”），但免费版慢，且有用户反映 Claude 4 模型无法使用。\n  混合工作流：有用户分享了个人高效编码组合：claudecode +k2 写一波，chatGPT 补全，细节再用 claude 打磨，规划可以用 Gemini CLI 免费一波。\n  GPT-4.1 / o3：被认为写代码能力完全没有问题，但UI和交互不如 Claude Code。\n    \n- 实用技巧与问题解决\n问题：Cursor 报错 “Model not available / This model provider doesn't serve your region”\n  解决过程：群友们尝试了更换节点（台湾、美国、法国），但均告失败。证实问题在于区域封锁而非单一节点。\n  最终方案：\n    TUN 模式（推荐）：使用支持 TUN 模式（或称增强模式）的 VPN 客户端，如 Clash Verge Rev，并开启该模式接管系统全局网络流量。\n    手动设置代理（备选）：在 Cursor 的 settings.json 中，将网络设置从 http2 改为 http1.1，并手动配置代理服务器地址和端口（如 http://127.0.0.1:7890，端口需与本地VPN客户端一致）。\n  知识点：出海开发，网络工具的选择和配置至关重要。仅支持“全局模式”的VPN客户端可能无法应对复杂的网络封锁场景，支持“TUN模式”的客户端能力更强。",
+      "parsed": [
+        {
+          "type": "topic",
+          "title": "- 新工具/新功能",
+          "items": [
+            {
+              "type": "list",
+              "prefix": "-",
+              "text": "工具名称：**Fast3D.io** - 快速 3D 模型生成器",
+              "source": null
+            },
+            {
+              "type": "list",
+              "prefix": "-",
+              "text": "亮点：由圈友“小排老师”发布于 Product Hunt 的新产品，主打快速文本到 3D 模型生成。",
+              "source": null
+            },
+            {
+              "type": "list",
+              "prefix": "-",
+              "text": "使用方法：访问 Product Hunt 页面 进行体验和 Upvote。",
+              "source": null
+            },
+            {
+              "type": "list",
+              "prefix": "-",
+              "text": "用户反馈：“小排老师高产！”、“[强][强]先upvote再学习[旺柴]”。",
+              "source": null
+            },
+            {
+              "type": "list",
+              "prefix": "-",
+              "text": "工具名称：Typing Practice Chrome Extension",
+              "source": null
+            },
+            {
+              "type": "list",
+              "prefix": "-",
+              "text": "亮点：一款可在 Reddit 上推广的 Chrome 插件，用于在任意网页上练习打字，对机械键盘爱好者有吸引力。",
+              "source": null
+            },
+            {
+              "type": "list",
+              "prefix": "-",
+              "text": "获取方式：Reddit 推广贴",
+              "source": null
+            },
+            {
+              "type": "list",
+              "prefix": "-",
+              "text": "- 工具对比与讨论",
+              "source": null
+            },
+            {
+              "type": "list",
+              "prefix": "-",
+              "text": "在 Claude Code 宕机期间，开发者们讨论了以下替代方案和编码工作流：",
+              "source": null
+            },
+            {
+              "type": "list",
+              "prefix": "-",
+              "text": "Augment：被多人誉为当前最佳替代品，优点是稳定、成功率高、不乱改代码。**“用了几天augment后，连打开cursor动力都没了，成功率高，不乱改代码，抽风少，给人一个可靠，稳定的印象”**。",
+              "source": null
+            },
+            {
+              "type": "list",
+              "prefix": "-",
+              "text": "Kiro：颜值高，任务完成度好（“做任务慢但一遍通过”），但免费版慢，且有用户反映 Claude 4 模型无法使用。",
+              "source": null
+            },
+            {
+              "type": "list",
+              "prefix": "-",
+              "text": "混合工作流：有用户分享了个人高效编码组合：claudecode +k2 写一波，chatGPT 补全，细节再用 claude 打磨，规划可以用 Gemini CLI 免费一波。",
+              "source": null
+            },
+            {
+              "type": "list",
+              "prefix": "-",
+              "text": "GPT-4.1 / o3：被认为写代码能力完全没有问题，但UI和交互不如 Claude Code。",
+              "source": null
+            },
+            {
+              "type": "list",
+              "prefix": "-",
+              "text": "- 实用技巧与问题解决",
+              "source": null
+            },
+            {
+              "type": "list",
+              "prefix": "-",
+              "text": "问题：Cursor 报错 “Model not available / This model provider doesn't serve your region”",
+              "source": null
+            },
+            {
+              "type": "list",
+              "prefix": "-",
+              "text": "解决过程：群友们尝试了更换节点（台湾、美国、法国），但均告失败。证实问题在于区域封锁而非单一节点。",
+              "source": null
+            },
+            {
+              "type": "list",
+              "prefix": "-",
+              "text": "最终方案：",
+              "source": null
+            },
+            {
+              "type": "list",
+              "prefix": "-",
+              "text": "TUN 模式（推荐）：使用支持 TUN 模式（或称增强模式）的 VPN 客户端，如 Clash Verge Rev，并开启该模式接管系统全局网络流量。",
+              "source": null
+            },
+            {
+              "type": "list",
+              "prefix": "-",
+              "text": "手动设置代理（备选）：在 Cursor 的 settings.json 中，将网络设置从 http2 改为 http1.1，并手动配置代理服务器地址和端口（如 http://127.0.0.1:7890，端口需与本地VPN客户端一致）。",
+              "source": null
+            },
+            {
+              "type": "list",
+              "prefix": "-",
+              "text": "知识点：出海开发，网络工具的选择和配置至关重要。仅支持“全局模式”的VPN客户端可能无法应对复杂的网络封锁场景，支持“TUN模式”的客户端能力更强。",
+              "source": null
+            }
+          ],
+          "source": null
+        }
+      ]
+    },
+    "实战经验": {
+      "raw": "",
+      "parsed": []
+    },
+    "行业情报": {
+      "raw": "",
+      "parsed": []
+    },
+    "实用资源": {
+      "raw": "- 工具推荐\n工具名称\n用途\n价格\n获取方式\nAugment\nAI编码，Claude Code的稳定替代品\n收费\n官网 (自行搜索)\nKiro\nAI编码IDE，UI/UX优秀\n免费/收费\n官网 (自行搜索)\nClash Verge Rev\nVPN客户端，支持TUN模式\n免费\nGitHub 开源项目\nping0.cc\n网络工具，检查IP纯净度\n免费\n网站\n\n- 教程与文档\n资源名称：Kimi K2 开源模型全方位评测\n  简介：由B站UP主“kate人不错”制作的视频，深度评测了 Kimi K2 的代码生成、推理逻辑、API 调用等能力，并与 Claude、Gemini 等模型进行横向对比。\n  适合人群：对 Kimi 2 感兴趣的开发者、AI产品经理。\n  获取链接：微信视频号/B站搜索“kate人不错”。\n    \n资源名称：Cursor 网络问题解决方案\n  简介：由群友“辛亥”整理的飞书文档，提供了解决 Cursor 区域限制问题的图文步骤。\n  适合人群：遇到 Cursor 网络问题的用户。\n  获取链接：飞书文档\n    \n- 优惠信息\n产品+优惠：Kiro 黑客松\n  优惠内容：总奖金池高达 10 万美金。\n  参与方式：Kiro Devpost 页面",
+      "parsed": [
+        {
+          "type": "section",
+          "title": "资源推荐",
+          "items": [
+            {
+              "type": "resource",
+              "title": "资源列表",
+              "description": "- 工具推荐\n工具名称\n用途\n价格\n获取方式\nAugment\nAI编码，Claude Code的稳定替代品\n收费\n官网 (自行搜索)\nKiro\nAI编码IDE，UI/UX优秀\n免费/收费\n官网 (自行搜索)\nClash Verge Rev\nVPN客户端，支持TUN模式\n免费\nGitHub 开源项目\nping0.cc\n网络工具，检查IP纯净度\n免费\n网站\n\n- 教程与文档\n资源名称：Kimi K2 开源模型全方位评测\n  简介：由B站UP主“kate人不错”制作的视频，深度评测了 Kimi K2 的代码生成、推理逻辑、API 调用等能力，并与 Claude、Gemini 等模型进行横向对比。\n  适合人群：对 Kimi 2 感兴趣的开发者、AI产品经理。\n  获取链接：微信视频号/B站搜索“kate人不错”。\n    \n资源名称：Cursor 网络问题解决方案\n  简介：由群友“辛亥”整理的飞书文档，提供了解决 Cursor 区域限制问题的图文步骤。\n  适合人群：遇到 Cursor 网络问题的用户。\n  获取链接：飞书文档\n    \n- 优惠信息\n产品+优惠：Kiro 黑客松\n  优惠内容：总奖金池高达 10 万美金。\n  参与方式：Kiro Devpost 页面",
+              "source": null
+            }
+          ]
+        }
+      ]
+    },
+    "价格情报站": {
+      "raw": "",
+      "parsed": []
+    },
+    "热门问答": {
+      "raw": "",
+      "parsed": []
+    },
+    "风险提醒": {
+      "raw": "",
+      "parsed": []
+    }
+  }
+}

@@ -1,0 +1,415 @@
+{
+  "date": "2025-05-29",
+  "dayOfWeek": "周四",
+  "title": "AI日报 - 2025年5月29日",
+  "summary": "AI编程工具结合使用、API安全管理、前端原型工具对比",
+  "highlights": [
+    "前端原型工具深度对比：Lovable vs V0.dev vs Bolt.new",
+    "- Lovable支持React+Vite和Next.js技术栈，获得学员好评",
+    "- V0.dev因免费额度和速度优势受到青睐，生成体验优于Bolt"
+  ],
+  "sections": {
+    "今日热点 TOP 3": {
+      "raw": "**Q1: Cursor与GitHub账户邮箱不一致怎么办？**\nA: 核心是Git配置问题。通过git config --global user.email设置正确邮箱，或在项目中单独配置。重点是理解Git提交流程，建议学习\"发版一纸通\"。\n\n**Q2: 如何安全地在前端项目中使用API Key？**\nA: 使用.env.local文件存储，配置.gitignore忽略，区分开发和生产环境。前端项目中避免直接暴露，考虑通过后端代理调用。\n\n**Q3: Lovable项目如何迁移到Next.js？**\nA: Lovable默认React+Vite，但可在创建时指定Next.js。对于已有项目，需要调整文件结构、路由配置和构建方式，建议使用AI辅助迁移。",
+      "parsed": [
+        {
+          "type": "paragraph",
+          "text": "**Q1: Cursor与GitHub账户邮箱不一致怎么办？**",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "A: 核心是Git配置问题。通过git config --global user.email设置正确邮箱，或在项目中单独配置。重点是理解Git提交流程，建议学习\"发版一纸通\"。",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**Q2: 如何安全地在前端项目中使用API Key？**",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "A: 使用.env.local文件存储，配置.gitignore忽略，区分开发和生产环境。前端项目中避免直接暴露，考虑通过后端代理调用。",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**Q3: Lovable项目如何迁移到Next.js？**",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "A: Lovable默认React+Vite，但可在创建时指定Next.js。对于已有项目，需要调整文件结构、路由配置和构建方式，建议使用AI辅助迁移。",
+          "source": null
+        }
+      ]
+    },
+    "工具动态": {
+      "raw": "工具链组合优化\n学员们探索Lovable/V0原型生成 + Cursor精细开发的工作流，讨论技术栈迁移（React+Vite转Next.js）的实践方案。璇子成功使用Claude 4完成技术栈迁移，为社群提供了实践案例。\n\nAPI服务商选择与配置\n- **DeepSeek API**: 用于朋友圈文案生成等场景\n- **OpenRouter**: 部分用户遇到连接问题，建议检查VPN\n- **Replicate.com**: 模型版本ID配置问题得到解答\n- **V0 API**: 在Cursor中调用遇到验证和额度问题\n\n开发工具动态\n**Lovable**\n- 默认React+Vite技术栈，但可指定Next.js\n- 学员许则开发\"Fable Spinner Tales\"儿童定制童话网站\n- Moore助教分享8分钟修复糟糕网站的演示视频\n- 来源：社群实践分享\n\n**V0.dev**\n- 免费额度充足，生成速度快\n- 学员蒙奇用其生成\"Emotion Balloon\"原型\n- 在社群对比中获得好评，体验优于Bolt\n- 来源：多位学员使用反馈\n\n**Cursor优化工具**\n- Review-Gate项目可扩展Cursor请求次数\n- interactive-feedback-mcp可将单次调用扩展为3-5次\n- 来源：袁气森林、银河星游分享\n\nAPI密钥安全管理最佳实践\n**核心方法：**\n- 使用.env.local文件存储敏感信息\n- 正确配置.gitignore避免提交到GitHub\n- 区分本地开发和生产环境的配置\n\n**实施要点：**\n- 前端项目中谨慎处理API Key暴露风险\n- Cursor中使用专门的隐藏API提示词\n- 不同部署环境采用对应的安全策略\n\n**来源：** 七天假、Moore助教、小明助教等多人讨论",
+      "parsed": [
+        {
+          "type": "paragraph",
+          "text": "学员们探索Lovable/V0原型生成 + Cursor精细开发的工作流，讨论技术栈迁移（React+Vite转Next.js）的实践方案。璇子成功使用Claude 4完成技术栈迁移，为社群提供了实践案例。",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**DeepSeek API**: 用于朋友圈文案生成等场景",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**OpenRouter**: 部分用户遇到连接问题，建议检查VPN",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**Replicate.com**: 模型版本ID配置问题得到解答",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**V0 API**: 在Cursor中调用遇到验证和额度问题",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**Lovable**",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "默认React+Vite技术栈，但可指定Next.js",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "学员许则开发\"Fable Spinner Tales\"儿童定制童话网站",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "Moore助教分享8分钟修复糟糕网站的演示视频",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "来源：社群实践分享",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**V0.dev**",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "免费额度充足，生成速度快",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "学员蒙奇用其生成\"Emotion Balloon\"原型",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "在社群对比中获得好评，体验优于Bolt",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "来源：多位学员使用反馈",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**Cursor优化工具**",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "Review-Gate项目可扩展Cursor请求次数",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "interactive-feedback-mcp可将单次调用扩展为3-5次",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "来源：袁气森林、银河星游分享",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**核心方法：**",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "使用.env.local文件存储敏感信息",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "正确配置.gitignore避免提交到GitHub",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "区分本地开发和生产环境的配置",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**实施要点：**",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "前端项目中谨慎处理API Key暴露风险",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "Cursor中使用专门的隐藏API提示词",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "不同部署环境采用对应的安全策略",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**来源：** 七天假、Moore助教、小明助教等多人讨论",
+          "source": null
+        }
+      ]
+    },
+    "实战经验": {
+      "raw": "前端调试方法论\n**二分法/逐步回退法：**\n- 通过逐步回退代码找到问题根源\n- 适用于复杂功能出错的定位\n- 结合AI提问提高排查效率\n\n**建议工作流：**\n1. 先用ask模式配合免费模型理解问题\n2. 再用agent模式执行具体修改\n3. 避免AI盲目修改导致新问题\n\n**来源：** 金子。、Moore助教、Peyton等学员经验分享",
+      "parsed": [
+        {
+          "type": "section",
+          "title": "实战经验",
+          "cases": [
+            {
+              "title": "前端调试方法论",
+              "method": "前端调试方法论\n**二分法/逐步回退法：**\n- 通过逐步回退代码找到问题根源\n- 适用于复杂功能出错的定位\n- 结合AI提问提高排查效率",
+              "insight": "",
+              "source": null
+            },
+            {
+              "title": "**建议工作流：**",
+              "method": "**建议工作流：**\n1. 先用ask模式配合免费模型理解问题\n2. 再用agent模式执行具体修改\n3. 避免AI盲目修改导致新问题",
+              "insight": "",
+              "source": null
+            },
+            {
+              "title": "**来源：** 金子。、Moore助教、Peyton等学员经验分享",
+              "method": "**来源：** 金子。、Moore助教、Peyton等学员经验分享",
+              "insight": "",
+              "source": null
+            }
+          ]
+        }
+      ]
+    },
+    "行业情报": {
+      "raw": "1. **前端原型工具深度对比：Lovable vs V0.dev vs Bolt.new**\n   - Lovable支持React+Vite和Next.js技术栈，获得学员好评\n   - V0.dev因免费额度和速度优势受到青睐，生成体验优于Bolt\n   - Bolt.new在对比中逐渐被边缘化\n\n2. **API密钥安全管理成为热点**\n   - .env.local文件配置和.gitignore的正确使用是关键\n   - 避免API Key泄露到GitHub的最佳实践受到重点关注\n   - 多位助教分享了安全配置方法和提示词\n\n3. **Cursor高级用法探索与问题解决**\n   - MCP插件配置引起关注，可扩展Cursor请求次数\n   - Rules配置更新（.cursorrules已过时）\n   - AI代码修改的幻觉问题需要用户判断力\\n\\n实用资源\n**Screen Studio**\n- 小排老师使用的录屏软件\n- 适合制作高质量演示视频\n- 来源：Moore助教确认\n\n学员项目展示亮点\n本日共有20+个项目分享，涵盖：\n- **AI内容生成**: 朋友圈文案生成器、童话故事定制\n- **实用工具**: 实时工资计算器、选择恐惧症转盘\n- **情感分析**: 聊天记录情感分析、哄哄小助手\n- **创意应用**: AI海报生成、穿搭推荐系统\\n\\n技术栈趋势\n- Next.js需求增长，学员积极从Vite迁移\n- API调用实时更新方案：Webhook、SSE、WebSocket受关注\n- Supabase作为后端服务获得更多应用\\n\\n1. **前端原型工具深度对比：Lovable vs V0.dev vs Bolt.new**\n   - Lovable支持React+Vite和Next.js技术栈，获得学员好评\n   - V0.dev因免费额度和速度优势受到青睐，生成体验优于Bolt\n   - Bolt.new在对比中逐渐被边缘化\n\n2. **API密钥安全管理成为热点**\n   - .env.local文件配置和.gitignore的正确使用是关键\n   - 避免API Key泄露到GitHub的最佳实践受到重点关注\n   - 多位助教分享了安全配置方法和提示词\n\n3. **Cursor高级用法探索与问题解决**\n   - MCP插件配置引起关注，可扩展Cursor请求次数\n   - Rules配置更新（.cursorrules已过时）\n   - AI代码修改的幻觉问题需要用户判断力\\n实用资源\n**Screen Studio**\n- 小排老师使用的录屏软件\n- 适合制作高质量演示视频\n- 来源：Moore助教确认\n\n学员项目展示亮点\n本日共有20+个项目分享，涵盖：\n- **AI内容生成**: 朋友圈文案生成器、童话故事定制\n- **实用工具**: 实时工资计算器、选择恐惧症转盘\n- **情感分析**: 聊天记录情感分析、哄哄小助手\n- **创意应用**: AI海报生成、穿搭推荐系统\\n\\n工具链组合优化\n学员们探索Lovable/V0原型生成 + Cursor精细开发的工作流，讨论技术栈迁移（React+Vite转Next.js）的实践方案。璇子成功使用Claude 4完成技术栈迁移，为社群提供了实践案例。\n\nAPI服务商选择与配置\n- **DeepSeek API**: 用于朋友圈文案生成等场景\n- **OpenRouter**: 部分用户遇到连接问题，建议检查VPN\n- **Replicate.com**: 模型版本ID配置问题得到解答\n- **V0 API**: 在Cursor中调用遇到验证和额度问题\n\n开发工具动态\n**Lovable**\n- 默认React+Vite技术栈，但可指定Next.js\n- 学员许则开发\"Fable Spinner Tales\"儿童定制童话网站\n- Moore助教分享8分钟修复糟糕网站的演示视频\n- 来源：社群实践分享\n\n**V0.dev**\n- 免费额度充足，生成速度快\n- 学员蒙奇用其生成\"Emotion Balloon\"原型\n- 在社群对比中获得好评，体验优于Bolt\n- 来源：多位学员使用反馈\n\n**Cursor优化工具**\n- Review-Gate项目可扩展Cursor请求次数\n- interactive-feedback-mcp可将单次调用扩展为3-5次\n- 来源：袁气森林、银河星游分享\n\nAPI密钥安全管理最佳实践\n**核心方法：**\n- 使用.env.local文件存储敏感信息\n- 正确配置.gitignore避免提交到GitHub\n- 区分本地开发和生产环境的配置\n\n**实施要点：**\n- 前端项目中谨慎处理API Key暴露风险\n- Cursor中使用专门的隐藏API提示词\n- 不同部署环境采用对应的安全策略\n\n**来源：** 七天假、Moore助教、小明助教等多人讨论\\n\\n前端调试方法论\n**二分法/逐步回退法：**\n- 通过逐步回退代码找到问题根源\n- 适用于复杂功能出错的定位\n- 结合AI提问提高排查效率\n\n**建议工作流：**\n1. 先用ask模式配合免费模型理解问题\n2. 再用agent模式执行具体修改\n3. 避免AI盲目修改导致新问题\n\n**来源：** 金子。、Moore助教、Peyton等学员经验分享\\n\\n1. **前端原型工具深度对比：Lovable vs V0.dev vs Bolt.new**\n   - Lovable支持React+Vite和Next.js技术栈，获得学员好评\n   - V0.dev因免费额度和速度优势受到青睐，生成体验优于Bolt\n   - Bolt.new在对比中逐渐被边缘化\n\n2. **API密钥安全管理成为热点**\n   - .env.local文件配置和.gitignore的正确使用是关键\n   - 避免API Key泄露到GitHub的最佳实践受到重点关注\n   - 多位助教分享了安全配置方法和提示词\n\n3. **Cursor高级用法探索与问题解决**\n   - MCP插件配置引起关注，可扩展Cursor请求次数\n   - Rules配置更新（.cursorrules已过时）\n   - AI代码修改的幻觉问题需要用户判断力\\n工具链组合优化\n学员们探索Lovable/V0原型生成 + Cursor精细开发的工作流，讨论技术栈迁移（React+Vite转Next.js）的实践方案。璇子成功使用Claude 4完成技术栈迁移，为社群提供了实践案例。\n\nAPI服务商选择与配置\n- **DeepSeek API**: 用于朋友圈文案生成等场景\n- **OpenRouter**: 部分用户遇到连接问题，建议检查VPN\n- **Replicate.com**: 模型版本ID配置问题得到解答\n- **V0 API**: 在Cursor中调用遇到验证和额度问题\n\n开发工具动态\n**Lovable**\n- 默认React+Vite技术栈，但可指定Next.js\n- 学员许则开发\"Fable Spinner Tales\"儿童定制童话网站\n- Moore助教分享8分钟修复糟糕网站的演示视频\n- 来源：社群实践分享\n\n**V0.dev**\n- 免费额度充足，生成速度快\n- 学员蒙奇用其生成\"Emotion Balloon\"原型\n- 在社群对比中获得好评，体验优于Bolt\n- 来源：多位学员使用反馈\n\n**Cursor优化工具**\n- Review-Gate项目可扩展Cursor请求次数\n- interactive-feedback-mcp可将单次调用扩展为3-5次\n- 来源：袁气森林、银河星游分享\n\nAPI密钥安全管理最佳实践\n**核心方法：**\n- 使用.env.local文件存储敏感信息\n- 正确配置.gitignore避免提交到GitHub\n- 区分本地开发和生产环境的配置\n\n**实施要点：**\n- 前端项目中谨慎处理API Key暴露风险\n- Cursor中使用专门的隐藏API提示词\n- 不同部署环境采用对应的安全策略\n\n**来源：** 七天假、Moore助教、小明助教等多人讨论\\n前端调试方法论\n**二分法/逐步回退法：**\n- 通过逐步回退代码找到问题根源\n- 适用于复杂功能出错的定位\n- 结合AI提问提高排查效率\n\n**建议工作流：**\n1. 先用ask模式配合免费模型理解问题\n2. 再用agent模式执行具体修改\n3. 避免AI盲目修改导致新问题\n\n**来源：** 金子。、Moore助教、Peyton等学员经验分享\\n\\n1. **前端原型工具深度对比：Lovable vs V0.dev vs Bolt.new**\n   - Lovable支持React+Vite和Next.js技术栈，获得学员好评\n   - V0.dev因免费额度和速度优势受到青睐，生成体验优于Bolt\n   - Bolt.new在对比中逐渐被边缘化\n\n2. **API密钥安全管理成为热点**\n   - .env.local文件配置和.gitignore的正确使用是关键\n   - 避免API Key泄露到GitHub的最佳实践受到重点关注\n   - 多位助教分享了安全配置方法和提示词\n\n3. **Cursor高级用法探索与问题解决**\n   - MCP插件配置引起关注，可扩展Cursor请求次数\n   - Rules配置更新（.cursorrules已过时）\n   - AI代码修改的幻觉问题需要用户判断力\\n\\n工具链组合优化\n学员们探索Lovable/V0原型生成 + Cursor精细开发的工作流，讨论技术栈迁移（React+Vite转Next.js）的实践方案。璇子成功使用Claude 4完成技术栈迁移，为社群提供了实践案例。\n\nAPI服务商选择与配置\n- **DeepSeek API**: 用于朋友圈文案生成等场景\n- **OpenRouter**: 部分用户遇到连接问题，建议检查VPN\n- **Replicate.com**: 模型版本ID配置问题得到解答\n- **V0 API**: 在Cursor中调用遇到验证和额度问题\n\n开发工具动态\n**Lovable**\n- 默认React+Vite技术栈，但可指定Next.js\n- 学员许则开发\"Fable Spinner Tales\"儿童定制童话网站\n- Moore助教分享8分钟修复糟糕网站的演示视频\n- 来源：社群实践分享\n\n**V0.dev**\n- 免费额度充足，生成速度快\n- 学员蒙奇用其生成\"Emotion Balloon\"原型\n- 在社群对比中获得好评，体验优于Bolt\n- 来源：多位学员使用反馈\n\n**Cursor优化工具**\n- Review-Gate项目可扩展Cursor请求次数\n- interactive-feedback-mcp可将单次调用扩展为3-5次\n- 来源：袁气森林、银河星游分享\n\nAPI密钥安全管理最佳实践\n**核心方法：**\n- 使用.env.local文件存储敏感信息\n- 正确配置.gitignore避免提交到GitHub\n- 区分本地开发和生产环境的配置\n\n**实施要点：**\n- 前端项目中谨慎处理API Key暴露风险\n- Cursor中使用专门的隐藏API提示词\n- 不同部署环境采用对应的安全策略\n\n**来源：** 七天假、Moore助教、小明助教等多人讨论\\n\\n前端调试方法论\n**二分法/逐步回退法：**\n- 通过逐步回退代码找到问题根源\n- 适用于复杂功能出错的定位\n- 结合AI提问提高排查效率\n\n**建议工作流：**\n1. 先用ask模式配合免费模型理解问题\n2. 再用agent模式执行具体修改\n3. 避免AI盲目修改导致新问题\n\n**来源：** 金子。、Moore助教、Peyton等学员经验分享\\n\\n1. **前端原型工具深度对比：Lovable vs V0.dev vs Bolt.new**\n   - Lovable支持React+Vite和Next.js技术栈，获得学员好评\n   - V0.dev因免费额度和速度优势受到青睐，生成体验优于Bolt\n   - Bolt.new在对比中逐渐被边缘化\n\n2. **API密钥安全管理成为热点**\n   - .env.local文件配置和.gitignore的正确使用是关键\n   - 避免API Key泄露到GitHub的最佳实践受到重点关注\n   - 多位助教分享了安全配置方法和提示词\n\n3. **Cursor高级用法探索与问题解决**\n   - MCP插件配置引起关注，可扩展Cursor请求次数\n   - Rules配置更新（.cursorrules已过时）\n   - AI代码修改的幻觉问题需要用户判断力\\n工具链组合优化\n学员们探索Lovable/V0原型生成 + Cursor精细开发的工作流，讨论技术栈迁移（React+Vite转Next.js）的实践方案。璇子成功使用Claude 4完成技术栈迁移，为社群提供了实践案例。\n\nAPI服务商选择与配置\n- **DeepSeek API**: 用于朋友圈文案生成等场景\n- **OpenRouter**: 部分用户遇到连接问题，建议检查VPN\n- **Replicate.com**: 模型版本ID配置问题得到解答\n- **V0 API**: 在Cursor中调用遇到验证和额度问题\n\n开发工具动态\n**Lovable**\n- 默认React+Vite技术栈，但可指定Next.js\n- 学员许则开发\"Fable Spinner Tales\"儿童定制童话网站\n- Moore助教分享8分钟修复糟糕网站的演示视频\n- 来源：社群实践分享\n\n**V0.dev**\n- 免费额度充足，生成速度快\n- 学员蒙奇用其生成\"Emotion Balloon\"原型\n- 在社群对比中获得好评，体验优于Bolt\n- 来源：多位学员使用反馈\n\n**Cursor优化工具**\n- Review-Gate项目可扩展Cursor请求次数\n- interactive-feedback-mcp可将单次调用扩展为3-5次\n- 来源：袁气森林、银河星游分享\n\nAPI密钥安全管理最佳实践\n**核心方法：**\n- 使用.env.local文件存储敏感信息\n- 正确配置.gitignore避免提交到GitHub\n- 区分本地开发和生产环境的配置\n\n**实施要点：**\n- 前端项目中谨慎处理API Key暴露风险\n- Cursor中使用专门的隐藏API提示词\n- 不同部署环境采用对应的安全策略\n\n**来源：** 七天假、Moore助教、小明助教等多人讨论\\n前端调试方法论\n**二分法/逐步回退法：**\n- 通过逐步回退代码找到问题根源\n- 适用于复杂功能出错的定位\n- 结合AI提问提高排查效率\n\n**建议工作流：**\n1. 先用ask模式配合免费模型理解问题\n2. 再用agent模式执行具体修改\n3. 避免AI盲目修改导致新问题\n\n**来源：** 金子。、Moore助教、Peyton等学员经验分享",
+      "parsed": [
+        {
+          "type": "list",
+          "prefix": "1.",
+          "text": "**前端原型工具深度对比：Lovable vs V0.dev vs Bolt.new**",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "- Lovable支持React+Vite和Next.js技术栈，获得学员好评",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "- V0.dev因免费额度和速度优势受到青睐，生成体验优于Bolt",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "- Bolt.new在对比中逐渐被边缘化",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "2.",
+          "text": "**API密钥安全管理成为热点**",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "- .env.local文件配置和.gitignore的正确使用是关键",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "- 避免API Key泄露到GitHub的最佳实践受到重点关注",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "- 多位助教分享了安全配置方法和提示词",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "3.",
+          "text": "**Cursor高级用法探索与问题解决**",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "- MCP插件配置引起关注，可扩展Cursor请求次数",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "- Rules配置更新（.cursorrules已过时）",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "- AI代码修改的幻觉问题需要用户判断力",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**Screen Studio**",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "小排老师使用的录屏软件",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "适合制作高质量演示视频",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "来源：Moore助教确认",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "本日共有20+个项目分享，涵盖：",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**AI内容生成**: 朋友圈文案生成器、童话故事定制",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**实用工具**: 实时工资计算器、选择恐惧症转盘",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**情感分析**: 聊天记录情感分析、哄哄小助手",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**创意应用**: AI海报生成、穿搭推荐系统",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "Next.js需求增长，学员积极从Vite迁移",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "API调用实时更新方案：Webhook、SSE、WebSocket受关注",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "Supabase作为后端服务获得更多应用",
+          "source": null
+        }
+      ]
+    },
+    "实用资源": {
+      "raw": "",
+      "parsed": []
+    },
+    "价格情报站": {
+      "raw": "",
+      "parsed": []
+    },
+    "热门问答": {
+      "raw": "",
+      "parsed": []
+    },
+    "风险提醒": {
+      "raw": "风险类型：工具依赖风险\n影响范围：过度依赖AI工具可能影响基础编程能力\n应对建议：保持传统编程技能的训练，合理使用AI辅助工具",
+      "parsed": [
+        {
+          "type": "text",
+          "text": "风险类型：工具依赖风险",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "影响范围：过度依赖AI工具可能影响基础编程能力",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "应对建议：保持传统编程技能的训练，合理使用AI辅助工具",
+          "source": null
+        }
+      ]
+    }
+  },
+  "source": "原始文档",
+  "originalFile": "2025-05-29.md"
+}

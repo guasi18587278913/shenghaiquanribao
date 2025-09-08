@@ -1,0 +1,332 @@
+{
+  "date": "2025-06-01",
+  "dayOfWeek": "周六",
+  "title": "AI日报",
+  "summary": "Cursor连接问题频发，MCP插件成为新热点，学员项目逐步成型",
+  "highlights": [
+    "Cursor HTTP/2设置影响连接稳定性",
+    "MCP插件显著提升开发效率",
+    "学员项目从构想走向实现"
+  ],
+  "sections": {
+    "今日热点 TOP 3": {
+      "raw": "**Q：Cursor连接总是失败，应该如何排查？**\n\nA：**优先检查HTTP/2设置。** 在Cursor设置中禁用HTTP/2是最有效的解决方案。同时检查网络代理、API Key配置和防火墙设置。如问题持续，可配合GitHub Desktop进行版本管理。\n\n**Q：.env.local文件配置总是不生效，有什么注意事项？**\n\nA：**编码格式是关键。** Windows环境下必须确保.env.local文件为UTF-8无BOM编码。同时检查文件路径、变量命名规范，建议通过API路由读取环境变量而非客户端直接读取。\n\n**Q：MCP插件值得尝试吗？对开发效率提升明显吗？**\n\nA：**非常值得尝试。** MCP插件能够扩展Cursor的对话能力，将单次请求变为多轮交互，特别适合复杂项目开发。推荐从interactive-feedback-mcp开始，配置相对简单且效果明显。",
+      "parsed": [
+        {
+          "type": "paragraph",
+          "text": "**Q：Cursor连接总是失败，应该如何排查？**",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "A：**优先检查HTTP/2设置。** 在Cursor设置中禁用HTTP/2是最有效的解决方案。同时检查网络代理、API Key配置和防火墙设置。如问题持续，可配合GitHub Desktop进行版本管理。",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**Q：.env.local文件配置总是不生效，有什么注意事项？**",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "A：**编码格式是关键。** Windows环境下必须确保.env.local文件为UTF-8无BOM编码。同时检查文件路径、变量命名规范，建议通过API路由读取环境变量而非客户端直接读取。",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**Q：MCP插件值得尝试吗？对开发效率提升明显吗？**",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "A：**非常值得尝试。** MCP插件能够扩展Cursor的对话能力，将单次请求变为多轮交互，特别适合复杂项目开发。推荐从interactive-feedback-mcp开始，配置相对简单且效果明显。",
+          "source": null
+        }
+      ]
+    },
+    "工具动态": {
+      "raw": "新发现\n- **ClickVibe插件**：Chrome插件，用于拾取网页元素生成Cursor Prompt，辅助UI复刻开发\n- **Yeka.ai**：支持ChatGPT Plus等海外服务支付，支持邀请码优惠\n- **GitHub Desktop汉化版**：中文界面，配合Cursor进行版本管理更便捷\n- **Lovart.ai**：设计工具平台，群内大量邀请码分享\n\n场景：API Key安全配置的最佳实践\n**方法**：建立标准化的环境变量配置流程，包括文件编码检查、路径验证、权限设置等步骤。同时采用后端API转发架构，避免前端直接暴露API Key。\n\n**结果**：有效解决API Key泄露风险，提升项目安全性和部署成功率。\n\n开发工具\n- **Cursor生态完善**：MCP插件生态逐步成熟，开发者社区活跃度持续提升\n- **AI辅助编程普及**：从基础配置转向高级应用，工具链整合趋势明显",
+      "parsed": [
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**ClickVibe插件**：Chrome插件，用于拾取网页元素生成Cursor Prompt，辅助UI复刻开发",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**Yeka.ai**：支持ChatGPT Plus等海外服务支付，支持邀请码优惠",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**GitHub Desktop汉化版**：中文界面，配合Cursor进行版本管理更便捷",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**Lovart.ai**：设计工具平台，群内大量邀请码分享",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**方法**：建立标准化的环境变量配置流程，包括文件编码检查、路径验证、权限设置等步骤。同时采用后端API转发架构，避免前端直接暴露API Key。",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**结果**：有效解决API Key泄露风险，提升项目安全性和部署成功率。",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**Cursor生态完善**：MCP插件生态逐步成熟，开发者社区活跃度持续提升",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**AI辅助编程普及**：从基础配置转向高级应用，工具链整合趋势明显",
+          "source": null
+        }
+      ]
+    },
+    "实战经验": {
+      "raw": "使用技巧\n- **Cursor模型选择**：gemini-2.5-flash在ask模式下不消耗付费次数\n- **Vercel部署**：注意环境变量同步和API路由配置\n- **GitHub Desktop**：作为Cursor Git功能不畅时的备选方案",
+      "parsed": [
+        {
+          "type": "section",
+          "title": "实战经验",
+          "cases": [
+            {
+              "title": "使用技巧",
+              "method": "使用技巧\n- **Cursor模型选择**：gemini-2.5-flash在ask模式下不消耗付费次数\n- **Vercel部署**：注意环境变量同步和API路由配置\n- **GitHub Desktop**：作为Cursor Git功能不畅时的备选方案",
+              "insight": "",
+              "source": null
+            }
+          ]
+        }
+      ]
+    },
+    "行业情报": {
+      "raw": "**Cursor连接稳定性问题突出**：多位学员遇到Cursor连接失败问题，经排查发现禁用HTTP/2设置可有效解决。同时API Key配置和.env.local文件编码问题仍是高频卡点，Windows环境下需特别注意UTF-8无BOM编码格式。\n\n**MCP插件成开发新宠**：interactive-feedback-mcp和mcp-feedback-enhanced等MCP插件获得学员广泛关注，能够将Cursor单次请求扩展为多轮对话，显著提升开发效率。相关配置指南和GitHub资源被积极分享。\n\n**学员项目百花齐放**：AI RPG文字冒险游戏、赛马选名工具、中文名生成器、儿童节明信片生成器等多个项目陆续上线，展现了学员从学习到实践的成果转化。\\n\\nCursor连接问题与解决方案\n**核心**：多位学员遇到Cursor连接失败问题，经过群内讨论发现禁用HTTP/2设置是有效解决方案。同时API Key配置、.env.local文件编码等基础问题仍需重点关注。\n\n**解决方案**：\n- 在Cursor设置中禁用HTTP/2\n- Windows环境下确保.env.local文件为UTF-8无BOM编码\n- 配合GitHub Desktop进行版本管理\n\nMCP插件热潮兴起\n**核心**：interactive-feedback-mcp和mcp-feedback-enhanced等MCP插件成为提升开发效率的新工具，能够扩展Cursor的单次对话能力，获得学员广泛关注和实践。\n\n**资源**：\n- interactive-feedback-mcp：https://github.com/noopstudios/interactive-feedback-mcp\n- mcp-feedback-enhanced：https://github.com/Minidoracat/mcp-feedback-enhanced\n\n学员项目成果展示\n**核心**：多个学员项目成功上线，涵盖游戏、工具、生成器等多个领域，展现了从学习到实践的完整路径。\n\n**项目亮点**：\n- AI RPG文字冒险游戏：https://www.aistoryengine.app/\n- 中文名生成器：https://chinesename.generator.ink/\n- 健身计划生成器：https://fitpilot.vercel.app/\n\n技术解决\n**场景**：.env.local文件配置问题导致API Key无法正确读取\n\n**解决方案**：\n- Windows环境确保UTF-8无BOM编码\n- Next.js中通过API路由读取环境变量\n- 客户端请求改为后端API再转发的架构\n\n**效果**：解决了API Key配置和环境变量读取问题\n\n场景：Cursor连接不稳定的排查与解决\n**方法**：系统性排查网络配置问题，重点检查HTTP/2设置、代理配置、API Key有效性等关键环节。采用\"逐步排除法\"定位具体问题源头。\n\n**结果**：通过禁用HTTP/2设置，90%的连接问题得到解决，大幅提升开发体验。\n\n场景：MCP插件配置与使用\n**方法**：按照详细配置指南安装MCP插件，通过扩展对话轮数提升开发效率。结合具体项目需求选择合适的MCP工具。\n\n**结果**：开发效率显著提升，单次对话能够处理更复杂的开发任务。\n\n学习模式\n- **实践导向学习**：学员从理论学习快速转向项目实践，成果转化效率提升\n- **社群资源共享**：邀请码、教程、经验分享成为学习加速器\\n\\n\\n\\n**Cursor连接稳定性问题突出**：多位学员遇到Cursor连接失败问题，经排查发现禁用HTTP/2设置可有效解决。同时API Key配置和.env.local文件编码问题仍是高频卡点，Windows环境下需特别注意UTF-8无BOM编码格式。\n\n**MCP插件成开发新宠**：interactive-feedback-mcp和mcp-feedback-enhanced等MCP插件获得学员广泛关注，能够将Cursor单次请求扩展为多轮对话，显著提升开发效率。相关配置指南和GitHub资源被积极分享。\n\n**学员项目百花齐放**：AI RPG文字冒险游戏、赛马选名工具、中文名生成器、儿童节明信片生成器等多个项目陆续上线，展现了学员从学习到实践的成果转化。\\nCursor连接问题与解决方案\n**核心**：多位学员遇到Cursor连接失败问题，经过群内讨论发现禁用HTTP/2设置是有效解决方案。同时API Key配置、.env.local文件编码等基础问题仍需重点关注。\n\n**解决方案**：\n- 在Cursor设置中禁用HTTP/2\n- Windows环境下确保.env.local文件为UTF-8无BOM编码\n- 配合GitHub Desktop进行版本管理\n\nMCP插件热潮兴起\n**核心**：interactive-feedback-mcp和mcp-feedback-enhanced等MCP插件成为提升开发效率的新工具，能够扩展Cursor的单次对话能力，获得学员广泛关注和实践。\n\n**资源**：\n- interactive-feedback-mcp：https://github.com/noopstudios/interactive-feedback-mcp\n- mcp-feedback-enhanced：https://github.com/Minidoracat/mcp-feedback-enhanced\n\n学员项目成果展示\n**核心**：多个学员项目成功上线，涵盖游戏、工具、生成器等多个领域，展现了从学习到实践的完整路径。\n\n**项目亮点**：\n- AI RPG文字冒险游戏：https://www.aistoryengine.app/\n- 中文名生成器：https://chinesename.generator.ink/\n- 健身计划生成器：https://fitpilot.vercel.app/\n\n技术解决\n**场景**：.env.local文件配置问题导致API Key无法正确读取\n\n**解决方案**：\n- Windows环境确保UTF-8无BOM编码\n- Next.js中通过API路由读取环境变量\n- 客户端请求改为后端API再转发的架构\n\n**效果**：解决了API Key配置和环境变量读取问题\n\n场景：Cursor连接不稳定的排查与解决\n**方法**：系统性排查网络配置问题，重点检查HTTP/2设置、代理配置、API Key有效性等关键环节。采用\"逐步排除法\"定位具体问题源头。\n\n**结果**：通过禁用HTTP/2设置，90%的连接问题得到解决，大幅提升开发体验。\n\n场景：MCP插件配置与使用\n**方法**：按照详细配置指南安装MCP插件，通过扩展对话轮数提升开发效率。结合具体项目需求选择合适的MCP工具。\n\n**结果**：开发效率显著提升，单次对话能够处理更复杂的开发任务。\n\n学习模式\n- **实践导向学习**：学员从理论学习快速转向项目实践，成果转化效率提升\n- **社群资源共享**：邀请码、教程、经验分享成为学习加速器\\n\\n新发现\n- **ClickVibe插件**：Chrome插件，用于拾取网页元素生成Cursor Prompt，辅助UI复刻开发\n- **Yeka.ai**：支持ChatGPT Plus等海外服务支付，支持邀请码优惠\n- **GitHub Desktop汉化版**：中文界面，配合Cursor进行版本管理更便捷\n- **Lovart.ai**：设计工具平台，群内大量邀请码分享\n\n场景：API Key安全配置的最佳实践\n**方法**：建立标准化的环境变量配置流程，包括文件编码检查、路径验证、权限设置等步骤。同时采用后端API转发架构，避免前端直接暴露API Key。\n\n**结果**：有效解决API Key泄露风险，提升项目安全性和部署成功率。\n\n开发工具\n- **Cursor生态完善**：MCP插件生态逐步成熟，开发者社区活跃度持续提升\n- **AI辅助编程普及**：从基础配置转向高级应用，工具链整合趋势明显\\n\\n使用技巧\n- **Cursor模型选择**：gemini-2.5-flash在ask模式下不消耗付费次数\n- **Vercel部署**：注意环境变量同步和API路由配置\n- **GitHub Desktop**：作为Cursor Git功能不畅时的备选方案\\n\\n新发现\n- **ClickVibe插件**：Chrome插件，用于拾取网页元素生成Cursor Prompt，辅助UI复刻开发\n- **Yeka.ai**：支持ChatGPT Plus等海外服务支付，支持邀请码优惠\n- **GitHub Desktop汉化版**：中文界面，配合Cursor进行版本管理更便捷\n- **Lovart.ai**：设计工具平台，群内大量邀请码分享\n\n场景：API Key安全配置的最佳实践\n**方法**：建立标准化的环境变量配置流程，包括文件编码检查、路径验证、权限设置等步骤。同时采用后端API转发架构，避免前端直接暴露API Key。\n\n**结果**：有效解决API Key泄露风险，提升项目安全性和部署成功率。\n\n开发工具\n- **Cursor生态完善**：MCP插件生态逐步成熟，开发者社区活跃度持续提升\n- **AI辅助编程普及**：从基础配置转向高级应用，工具链整合趋势明显\\n使用技巧\n- **Cursor模型选择**：gemini-2.5-flash在ask模式下不消耗付费次数\n- **Vercel部署**：注意环境变量同步和API路由配置\n- **GitHub Desktop**：作为Cursor Git功能不畅时的备选方案",
+      "parsed": [
+        {
+          "type": "paragraph",
+          "text": "**Cursor连接稳定性问题突出**：多位学员遇到Cursor连接失败问题，经排查发现禁用HTTP/2设置可有效解决。同时API Key配置和.env.local文件编码问题仍是高频卡点，Windows环境下需特别注意UTF-8无BOM编码格式。",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**MCP插件成开发新宠**：interactive-feedback-mcp和mcp-feedback-enhanced等MCP插件获得学员广泛关注，能够将Cursor单次请求扩展为多轮对话，显著提升开发效率。相关配置指南和GitHub资源被积极分享。",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**学员项目百花齐放**：AI RPG文字冒险游戏、赛马选名工具、中文名生成器、儿童节明信片生成器等多个项目陆续上线，展现了学员从学习到实践的成果转化。",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**核心**：多位学员遇到Cursor连接失败问题，经过群内讨论发现禁用HTTP/2设置是有效解决方案。同时API Key配置、.env.local文件编码等基础问题仍需重点关注。",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**解决方案**：",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "在Cursor设置中禁用HTTP/2",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "Windows环境下确保.env.local文件为UTF-8无BOM编码",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "配合GitHub Desktop进行版本管理",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**核心**：interactive-feedback-mcp和mcp-feedback-enhanced等MCP插件成为提升开发效率的新工具，能够扩展Cursor的单次对话能力，获得学员广泛关注和实践。",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**资源**：",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "interactive-feedback-mcp：https://github.com/noopstudios/interactive-feedback-mcp",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "mcp-feedback-enhanced：https://github.com/Minidoracat/mcp-feedback-enhanced",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**核心**：多个学员项目成功上线，涵盖游戏、工具、生成器等多个领域，展现了从学习到实践的完整路径。",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**项目亮点**：",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "AI RPG文字冒险游戏：https://www.aistoryengine.app/",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "中文名生成器：https://chinesename.generator.ink/",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "健身计划生成器：https://fitpilot.vercel.app/",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**场景**：.env.local文件配置问题导致API Key无法正确读取",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**解决方案**：",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "Windows环境确保UTF-8无BOM编码",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "Next.js中通过API路由读取环境变量",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "客户端请求改为后端API再转发的架构",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**效果**：解决了API Key配置和环境变量读取问题",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**方法**：系统性排查网络配置问题，重点检查HTTP/2设置、代理配置、API Key有效性等关键环节。采用\"逐步排除法\"定位具体问题源头。",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**结果**：通过禁用HTTP/2设置，90%的连接问题得到解决，大幅提升开发体验。",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**方法**：按照详细配置指南安装MCP插件，通过扩展对话轮数提升开发效率。结合具体项目需求选择合适的MCP工具。",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**结果**：开发效率显著提升，单次对话能够处理更复杂的开发任务。",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**实践导向学习**：学员从理论学习快速转向项目实践，成果转化效率提升",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**社群资源共享**：邀请码、教程、经验分享成为学习加速器",
+          "source": null
+        }
+      ]
+    },
+    "实用资源": {
+      "raw": "- Cursor专项资源 (含MCP)：\n    - \"更新版Cursor MCP配置完整指南(1).pdf\" 及 interactive-feedback-mcp GitHub (by 前行): https://github.com/noopstudios/interactive-feedback-mcp。\n    - mcp-feedback-enhanced GitHub (by Chipen Yip): https://github.com/Minidoracat/mcp-feedback-enhanced。\n    - (昨日资源) Moore助教的Cursor Rules官方文档、社区目录、Bilibili教程 (by 蒙奇)、Min的隐藏API Key提示词、舒未读的MCP Rule片段。\n  - API与开发工具/文档：\n    - GitHub Desktop 汉化 (by 新一): https://github.com/cngege/GitHubDesktop2Chinese/releases/。\n    - Flux Image API Collection (on Replicate, by 良辰美): https://replicate.com/collections/flux。\n    - (昨日资源) 大铭🌱的ClickVibe插件；进击的竹子/不晚的Assembly AI/yt-dlp；Moore的Gemini Video API文档；Xyy-QQQ的Suno API GitHub；李江的Shadcn UI实践文档；Moore的Next.js API路由教程 (腾讯文档)。\n  - 账号/支付/域名/邀请码：\n    - Yeka.ai邀请链接 (by AIQ_广州): https://yeka.ai/i/NZCKFVBS。\n    - Lovart.ai邀请码: 大量学员分享 (邓志彬, 于洋, 郑坚, Daniel, 朝云, I.V., 早睡早睡, 亿豪, Chipen Yip, 光脚踢球, 李江, HH皓月等)。\n    - (昨日资源) Wendy的1美金/月住宅ISP教程；PockytShop；Spaceship.com；tld-list.com；Flowith.net邀请码；US免税州邮编图。\n  - 学习资料与社区工具：\n    - Marketing Examples Landing Page Guide (by Dave): https://marketingexamples.com/landing-page/guide。\n    - (昨日资源) 小排老师《如何提高产品成功率？》B站视频；袁气森林的群聊历史智能搜索助手；一大口米的Coze Prompt和PUA GPT聊天记录。",
+      "parsed": [
+        {
+          "type": "text",
+          "text": "- Cursor专项资源 (含MCP)：\n    - \"更新版Cursor MCP配置完整指南(1).pdf\" 及 interactive-feedback-mcp GitHub (by 前行): https://github.com/noopstudios/interactive-feedback-mcp。\n    - mcp-feedback-enhanced GitHub (by Chipen Yip): https://github.com/Minidoracat/mcp-feedback-enhanced。\n    - (昨日资源) Moore助教的Cursor Rules官方文档、社区目录、Bilibili教程 (by 蒙奇)、Min的隐藏API Key提示词、舒未读的MCP Rule片段。\n  - API与开发工具/文档：\n    - GitHub Desktop 汉化 (by 新一): https://github.com/cngege/GitHubDesktop2Chinese/releases/。\n    - Flux Image API Collection (on Replicate, by 良辰美): https://replicate.com/collections/flux。\n    - (昨日资源) 大铭🌱的ClickVibe插件；进击的竹子/不晚的Assembly AI/yt-dlp；Moore的Gemini Video API文档；Xyy-QQQ的Suno API GitHub；李江的Shadcn UI实践文档；Moore的Next.js API路由教程 (腾讯文档)。\n  - 账号/支付/域名/邀请码：\n    - Yeka.ai邀请链接 (by AIQ_广州): https://yeka.ai/i/NZCKFVBS。\n    - Lovart.ai邀请码: 大量学员分享 (邓志彬, 于洋, 郑坚, Daniel, 朝云, I.V., 早睡早睡, 亿豪, Chipen Yip, 光脚踢球, 李江, HH皓月等)。\n    - (昨日资源) Wendy的1美金/月住宅ISP教程；PockytShop；Spaceship.com；tld-list.com；Flowith.net邀请码；US免税州邮编图。\n  - 学习资料与社区工具：\n    - Marketing Examples Landing Page Guide (by Dave): https://marketingexamples.com/landing-page/guide。\n    - (昨日资源) 小排老师《如何提高产品成功率？》B站视频；袁气森林的群聊历史智能搜索助手；一大口米的Coze Prompt和PUA GPT聊天记录。"
+        }
+      ]
+    },
+    "价格情报站": {
+      "raw": "    - Cloudflare R2： 刘小排（昨日资源）和Moore助教推荐作为免费或低成本的图片及文件存储方案。\n    - tld-list.com： 银河星游（昨日资源）推荐，用于域名价格比较。",
+      "parsed": [
+        {
+          "type": "text",
+          "text": "- Cloudflare R2： 刘小排（昨日资源）和Moore助教推荐作为免费或低成本的图片及文件存储方案。"
+        },
+        {
+          "type": "text",
+          "text": "- tld-list.com： 银河星游（昨日资源）推荐，用于域名价格比较。"
+        }
+      ]
+    },
+    "热门问答": {
+      "raw": "- API密钥与环境变量： .env.local文件编码（sharge: Windows下需UTF-8无BOM）、路径、读取权限、Vercel部署时的同步问题仍是高频卡点。\n- Cursor使用： 连接稳定性（贺铭扬、Chipen Yip: HTTP/2设置可能是原因之一）、模型选择、本地与服务器环境差异导致的行为不一致、与GitHub Desktop的同步。\n- Vercel部署： 404错误（🌊、青壮年狗哥）、API超时（张骏飞）、环境变量配置。\n- 特定工具： Lovable代码导出（⁰ 牧羊人⁰）、Bolt与V0的对比和选择。\n- 账号支付： ChatGPT Plus国内卡支付（红鲤鱼与绿鲤鱼与驴）、Namecheap野卡支付风险（Shine）。\n- 基础知识与AI协作： 学员（如叫我果果、人生提词器）在理解AI输出、有效提问、以及将AI能力与项目流程结合上仍感困惑，需要更结构化的学习方法和基础知识补充。\n【社群动态与官方指导】\n- 学习方法论深化： 助教（Moore、良辰美、小明）和多位有经验的学员（大铭🌱、判官、我也不知道叫啥好）就如何与AI高效协作、调试代码、理解项目结构等分享了宝贵的思路和SOP，强调了“理解问题本质”和“结构化提问”的重要性。\n- 资源共享常态化： Lovart.ai邀请码在群内形成“接龙”分享，各类教程、GitHub项目、实用工具链接被积极转发和整理。\n- 官方直播与答疑： 小排老师和助教团队持续解答学员疑问，并引导学员关注课程核心内容和学习方法。\n【待关注问题】\n- .env.local最佳实践SOP： 针对不同系统（Win/Mac）、不同工具（Cursor/VSCode）、不同部署平台（Vercel/Netlify）提供终极解决方案和自查手册。\n- Cursor稳定性与网络排查： 针对Cursor连接失败、模型调用出错等问题，提供更系统的网络诊断和配置指南。\n- 新手友好型学习路径： 对编程和框架基础薄弱的学员，如何更有效地利用AI学习和实践，避免陷入细节困扰。\n- GitHub Desktop与Cursor协同： 明确两者在代码提交、同步、版本控制中的最佳配合方式。",
+      "parsed": [
+        {
+          "type": "text",
+          "text": "- API密钥与环境变量： .env.local文件编码（sharge: Windows下需UTF-8无BOM）、路径、读取权限、Vercel部署时的同步问题仍是高频卡点。\n- Cursor使用： 连接稳定性（贺铭扬、Chipen Yip: HTTP/2设置可能是原因之一）、模型选择、本地与服务器环境差异导致的行为不一致、与GitHub Desktop的同步。\n- Vercel部署： 404错误（🌊、青壮年狗哥）、API超时（张骏飞）、环境变量配置。\n- 特定工具： Lovable代码导出（⁰ 牧羊人⁰）、Bolt与V0的对比和选择。\n- 账号支付： ChatGPT Plus国内卡支付（红鲤鱼与绿鲤鱼与驴）、Namecheap野卡支付风险（Shine）。\n- 基础知识与AI协作： 学员（如叫我果果、人生提词器）在理解AI输出、有效提问、以及将AI能力与项目流程结合上仍感困惑，需要更结构化的学习方法和基础知识补充。\n【社群动态与官方指导】\n- 学习方法论深化： 助教（Moore、良辰美、小明）和多位有经验的学员（大铭🌱、判官、我也不知道叫啥好）就如何与AI高效协作、调试代码、理解项目结构等分享了宝贵的思路和SOP，强调了“理解问题本质”和“结构化提问”的重要性。\n- 资源共享常态化： Lovart.ai邀请码在群内形成“接龙”分享，各类教程、GitHub项目、实用工具链接被积极转发和整理。\n- 官方直播与答疑： 小排老师和助教团队持续解答学员疑问，并引导学员关注课程核心内容和学习方法。\n【待关注问题】\n- .env.local最佳实践SOP： 针对不同系统（Win/Mac）、不同工具（Cursor/VSCode）、不同部署平台（Vercel/Netlify）提供终极解决方案和自查手册。\n- Cursor稳定性与网络排查： 针对Cursor连接失败、模型调用出错等问题，提供更系统的网络诊断和配置指南。\n- 新手友好型学习路径： 对编程和框架基础薄弱的学员，如何更有效地利用AI学习和实践，避免陷入细节困扰。\n- GitHub Desktop与Cursor协同： 明确两者在代码提交、同步、版本控制中的最佳配合方式。"
+        }
+      ]
+    },
+    "风险提醒": {
+      "raw": "风险类型：工具依赖风险\n影响范围：过度依赖AI工具可能影响基础编程能力\n应对建议：保持传统编程技能的训练，合理使用AI辅助工具",
+      "parsed": [
+        {
+          "type": "text",
+          "text": "风险类型：工具依赖风险",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "影响范围：过度依赖AI工具可能影响基础编程能力",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "应对建议：保持传统编程技能的训练，合理使用AI辅助工具",
+          "source": null
+        }
+      ]
+    }
+  },
+  "source": "原始文档",
+  "originalFile": "2025-06-01.md"
+}

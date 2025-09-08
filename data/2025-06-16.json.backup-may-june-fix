@@ -1,0 +1,104 @@
+{
+  "date": "2025-06-16",
+  "dayOfWeek": "周一",
+  "title": "AI日报 - 2025-06-16",
+  "description": "今日两个交流群讨论氛围浓厚，内容覆盖从产品构思、项目分享到具体的技术实现、再到市场推广的全链路。学员们不仅积极分享了自己开发的AI工具（如AI图表生成、IP纯净度检测、风格化图片生成器），还就开发中遇...",
+  "sections": {
+    "今日热点 TOP 3": {
+      "raw": "今日两个交流群讨论氛围浓厚，内容覆盖从产品构思、项目分享到具体的技术实现、再到市场推广的全链路。学员们不仅积极分享了自己开发的AI工具（如AI图表生成、IP纯净度检测、风格化图片生成器），还就开发中遇到的具体技术难题进行了深入探讨，并共享了大量优质资源和解决方案。\n\n技术讨论方面，**Vercel部署超时**、**Supabase数据库与认证**、**支付渠道Creem审核**是三大核心痛点，并涌现出多个有效解决方案。工具选择上，**o3模型**因其回答的细致和分类讨论能力，获得了比GPT-4o更高的评价。推广运营方面，关于**Reddit社区推广**的深度讨论，为早期产品冷启动提供了宝贵的实战经验。\n\n【项目分享 & Demo】\n学员们分享了多个创意AI项目，并积极征求反馈，体现了MVP（最小可行产品）的实践精神。\n\n1. AI可编辑图表生成器\n  - 学员： Perry\n  - 详细信息： Perry分享了一个能将文本描述自动生成为可编辑图表的网站。项目获得了“好强”、“用起来感觉比那个还顺手了”等正面评价。讨论中，学员们为其探讨了目标用户（架构师、PPT制作者）、交互体验优化（点击示例直接出图）、Logo设计等。\n  - 重点资源：\n    - 项目地址： https://ai-draw-woad.vercel.app/ (交流1群)\n    - 参考开源项目： https://github.com/excalidraw/excalidraw (由学员\"生财-故事\"指出)\n    - 竞品参考： https://www.processon.com/ (由学员\"生财-故事\"指出)\n    - Logo生成工具推荐： logogengenius.com (由学员\"生财-故事\"推荐)\n\n2. 吉卜力风格图片生成器\n  - 学员： 无极\n  - 详细信息： 无极分享了他制作的图片生成小Demo，并详细阐述了解决Vercel免费版10秒调用超时的技术方案。他指出，通过Koyeb做中转，并使用Cloudflare R2存储图片，成功解决了API耗时过长（2分钟）的问题。他还分享了对日志排查和不同AI模型（Gemini vs Cursor）长短板的理解。\n  - 重点资源：\n    - 项目地址： https://s.image123.pro/ (交流2群)\n    - 技术方案： 使用 Koyeb + Cloudflare R2 解决Vercel部署长耗时API的问题。\n\n3. IP纯净度检测工具\n  - 学员： 闫冬\n  - 详细信息： 闫冬分享了一个自研的IP纯净度检测工具，并积极征求反馈。小排老师和学员指出了其UI/UX上的样式遮挡问题，闫冬表示会立即修改。\n  - 重点资源：\n    - 项目地址： ipquality.org (交流2群)\n\n4. 视频拼接API服务\n  - 学员： 刘小排\n  - 详细信息： 针对学员提出的AI生成视频超时问题，刘小排老师推荐了自己正在做的视频拼接API工具，该工具支持webhook和轮询，专为解决Vercel 60秒超时问题设计。\n  - 重点资源：\n    - 项目地址： https://videocomposer.io/ (交流2群)\n\n5. ClickVibe (Stagewise替代品)\n  - 学员： liuxiaopai\n  - 详细信息： 针对学员 wxid_q7elckbk00lc22 遇到的Stagewise插件侵入式修改网站CSS的问题，小排老师推荐了自己的无侵入式替代工具ClickVibe。\n  - 重点资源：\n    - 工具地址： https://chromewebstore.google.com/detail/clickvibe/mhadjddbhbkldnmpfojlalcnkpkmepnl (交流1群)\n\n【技术难题 & 解决方案】\n技术讨论是今日的重点，学员们互帮互助，解决了多个关键问题。\n\n1. 支付与收款 (Creem & Supabase)\n  - 学员： Aric\n  - 问题： 在Starter Kit中测试支付时，遇到priciing.tsx创建订单报错，并发现Supabase数据表中没有商品和用户信息。\n  - 解决方案： 助教小明和学员讨论后澄清：1. 产品ID写在配置文件中，不存于数据库。2. Supabase为保护隐私，不直接在后台显示users表数据，需在特定项目信息中查看。\n  - 学员： George, 我的也是这样, George\n  - 问题： Creem收款账户要求更改，但点击后显示成功，实际无法付款，审核卡住。\n  - 解决方案： 学员 George 分享了自己成功通过审核的**邮件模板**，详细列出了需要向Creem团队说明的整改项和证明材料，为遇到同样问题的学员提供了极具价值的参考。\n  - 重点资源： Creem审核通过邮件模板 (交流2群，由学员George分享)\n\n2. 部署与服务器 (Vercel & 国内服务器)\n  - 学员： 无极, 一位提问者\n  - 问题： Vercel免费版有10-60秒的执行超时限制，对于耗时长的AI任务（如生成视频/复杂图片）无法完成。\n  - 解决方案： 学员 无极 提供了使用 Koyeb 作为异步处理服务，配合 Cloudflare R2 存储结果的方案。学员 刘小排 提供了自研的 VideoComposer.io API服务。\n  - 学员： 无名\n  - 问题： 想将Next.js网站部署在国内云服务器，但npm run build时因网络问题失败。\n  - 解决方案： 学员 社会社会 分享了一篇腾讯云开发者社区的文章，提供了解决方案。\n  - 重点资源： 解决国内服务器NPM构建网络问题的文章 https://cloud.tencent.com/developer/article/1372949 (交流2群)\n\n3. 开发框架与认证\n  - 学员： 斌斌-南京\n  - 问题： 在配置Google登录时，不确定应使用“客户端密钥”还是“服务端认证”。\n  - 解决方案： 小排老师和学员 liuxiaopai 引导其提问o3，并总结出：如果只是用于登录，客户端密钥即可。此案例也引出了o3模型比GPT-4o在分类讨论复杂问题上更优的结论。\n  - 学员： wxid_q7elckbk00lc22\n  - 问题： 安装Stagewise脚本后，网站原有Tailwind CSS配色被强制覆盖且无法恢复。\n  - 解决方案： 小排老师指出这是Stagewise的侵入式设计问题，并推荐了非侵入式的自研工具 **ClickVibe**。\n\n4. API与环境配置\n  - 学员： muckie\n  - 问题： 使用Cursor修改代码时，.env.local文件中的API密钥被覆盖，且该文件未被Git同步。\n  - 解决方案： 学员们解释了.env.local文件应加入.gitignore以保证安全，并建议在Vercel平台通过其环境变量管理功能一键复制粘贴，无需上传至代码仓库。\n\n【产品推广 & 运营】\n1. Reddit社区推广深度探讨\n  -",
+      "parsed": [
+        {
+          "title": "今日要闻",
+          "content": "1. AI可编辑图表生成器\n2. 吉卜力风格图片生成器\n3. IP纯净度检测工具\n4. 视频拼接API服务\n5. ClickVibe (Stagewise替代品)",
+          "source": null
+        }
+      ]
+    },
+    "工具动态": {
+      "raw": "技术讨论方面，**Vercel部署超时**、**Supabase数据库与认证**、**支付渠道Creem审核**是三大核心痛点，并涌现出多个有效解决方案。\n工具选择上，**o3模型**因其回答的细致和分类讨论能力，获得了比GPT-4o更高的评价。\n- 详细信息： 无极分享了他制作的图片生成小Demo，并详细阐述了解决Vercel免费版10秒调用超时的技术方案。\n他指出，通过Koyeb做中转，并使用Cloudflare R2存储图片，成功解决了API耗时过长（2分钟）的问题。\n他还分享了对日志排查和不同AI模型（Gemini vs Cursor）长短板的理解。\n- 技术方案： 使用 Koyeb + Cloudflare R2 解决Vercel部署长耗时API的问题。\n- 详细信息： 针对学员提出的AI生成视频超时问题，刘小排老师推荐了自己正在做的视频拼接API工具，该工具支持webhook和轮询，专为解决Vercel 60秒超时问题设计。\n- 问题： 在Starter Kit中测试支付时，遇到priciing.tsx创建订单报错，并发现Supabase数据表中没有商品和用户信息。\n2. Supabase为保护隐私，不直接在后台显示users表数据，需在特定项目信息中查看。\n- 问题： Vercel免费版有10-60秒的执行超时限制，对于耗时长的AI任务（如生成视频/复杂图片）无法完成。",
+      "parsed": [
+        {
+          "type": "topic",
+          "title": "工具讨论",
+          "items": [
+            "技术讨论方面，**Vercel部署超时**、**Supabase数据库与认证**、**支付渠道Creem审核**是三大核心痛点，并涌现出多个有效解决方案。",
+            "工具选择上，**o3模型**因其回答的细致和分类讨论能力，获得了比GPT-4o更高的评价。",
+            "- 详细信息： 无极分享了他制作的图片生成小Demo，并详细阐述了解决Vercel免费版10秒调用超时的技术方案。",
+            "他指出，通过Koyeb做中转，并使用Cloudflare R2存储图片，成功解决了API耗时过长（2分钟）的问题。",
+            "他还分享了对日志排查和不同AI模型（Gemini vs Cursor）长短板的理解。"
+          ],
+          "source": null
+        }
+      ]
+    },
+    "实战经验": {
+      "raw": "反馈，体现了MVP（最小可行产品）的实践精神。\n\n1. AI可编辑图表生成器\n  - 学员： Perry\n  - 详细信息： Perry分享了一个能将文本描述自动生成为可编辑图表的网站。项目获得了“好强”、“用起来感觉比那个还顺手了”等正面评价。讨论中，学员们为其探讨了目标用户（架构师、PPT制作者）、交互体验优化（点击示例直接出图）、Logo设计等。\n  - 重点资源：\n    - 项目地址： https://ai-draw-woad.vercel.app/ (交流1群)\n    - 参考开源项目： https://github.com/excalidraw/excalidraw (由学员\"生财-故事\"指出)\n    - 竞品参考： https://www.processon.com/ (由学员\"生财-故事\"指出)\n    - Logo生成工具推荐： logogengenius.com\n\n- 详细信息： Perry分享了一个能将文本描述自动生成为可编辑图表的网站。项目获得了“好强”、“用起来感觉比那个还顺手了”等正面评价。讨论中，学员们为其探讨了目标用户（架构师、PPT制作者）、交互体验优化（点击示例直接出图）、Logo设计等。\n  - 重点资源：\n    - 项目地址： https://ai-draw-woad.vercel.app/ (交流1群)\n    - 参考开源项目： https://github.com/excalidraw/excalidraw (由学员\"生财-故事\"指出)\n    - 竞品参考： https://www.processon.com/ (由学员\"生财-故事\"指出)\n    - Logo生成工具推荐： logogengenius.com (由学员\"生财-故事\"推荐)\n\n2. 吉卜力风格图片生成器\n  - 学员： 无极\n  - 详细信息： 无极分\n\n。讨论中，学员们为其探讨了目标用户（架构师、PPT制作者）、交互体验优化（点击示例直接出图）、Logo设计等。\n  - 重点资源：\n    - 项目地址： https://ai-draw-woad.vercel.app/ (交流1群)\n    - 参考开源项目： https://github.com/excalidraw/excalidraw (由学员\"生财-故事\"指出)\n    - 竞品参考： https://www.processon.com/ (由学员\"生财-故事\"指出)\n    - Logo生成工具推荐： logogengenius.com (由学员\"生财-故事\"推荐)\n\n2. 吉卜力风格图片生成器\n  - 学员： 无极\n  - 详细信息： 无极分享了他制作的图片生成小Demo，并详细阐述了解决Vercel免费版10秒调用超时的技术方案。他指出，通过Koyeb做中转，并使用Clou",
+      "parsed": [
+        {
+          "title": "https://github.com/excalidraw/excalidraw (由学员\"生财-故事\"指出)",
+          "content": "反馈，体现了MVP（最小可行产品）的实践精神。\n\n1. AI可编辑图表生成器\n  - 学员： Perry\n  - 详细信息： Perry分享了一个能将文本描述自动生成为可编辑图表的网站。项目获得了“好强”、“用起来感觉比那个还顺手了”等正面评价。讨论中，学员们为其探讨了目标用户（架构师、PPT制作者）、交互体验优化（点击示例直接出图）、Logo设计等。\n  - 重点资源：\n    - 项目地址： https://ai-draw-woad.vercel.app/ (交流1群)\n    - 参考开源项目： https://github.com/excalidraw/excalidraw (由学员\"生财-故事\"指出)\n    - 竞品参考： https://www.processon.com/ (由学员\"生财-故事\"指出)\n    - Logo生成工具推荐： logogengenius.com",
+          "link": "https://ai-draw-woad.vercel.app/",
+          "source": null
+        },
+        {
+          "title": "https://github.com/excalidraw/excalidraw (由学员\"生财-故事\"指出)",
+          "content": "- 详细信息： Perry分享了一个能将文本描述自动生成为可编辑图表的网站。项目获得了“好强”、“用起来感觉比那个还顺手了”等正面评价。讨论中，学员们为其探讨了目标用户（架构师、PPT制作者）、交互体验优化（点击示例直接出图）、Logo设计等。\n  - 重点资源：\n    - 项目地址： https://ai-draw-woad.vercel.app/ (交流1群)\n    - 参考开源项目： https://github.com/excalidraw/excalidraw (由学员\"生财-故事\"指出)\n    - 竞品参考： https://www.processon.com/ (由学员\"生财-故事\"指出)\n    - Logo生成工具推荐： logogengenius.com (由学员\"生财-故事\"推荐)\n\n2. 吉卜力风格图片生成器\n  - 学员： 无极\n  - 详细信息： 无极分",
+          "link": "https://github.com/excalidraw/excalidraw",
+          "source": null
+        },
+        {
+          "title": "https://github.com/excalidraw/excalidraw (由学员\"生财-故事\"指出)",
+          "content": "。讨论中，学员们为其探讨了目标用户（架构师、PPT制作者）、交互体验优化（点击示例直接出图）、Logo设计等。\n  - 重点资源：\n    - 项目地址： https://ai-draw-woad.vercel.app/ (交流1群)\n    - 参考开源项目： https://github.com/excalidraw/excalidraw (由学员\"生财-故事\"指出)\n    - 竞品参考： https://www.processon.com/ (由学员\"生财-故事\"指出)\n    - Logo生成工具推荐： logogengenius.com (由学员\"生财-故事\"推荐)\n\n2. 吉卜力风格图片生成器\n  - 学员： 无极\n  - 详细信息： 无极分享了他制作的图片生成小Demo，并详细阐述了解决Vercel免费版10秒调用超时的技术方案。他指出，通过Koyeb做中转，并使用Clou",
+          "link": "https://www.processon.com/",
+          "source": null
+        }
+      ]
+    },
+    "实用资源": {
+      "raw": "今日两个交流群讨论氛围浓厚，内容覆盖从产品构思、项目分享到具体的技术实现、再到市场推广的全链路。\n学员们不仅积极分享了自己开发的AI工具（如AI图表生成、IP纯净度检测、风格化图片生成器），还就开发中遇到的具体技术难题进行了深入探讨，并共享了大量优质资源和解决方案。\n工具选择上，**o3模型**因其回答的细致和分类讨论能力，获得了比GPT-4o更高的评价。\n学员们分享了多个创意AI项目，并积极征求反馈，体现了MVP（最小可行产品）的实践精神。\n- 详细信息： Perry分享了一个能将文本描述自动生成为可编辑图表的网站。",
+      "parsed": [
+        {
+          "title": "资源分享",
+          "description": "今日两个交流群讨论氛围浓厚，内容覆盖从产品构思、项目分享到具体的技术实现、再到市场推广的全链路。",
+          "link": null
+        },
+        {
+          "title": "资源分享",
+          "description": "学员们不仅积极分享了自己开发的AI工具（如AI图表生成、IP纯净度检测、风格化图片生成器），还就开发中遇到的具体技术难题进行了深入探讨，并共享了大量优质资源和解决方案。",
+          "link": null
+        },
+        {
+          "title": "资源分享",
+          "description": "工具选择上，**o3模型**因其回答的细致和分类讨论能力，获得了比GPT-4o更高的评价。",
+          "link": null
+        },
+        {
+          "title": "资源分享",
+          "description": "学员们分享了多个创意AI项目，并积极征求反馈，体现了MVP（最小可行产品）的实践精神。",
+          "link": null
+        },
+        {
+          "title": "资源分享",
+          "description": "- 详细信息： Perry分享了一个能将文本描述自动生成为可编辑图表的网站。",
+          "link": null
+        }
+      ]
+    },
+    "行业情报": {
+      "raw": "",
+      "parsed": []
+    },
+    "价格情报站": {
+      "raw": "",
+      "parsed": []
+    },
+    "热门问答": {
+      "raw": "",
+      "parsed": []
+    },
+    "风险提醒": {
+      "raw": "",
+      "parsed": []
+    }
+  }
+}

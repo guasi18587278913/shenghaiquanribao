@@ -1,0 +1,347 @@
+{
+  "date": "2025-07-24",
+  "dayOfWeek": "周四",
+  "title": "AI日报",
+  "summary": "ChatGPT桌面端灰度测试“代理模式”，AI Agent能力再升级...",
+  "highlights": [
+    "ChatGPT桌面端灰度测试“代理模式”，AI Agent能力再升级",
+    "关键数据： 功能目前主要在Plus订阅用户中进行灰度测试，Pro用户也可能获得。",
+    "> \"GPT 更新的代理模式，挺6的。能自己操作电脑浏览器、表格。\""
+  ],
+  "sections": {
+    "今日热点 TOP 3": {
+      "raw": "Q1: ChatGPT桌面端灰度测试“代理模式”，AI Agent能力再升级\n核心内容： OpenAI在ChatGPT桌面端向部分Plus用户灰度推送了全新的“代理（Agent）模式”。该功能允许AI直接操作用户的电脑，如控制浏览器进行搜索、操作表格等，实现了更深度的任务自动化。用户反馈该功能非常强大，是向通用型AI Agent迈出的重要一步，类似于一个更通用的Deep Search。\n  关键数据： 功能目前主要在Plus订阅用户中进行灰度测试，Pro用户也可能获得。\n  重要观点：\n  > \"GPT 更新的代理模式，挺6的。能自己操作电脑浏览器、表格。\"\n  > \"我理解是加强版的o3，能操作的工具更多，时长更长。有点像deep search的通用版。\"\n\nQ2: Claude Code使用成本引热议，重度用户日耗数百美元\n核心内容： 社区内多位开发者就Claude Code的高昂使用成本展开激烈讨论。尽管其编程能力强大，但Opus模型的消耗量巨大。有用户反馈，重度使用下一天能消耗$150至$400美元，甚至有用户月度账单高达$9000美元。这促使开发者寻找更节省成本的使用技巧，如使用 /model 命令强制切换至Opus，避免系统自动降级到Sonnet。\n  关键数据： 日消耗：$150 - $400；月度账单记录：$4000 - $9000。\n  重要观点：\n  > \"我用得多的时候，一天能写出来$400多。但是每天能写出来$400的，，，，在下是真佩服。\"\n  > \"默认的不行，它一开始是给80%，最近我看只给到20%了……所以后面我直接只用 opus。\"\n\nQ3: AI编程IDE进入战国时代，Cursor因性能问题遭用户“抛弃”\n核心内容： Cursor因其不稳定的性能（尤其是在Mac上的内存泄漏问题）、退款困难及客服响应慢等原因，正经历一波用户流失潮。开发者们正积极转向Claude Code、Augmented等替代品。同时，腾讯也入局发布了AI IDE（内测中），而阿里的Qwen3-Coder则因成本和实际效果问题，社区暂时不推荐使用。\n  关键数据： Cursor在Mac mini M4上运行2-3天后会导致内存爆炸。\n  重要观点：\n  > \"Cursor有群友退款了吗？……给他们发邮件都不回消息。\"\n  > \"cursor怕是有内存泄漏，越用越占用内存。\"\n  > \"我换 augmented 了，感觉比 cursor 强大，易用性上不如 cursor。\"",
+      "parsed": [
+        {
+          "title": "ChatGPT桌面端灰度测试“代理模式”，AI Agent能力再升级",
+          "content": "核心内容： OpenAI在ChatGPT桌面端向部分Plus用户灰度推送了全新的“代理（Agent）模式”。该功能允许AI直接操作用户的电脑，如控制浏览器进行搜索、操作表格等，实现了更深度的任务自动化。用户反馈该功能非常强大，是向通用型AI Agent迈出的重要一步，类似于一个更通用的Deep Search。\n关键数据： 功能目前主要在Plus订阅用户中进行灰度测试，Pro用户也可能获得。\n重要观点：\n> \"GPT 更新的代理模式，挺6的。能自己操作电脑浏览器、表格。\"\n> \"我理解是加强版的o3，能操作的工具更多，时长更长。有点像deep search的通用版。\"",
+          "source": null
+        },
+        {
+          "title": "Claude Code使用成本引热议，重度用户日耗数百美元",
+          "content": "核心内容： 社区内多位开发者就Claude Code的高昂使用成本展开激烈讨论。尽管其编程能力强大，但Opus模型的消耗量巨大。有用户反馈，重度使用下一天能消耗$150至$400美元，甚至有用户月度账单高达$9000美元。这促使开发者寻找更节省成本的使用技巧，如使用 /model 命令强制切换至Opus，避免系统自动降级到Sonnet。\n关键数据： 日消耗：$150 - $400；月度账单记录：$4000 - $9000。\n重要观点：\n> \"我用得多的时候，一天能写出来$400多。但是每天能写出来$400的，，，，在下是真佩服。\"\n> \"默认的不行，它一开始是给80%，最近我看只给到20%了……所以后面我直接只用 opus。\"",
+          "source": null
+        },
+        {
+          "title": "AI编程IDE进入战国时代，Cursor因性能问题遭用户“抛弃”",
+          "content": "核心内容： Cursor因其不稳定的性能（尤其是在Mac上的内存泄漏问题）、退款困难及客服响应慢等原因，正经历一波用户流失潮。开发者们正积极转向Claude Code、Augmented等替代品。同时，腾讯也入局发布了AI IDE（内测中），而阿里的Qwen3-Coder则因成本和实际效果问题，社区暂时不推荐使用。\n关键数据： Cursor在Mac mini M4上运行2-3天后会导致内存爆炸。\n重要观点：\n> \"Cursor有群友退款了吗？……给他们发邮件都不回消息。\"\n> \"cursor怕是有内存泄漏，越用越占用内存。\"\n> \"我换 augmented 了，感觉比 cursor 强大，易用性上不如 cursor。\"",
+          "source": null
+        }
+      ]
+    },
+    "工具动态": {
+      "raw": "- 新工具/新功能\nChatGPT Agent Mode: 允许AI直接控制本地应用（如浏览器、表格）的代理功能，目前在Plus用户中灰度测试。\n腾讯AI IDE: 已进入内测阶段，有用户反馈其代码生成速度快，可能是因为初期用户较少。适合作为环境，在内部安装Claude Code插件来开发微信小程序。\nClaude Code Spec Workflow: 一个在Reddit上被推荐的GitHub工作流，专为处理复杂任务设计，通过特定规范提升Claude Code表现。\nYouWare社区: 一个汇集全球独立开发者项目的社区，可用于寻找产品灵感。\n- 工具对比与迁移\nCursor → Claude Code/Augmented 迁移潮\n迁移原因： Cursor存在严重的内存泄漏问题（需定期重启解决）、退款流程繁琐且客服响应慢。\n替代方案：\nClaude Code: 成为重度编程任务的首选替代品，能力最强。\nAugmented: 被认为是功能更强大的选择，但易用性稍逊于Cursor。\nKiro: 作为Cursor的备选方案被提及。\n观点分享： 圈内KOL“刘小排r”发文《我暂时不推荐你使用Qwen3-Coder》，认为其目前性价比和稳定性不佳。\n- 实用技巧与问题解决\n问题： Claude Code/Supabase等工具无法登录或网络中断。\n解决过程： 用户尝试清除Cookie无效，被认为是“正版的受害者”。\n最终方案： 开启网络代理工具的 TUN模式 或 **全局代理**，并尝试切换不同节点。对于浏览器缓存问题，重启浏览器是有效方法。\n知识点： AI工具对网络环境要求极高，稳定的全局代理是保证生产力的前提。\n问题： ClashX Pro客户端在Mac上频繁闪退。\n解决过程： 用户尝试重装，但问题依旧。\n最终方案： 该软件已停止更新维护。建议更换为 clash-verge-rev (GitHub项目) 或使用社区分享的稳定版 **ClashX.Meta.zip**。",
+      "parsed": [
+        {
+          "type": "topic",
+          "title": "Cursor → Claude Code/Augmented 迁移潮",
+          "items": [
+            {
+              "type": "list",
+              "prefix": "-",
+              "text": "迁移原因： Cursor存在严重的内存泄漏问题（需定期重启解决）、退款流程繁琐且客服响应慢。",
+              "source": null
+            },
+            {
+              "type": "list",
+              "prefix": "-",
+              "text": "替代方案：",
+              "source": null
+            },
+            {
+              "type": "list",
+              "prefix": "-",
+              "text": "Claude Code: 成为重度编程任务的首选替代品，能力最强。",
+              "source": null
+            },
+            {
+              "type": "list",
+              "prefix": "-",
+              "text": "Augmented: 被认为是功能更强大的选择，但易用性稍逊于Cursor。",
+              "source": null
+            },
+            {
+              "type": "list",
+              "prefix": "-",
+              "text": "Kiro: 作为Cursor的备选方案被提及。",
+              "source": null
+            },
+            {
+              "type": "list",
+              "prefix": "-",
+              "text": "观点分享： 圈内KOL“刘小排r”发文《我暂时不推荐你使用Qwen3-Coder》，认为其目前性价比和稳定性不佳。",
+              "source": null
+            },
+            {
+              "type": "list",
+              "prefix": "-",
+              "text": "实用技巧与问题解决",
+              "source": null
+            }
+          ],
+          "source": null
+        },
+        {
+          "type": "topic",
+          "title": "Claude Code/Supabase等工具无法登录或网络中断。",
+          "items": [
+            {
+              "type": "list",
+              "prefix": "-",
+              "text": "解决过程： 用户尝试清除Cookie无效，被认为是“正版的受害者”。",
+              "source": null
+            },
+            {
+              "type": "list",
+              "prefix": "-",
+              "text": "最终方案： 开启网络代理工具的 TUN模式 或 **全局代理**，并尝试切换不同节点。对于浏览器缓存问题，重启浏览器是有效方法。",
+              "source": null
+            },
+            {
+              "type": "list",
+              "prefix": "-",
+              "text": "知识点： AI工具对网络环境要求极高，稳定的全局代理是保证生产力的前提。",
+              "source": null
+            }
+          ],
+          "source": null
+        },
+        {
+          "type": "topic",
+          "title": "ClashX Pro客户端在Mac上频繁闪退。",
+          "items": [
+            {
+              "type": "list",
+              "prefix": "-",
+              "text": "解决过程： 用户尝试重装，但问题依旧。",
+              "source": null
+            },
+            {
+              "type": "list",
+              "prefix": "-",
+              "text": "最终方案： 该软件已停止更新维护。建议更换为 clash-verge-rev (GitHub项目) 或使用社区分享的稳定版 **ClashX.Meta.zip**。",
+              "source": null
+            }
+          ],
+          "source": null
+        }
+      ]
+    },
+    "实战经验": {
+      "raw": "- 技术实践\n案例名称： 自动化商业价值关键词发现工作流\n实现方法：\n数据源： 准备好初始关键词数据。\n趋势分析： 利用Google Trends API分析关键词，筛选出有明显上涨趋势的词。\n数据清洗： 过滤掉人名、体育赛事、地名等无商业价值的干扰项。\n结果呈现： 将最终筛选出的高价值关键词自动化展示在网页上。\n可复用经验： 这是一个标准的“数据获取-分析-清洗-呈现”的自动化流程，可应用于市场研究、SEO优化、内容创作等多个领域，核心是利用API实现自动化，节省人力。\n案例名称： AI图片换装\n实现方法： 基于 ComfyUI 搭建工作流是目前较为成熟的方案。\n可复用经验： 对于有API需求的用户，可以先用ComfyUI验证效果，再寻找提供类似效果的API服务。\n- 商业案例\n项目/产品： 海外收款路径选择\n问题： 如何解决海外收款问题，选择香港公司+港卡还是义乌个体户+稠州银行？\n成功要素： 注册海外公司（如香港公司）被认为是最正规、最主流的方案。\n可借鉴点： 对于计划长期发展的出海产品，尽早布局合规的海外主体和收款渠道至关重要。香港公司注册成本相对较低（约1000元），是性价比较高的选择。",
+      "parsed": [
+        {
+          "type": "section",
+          "title": "技术实践",
+          "cases": [
+            {
+              "title": "自动化商业价值关键词发现工作流",
+              "method": "数据源： 准备好初始关键词数据。\n趋势分析： 利用Google Trends API分析关键词，筛选出有明显上涨趋势的词。\n数据清洗： 过滤掉人名、体育赛事、地名等无商业价值的干扰项。\n结果呈现： 将最终筛选出的高价值关键词自动化展示在网页上。",
+              "insight": "这是一个标准的“数据获取-分析-清洗-呈现”的自动化流程，可应用于市场研究、SEO优化、内容创作等多个领域，核心是利用API实现自动化，节省人力。",
+              "data": "",
+              "factors": "",
+              "resource": "",
+              "source": null
+            },
+            {
+              "title": "AI图片换装",
+              "method": "基于 ComfyUI 搭建工作流是目前较为成熟的方案。",
+              "insight": "对于有API需求的用户，可以先用ComfyUI验证效果，再寻找提供类似效果的API服务。",
+              "data": "",
+              "factors": "",
+              "resource": "",
+              "source": null
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "title": "商业案例",
+          "cases": [
+            {
+              "title": "海外收款路径选择",
+              "method": "",
+              "insight": "对于计划长期发展的出海产品，尽早布局合规的海外主体和收款渠道至关重要。香港公司注册成本相对较低（约1000元），是性价比较高的选择。",
+              "data": "",
+              "factors": "注册海外公司（如香港公司）被认为是最正规、最主流的方案。",
+              "resource": "",
+              "source": null
+            }
+          ]
+        }
+      ]
+    },
+    "行业情报": {
+      "raw": "- 大公司动态\nOpenAI: 正式将AI能力从\"对话\"扩展到\"操作\"，其Agent模式可能成为未来AI应用的标配，对所有自动化工具（如RPA）构成潜在竞争。\nTencent: 推出自研AI IDE，显示其在开发者工具生态上的布局决心，未来可能与微信小程序开发深度整合，形成生态优势。\nAnthropic/Google: 多个AI服务在当天出现过载或宕机情况，反映出当前AI基础设施仍面临巨大压力，服务稳定性是一大挑战。",
+      "parsed": [
+        {
+          "type": "section",
+          "title": "大公司动态",
+          "items": [
+            {
+              "company": "OpenAI",
+              "update": "正式将AI能力从\"对话\"扩展到\"操作\"，其Agent模式可能成为未来AI应用的标配，对所有自动化工具（如RPA）构成潜在竞争。"
+            },
+            {
+              "company": "Tencent",
+              "update": "推出自研AI IDE，显示其在开发者工具生态上的布局决心，未来可能与微信小程序开发深度整合，形成生态优势。"
+            },
+            {
+              "company": "Anthropic/Google",
+              "update": "多个AI服务在当天出现过载或宕机情况，反映出当前AI基础设施仍面临巨大压力，服务稳定性是一大挑战。"
+            }
+          ]
+        }
+      ]
+    },
+    "实用资源": {
+      "raw": "- 工具推荐\n工具名称: youware.com\n用途: 发现全球独立开发者项目，寻找灵感\n价格: 免费\n获取方式: 邀请链接\n\n工具名称: clash-verge-rev\n用途: 替代ClashX Pro的稳定代理客户端\n价格: 免费\n获取方式: GitHub链接\n\n工具名称: zread.ai\n用途: AI读取并总结GitHub仓库代码\n价格: Freemium\n获取方式: 官网\n\n工具名称: 魔塔社区\n用途: 提供免费的Qwen3-Code使用额度\n价格: 免费\n获取方式: 微信公众号文章指引\n\n工具名称: [深海圈]Feishu Doc\n用途: 自动化关键词发现工作流详解\n价格: 免费\n获取方式: 飞书文档\n\n- 教程与文档\n《这才是 Claude Code 的正确用法...》\n简介： 由\"春秋Daneel\"分享，讲解有效使用AI编程的思维框架，旨在节约成本、提升效率。\n获取链接： 微信文章\n\n《我暂时不推荐你使用Qwen3-Coder》\n简介： 由\"刘小排r\"撰写，分析了当前使用Qwen3-Coder可能遇到的问题。\n获取链接： 微信文章\n\nClaude Code Spec Workflow\n简介： GitHub仓库，提供一套用于处理复杂编程任务的结构化工作流。\n获取链接： GitHub仓库",
+      "parsed": [
+        {
+          "type": "section",
+          "title": "工具推荐",
+          "tools": [
+            {
+              "name": "youware.com",
+              "purpose": "发现全球独立开发者项目，寻找灵感",
+              "price": "免费",
+              "access": "邀请链接"
+            },
+            {
+              "name": "clash-verge-rev",
+              "purpose": "替代ClashX Pro的稳定代理客户端",
+              "price": "免费",
+              "access": "GitHub链接"
+            },
+            {
+              "name": "zread.ai",
+              "purpose": "AI读取并总结GitHub仓库代码",
+              "price": "Freemium",
+              "access": "官网"
+            },
+            {
+              "name": "魔塔社区",
+              "purpose": "提供免费的Qwen3-Code使用额度",
+              "price": "免费",
+              "access": "微信公众号文章指引"
+            },
+            {
+              "name": "[深海圈]Feishu Doc",
+              "purpose": "自动化关键词发现工作流详解",
+              "price": "免费",
+              "access": "飞书文档"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "title": "教程与文档",
+          "resources": [
+            {
+              "name": "《这才是 Claude Code 的正确用法...》",
+              "description": "由\"春秋Daneel\"分享，讲解有效使用AI编程的思维框架，旨在节约成本、提升效率。",
+              "link": "微信文章"
+            },
+            {
+              "name": "《我暂时不推荐你使用Qwen3-Coder》",
+              "description": "由\"刘小排r\"撰写，分析了当前使用Qwen3-Coder可能遇到的问题。",
+              "link": "微信文章"
+            },
+            {
+              "name": "Claude Code Spec Workflow",
+              "description": "GitHub仓库，提供一套用于处理复杂编程任务的结构化工作流。",
+              "link": "GitHub仓库"
+            }
+          ]
+        }
+      ]
+    },
+    "价格情报站": {
+      "raw": "工具/服务价格对比\n\nClaude Pro\n官方价格：$20/月\n尼日利亚区：14,900 NGN/月（约$10-12/月）\n第三方代充：-\n其他渠道：-\n注意事项：价格已包含税。选择免税区地址可降低成本。\n\nChatGPT Plus\n官方价格：$20/月\n尼日利亚区：9,900 NGN/月（约$6-8/月）\n第三方代充：-\n其他渠道：-\n注意事项：价格已包含税。\n\nClaude $100 Plan\n官方价格：$100\n尼日利亚区：100,000 NGN\n第三方代充：-\n其他渠道：-\n注意事项：尼日利亚区Claude订阅价格明显高于ChatGPT Plus。",
+      "parsed": [
+        {
+          "type": "priceTable",
+          "items": [
+            {
+              "product": "Claude Pro",
+              "officialPrice": "$20/月",
+              "thirdParty": "-",
+              "otherChannel": "尼日利亚区: 14,900 NGN/月（约$10-12/月）",
+              "notes": "价格已包含税。选择免税区地址可降低成本。",
+              "source": null
+            },
+            {
+              "product": "ChatGPT Plus",
+              "officialPrice": "$20/月",
+              "thirdParty": "-",
+              "otherChannel": "尼日利亚区: 9,900 NGN/月（约$6-8/月）",
+              "notes": "价格已包含税。",
+              "source": null
+            },
+            {
+              "product": "Claude $100 Plan",
+              "officialPrice": "$100",
+              "thirdParty": "-",
+              "otherChannel": "尼日利亚区: 100,000 NGN",
+              "notes": "尼日利亚区Claude订阅价格明显高于ChatGPT Plus。",
+              "source": null
+            }
+          ]
+        }
+      ]
+    },
+    "热门问答": {
+      "raw": "Q1: 我在做一个新产品，是自己手动做SEO和外链，还是直接购买付费服务（如startories.com）？\n问题描述： 有服务商报价$99提交60个目录，或$249/月写10篇SEO文章，这种服务靠谱吗？\n最佳答案： 建议新手先自己动手做。\n积累经验： 亲手操作可以让你积累宝贵的行业认知和实战经验，了解哪些渠道有效，哪些是坑。\n明确需求： 在不确定用户需求和产品方向的早期，付费SEO可能无法精准发力。\n成本控制： 早期可以花时间省钱，将资金用在更关键的产品开发上。\n甄别服务： 在了解基础知识后，再评估付费服务。可以要求服务商提供案例，反向学习其操作手法，并警惕\"黑帽SEO\"风险。",
+      "parsed": [
+        {
+          "question": "我在做一个新产品，是自己手动做SEO和外链，还是直接购买付费服务（如startories.com）？",
+          "description": "有服务商报价$99提交60个目录，或$249/月写10篇SEO文章，这种服务靠谱吗？",
+          "answer": "建议新手先自己动手做。\n积累经验： 亲手操作可以让你积累宝贵的行业认知和实战经验，了解哪些渠道有效，哪些是坑。\n明确需求： 在不确定用户需求和产品方向的早期，付费SEO可能无法精准发力。\n成本控制： 早期可以花时间省钱，将资金用在更关键的产品开发上。\n甄别服务： 在了解基础知识后，再评估付费服务。可以要求服务商提供案例，反向学习其操作手法，并警惕\"黑帽SEO\"风险。",
+          "source": null
+        }
+      ]
+    },
+    "风险提醒": {
+      "raw": "风险类型： AI Agent意外删除文件风险\n影响范围： 使用Claude Code、Gemini-cli等具有shell执行或文件系统访问权限工具的开发者。\n应对建议： 不要让AI自动执行高危命令。 强烈建议在AI工具执行 rm, mv, format 等命令前，将其设置为**手动确认**模式，避免因AI理解错误或Bug导致不可挽回的数据丢失。",
+      "parsed": [
+        {
+          "type": "text",
+          "text": "风险类型： AI Agent意外删除文件风险",
+          "source": null
+        },
+        {
+          "type": "text",
+          "text": "影响范围： 使用Claude Code、Gemini-cli等具有shell执行或文件系统访问权限工具的开发者。",
+          "source": null
+        },
+        {
+          "type": "text",
+          "text": "应对建议： 不要让AI自动执行高危命令。 强烈建议在AI工具执行 rm, mv, format 等命令前，将其设置为**手动确认**模式，避免因AI理解错误或Bug导致不可挽回的数据丢失。",
+          "source": null
+        }
+      ]
+    },
+    "重要时间节点": {
+      "raw": "事件： 真格基金与蚂蚁开源组织在上海举办线下活动。\n准备事项： 对AI开源项目和投资感兴趣的圈友可关注报名信息。",
+      "parsed": [
+        {
+          "event": "真格基金与蚂蚁开源组织在上海举办线下活动",
+          "preparation": "对AI开源项目和投资感兴趣的圈友可关注报名信息",
+          "source": null
+        }
+      ]
+    },
+    "今日金句": {
+      "raw": "\"建议在用ClaudeCode和Gemini-cli最好是把mv , rm 这些高危命令改成自己手动确认，不要放行让他自动执行。\"",
+      "parsed": [
+        {
+          "quote": "建议在用ClaudeCode和Gemini-cli最好是把mv , rm 这些高危命令改成自己手动确认，不要放行让他自动执行。",
+          "author": null,
+          "source": null
+        }
+      ]
+    }
+  },
+  "source": "原始文档",
+  "originalFile": "2025-07-24.md"
+}

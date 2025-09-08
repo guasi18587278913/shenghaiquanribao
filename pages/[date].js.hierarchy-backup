@@ -1,0 +1,928 @@
+import { useState, useEffect } from 'react';
+import { useRouter } from 'next/router';
+import fs from 'fs';
+import path from 'path';
+import Layout from '../components/Layout';
+import DailyHighlights from '../components/DailyHighlights';
+import HotTopics from '../components/HotTopics';
+import ToolNews from '../components/ToolNews';
+import Practice from '../components/Practice';
+import Industry from '../components/Industry';
+import QA from '../components/QA';
+import RiskWarning from '../components/RiskWarning';
+
+export default function DailyReport({ reportData, availableDates, error }) {
+  const router = useRouter();
+  const { date } = router.query;
+  const [activeSection, setActiveSection] = useState('');
+
+  // 键盘快捷键支持
+  useEffect(() => {
+    const handleKeyPress = (e) => {
+      if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') {
+        const currentIndex = availableDates.findIndex(d => d.date === date);
+        if (e.key === 'ArrowLeft' && currentIndex > 0) {
+          router.push(`/${availableDates[currentIndex - 1].date}`);
+        } else if (e.key === 'ArrowRight' && currentIndex < availableDates.length - 1) {
+          router.push(`/${availableDates[currentIndex + 1].date}`);
+        }
+      }
+    };
+
+    window.addEventListener('keydown', handleKeyPress);
+    return () => window.removeEventListener('keydown', handleKeyPress);
+  }, [date, availableDates, router]);
+
+  if (error) {
+    return (
+      <Layout availableDates={availableDates}>
+        <div className="error-container">
+          <h1>😕 找不到该日期的日报</h1>
+          <p>请选择其他日期查看</p>
+        </div>
+      </Layout>
+    );
+  }
+
+  if (!reportData) {
+    return (
+      <Layout availableDates={availableDates}>
+        <div className="loading">加载中...</div>
+      </Layout>
+    );
+  }
+
+  // 计算各板块的数量
+  const getToolNewsCount = () => {
+    if (Array.isArray(reportData.toolNews)) {
+      return reportData.toolNews.length;
+    }
+    const newTools = reportData.toolNews?.newTools?.length || 0;
+    const tips = reportData.toolNews?.tips?.length || 0;
+    return newTools + tips;
+  };
+
+  const getIndustryCount = () => {
+    if (Array.isArray(reportData.industry)) {
+      return reportData.industry.length;
+    }
+    const companies = reportData.industry?.companies?.length || 0;
+    const products = reportData.industry?.products?.length || 0;
+    const revenue = reportData.industry?.revenue?.length || 0;
+    return companies + products + revenue;
+  };
+
+  const sections = [
+    { id: 'highlights', icon: '📌', title: '今日要点', count: reportData.highlights?.length || 0 },
+    { id: 'hot-topics', icon: '🔥', title: '热门话题', count: reportData.hotTopics?.length || 0 },
+    { id: 'tools', icon: '🛠', title: '工具情报', count: getToolNewsCount() },
+    { id: 'practice', icon: '💡', title: '实战干货', count: reportData.practice?.length || 0 },
+    { id: 'industry', icon: '📊', title: '行业动态', count: getIndustryCount() },
+    { id: 'qa', icon: '💬', title: '问答精选', count: reportData.qa?.length || 0 },
+    { id: 'risk-warning', icon: '⚠️', title: '风险提示', count: reportData.riskWarning?.length || 0 }
+  ];
+
+  return (
+    <Layout 
+      availableDates={availableDates} 
+      currentDate={date}
+      sections={sections}
+      activeSection={activeSection}
+      onSectionChange={setActiveSection}
+    >
+      <div className="content">
+        {/* 今日要点 */}
+        <DailyHighlights highlights={reportData.highlights || []} />
+
+        {/* 热门话题 */}
+        <HotTopics data={reportData.hotTopics} />
+
+        {/* 工具情报 */}
+        <ToolNews data={reportData.toolNews} />
+
+        {/* 实战干货 */}
+        <Practice data={reportData.practice} />
+
+        {/* 行业动态 */}
+        <Industry data={reportData.industry} />
+
+        {/* 问答精选 */}
+        <QA data={reportData.qa} />
+
+        {/* 风险提醒 */}
+        <RiskWarning data={reportData.riskWarning} />
+      </div>
+
+      <style jsx>{`
+        .content {
+          flex: 1;
+          min-width: 0;
+        }
+
+        .section {
+          background: white;
+          border-radius: 16px;
+          padding: 24px;
+          margin-bottom: 20px;
+          border: 1px solid #e5e7eb;
+          scroll-margin-top: 90px;
+          transition: all 0.2s ease;
+        }
+
+        .section:hover {
+          box-shadow: 0 4px 6px rgba(0, 0, 0, 0.07);
+        }
+
+        .section-header {
+          display: flex;
+          align-items: center;
+          gap: 12px;
+          margin-bottom: 20px;
+          padding-bottom: 16px;
+          border-bottom: 1px solid #e5e7eb;
+        }
+
+        .section-icon {
+          font-size: 24px;
+        }
+
+        .section-title {
+          font-size: 20px;
+          font-weight: 700;
+          color: #111827;
+          flex: 1;
+        }
+
+        .highlights-list {
+          display: flex;
+          flex-direction: column;
+          gap: 12px;
+        }
+
+        .highlight-item {
+          display: flex;
+          align-items: flex-start;
+          gap: 12px;
+          padding: 12px;
+          background: #f3f4f6;
+          border-radius: 8px;
+          font-size: 15px;
+          color: #4b5563;
+          line-height: 1.5;
+          transition: all 0.2s ease;
+        }
+
+        .highlight-item:hover {
+          background: #f8f9fa;
+          transform: translateX(4px);
+        }
+
+        .highlight-bullet {
+          color: #579d8d;
+          font-weight: 700;
+          flex-shrink: 0;
+        }
+
+        .error-container, .loading {
+          text-align: center;
+          padding: 80px 20px;
+          color: #6b7280;
+        }
+
+        .error-container h1 {
+          font-size: 48px;
+          margin-bottom: 20px;
+        }
+      `}</style>
+    </Layout>
+  );
+}
+
+// 服务端渲染 - 获取静态路径
+export async function getStaticPaths() {
+  const dataDir = path.join(process.cwd(), 'data');
+  let paths = [];
+
+  try {
+    const indexPath = path.join(dataDir, 'index.json');
+    const indexData = JSON.parse(fs.readFileSync(indexPath, 'utf8'));
+    
+    paths = indexData.reports.map(report => ({
+      params: { date: report.date }
+    }));
+  } catch (error) {
+    console.error('Error reading index.json:', error);
+  }
+
+  return {
+    paths,
+    fallback: false // 静态导出模式只支持预定义路径
+  };
+}
+
+// 数据转换函数
+function transformReportData(rawData) {
+  if (!rawData || !rawData.sections) {
+    return null;
+  }
+
+  const sections = rawData.sections;
+  
+  // 提取今日要点 - 按主题分组
+  const highlights = [];
+  // 寻找以日报标题开头的section，这通常包含今日要点
+  const todaySection = sections['今日要点'] || sections['📌 今日要点'] ||
+                       Object.keys(sections).find(key => key.includes('AI日报')) ? sections[Object.keys(sections).find(key => key.includes('AI日报'))] : null;
+  if (todaySection && todaySection.parsed) {
+    // 检查是否是新的highlight格式（type: "highlight"）
+    const hasHighlightFormat = todaySection.parsed.some(item => item.type === 'highlight');
+    
+    if (hasHighlightFormat) {
+      // 处理新的highlight格式
+      todaySection.parsed.forEach(item => {
+        if (item.type === 'highlight') {
+          highlights.push({
+            title: item.title,
+            items: item.items || []
+          });
+        }
+      });
+    } else {
+      // 处理旧格式
+      let currentGroup = null;
+      
+      todaySection.parsed.forEach(item => {
+        if (item.type === 'topic') {
+          // 处理topic类型的数据
+          highlights.push({
+            title: item.title,
+            items: item.items.map(subItem => subItem.text)
+          });
+        } else if (item.type === 'list' && item.prefix && item.text) {
+          // 这是一个主要板块
+          currentGroup = {
+            title: item.text,
+            items: []
+          };
+          highlights.push(currentGroup);
+        } else if (item.type === 'paragraph' && item.text) {
+          // 检查是否是新的要点标题（以**开头且包含：）
+          const match = item.text.match(/^\*\*(.*?)\*\*[：:](.*)/);
+          if (match) {
+            // 创建新的要点组
+            const newGroup = {
+              title: match[1],
+              items: [match[2]]
+            };
+            highlights.push(newGroup);
+            currentGroup = newGroup; // 更新当前组
+          } else if (currentGroup) {
+            // 这是当前板块的子项
+            currentGroup.items.push(item.text);
+          } else {
+            // 作为独立要点处理
+            highlights.push({
+              title: `要点 ${highlights.length + 1}`,
+              items: [item.text]
+            });
+          }
+        }
+      });
+    }
+  }
+
+  // 提取热门话题
+  const hotTopics = [];
+  const hotTopicSection = sections['热门话题'] || sections['🔥 热门话题'];
+  if (hotTopicSection && hotTopicSection.parsed) {
+    // 检查是否是结构化的topic格式
+    const hasTopicFormat = hotTopicSection.parsed.some(item => item.type === 'topic');
+    
+    if (hasTopicFormat) {
+      // 处理结构化的topic格式
+      hotTopicSection.parsed.forEach(item => {
+        if (item.type === 'topic') {
+          const title = item.title?.replace(/^\*\*/, '').replace(/\*\*$/, '') || '热门话题';
+          const content = item.items?.map(subItem => subItem.text).join('\n') || '';
+          
+          // 过滤掉无意义的标题
+          const cleanTitle = title.replace(/[：:*]/g, '').trim();
+          const invalidTitles = ['解决方案', '用户观点', '关键数据', '用户反馈', '关键对比', '重要观点', '核心内容'];
+          if (title.length > 3 && !invalidTitles.includes(cleanTitle)) {
+            hotTopics.push({
+              title: title,
+              content: content,
+              core: content,
+              quote: '',
+              source: item.source || ''
+            });
+          }
+        }
+      });
+    } else {
+      // 处理扁平化的text格式
+      let currentTopic = null;
+      let currentSection = '';
+      let quotesBuffer = [];
+      
+      hotTopicSection.parsed.forEach((item, index) => {
+        if (!item.text) return;
+        
+        const text = item.text.trim();
+        
+        // 检查是否是新话题开始 - 更智能的识别
+        const isNewTopic = (
+          // 标准格式：以数字开头的话题标题
+          (item.prefix && /^\d+\./.test(item.prefix)) ||
+          // 话题前缀
+          text.startsWith('话题：') ||
+          // 中文冒号结尾，且不是常见的子标题
+          (text.match(/^[^：]*：[^：]*$/) && 
+           !text.startsWith('核心内容：') && 
+           !text.startsWith('关键数据：') && 
+           !text.startsWith('重要观点：') && 
+           !text.startsWith('来源：') && 
+           !text.startsWith('金句：') &&
+           !text.startsWith('核心：') &&
+           text.length > 8) || // 话题标题通常较长
+          // 英文冒号结尾的标题格式
+          (text.match(/^[^:]*:[^:]*$/) && 
+           !text.startsWith('核心:') && 
+           !text.startsWith('来源:') &&
+           text.length > 8)
+        );
+        
+        if (isNewTopic) {
+          // 保存之前的话题
+          if (currentTopic) {
+            if (quotesBuffer.length > 0) {
+              currentTopic.quote = quotesBuffer.join('\n');
+              quotesBuffer = [];
+            }
+            hotTopics.push(currentTopic);
+          }
+          
+          // 创建新话题
+          let topicTitle;
+          if (text.startsWith('话题：')) {
+            topicTitle = text.replace('话题：', '').trim();
+          } else {
+            const colonIndex = text.indexOf('：') !== -1 ? text.indexOf('：') : text.indexOf(':');
+            topicTitle = colonIndex !== -1 ? text.substring(0, colonIndex).trim() : text;
+          }
+          
+          currentTopic = {
+            title: topicTitle,
+            content: text,
+            core: '',
+            quote: '',
+            source: ''
+          };
+          currentSection = '';
+        } 
+        // 处理话题的子内容
+        else if (currentTopic) {
+          if (text.startsWith('核心内容：') || text.startsWith('核心：')) {
+            currentTopic.core = text.replace(/^(核心内容：|核心：)/, '').trim();
+            currentSection = '';
+          } else if (text.startsWith('关键数据：')) {
+            currentTopic.content += '\n' + text;
+            currentSection = '';
+          } else if (text.startsWith('重要观点：') || text === '重要观点：') {
+            currentSection = 'quotes';
+          } else if (text.startsWith('金句：')) {
+            currentTopic.quote = text.replace('金句：', '').trim();
+            currentSection = '';
+          } else if (text.startsWith('来源：')) {
+            currentTopic.source = text.replace('来源：', '').trim();
+            currentSection = '';
+          } else if (currentSection === 'quotes' && (text.startsWith('"') || text.startsWith('「'))) {
+            quotesBuffer.push(text);
+          } else if (item.type === 'paragraph' && text.length > 20) {
+            // 段落内容添加到核心内容
+            if (!currentTopic.core) {
+              currentTopic.core = text;
+            } else {
+              currentTopic.core += '\n' + text;
+            }
+          }
+        } 
+        // 如果没有当前话题且这是一个有意义的内容，创建新话题
+        else if (text.length > 15 && 
+                 !text.match(/^(核心内容|关键数据|重要观点|来源|金句)[:：]/) &&
+                 !text.startsWith('>') && // 过滤引用内容
+                 !text.startsWith('"') && // 过滤直接引语
+                 !text.startsWith('「')) { // 过滤中文引语
+          const title = text.length > 50 ? text.substring(0, 30) + '...' : text;
+          hotTopics.push({
+            title: title,
+            content: text,
+            core: '',
+            quote: '',
+            source: ''
+          });
+        }
+      });
+      
+      // 添加最后一个话题
+      if (currentTopic) {
+        if (quotesBuffer.length > 0) {
+          currentTopic.quote = quotesBuffer.join('\n');
+        }
+        hotTopics.push(currentTopic);
+      }
+      
+      // 过滤和清理话题
+      const filteredTopics = hotTopics.filter(topic => {
+        // 过滤掉无效的话题
+        const invalidTitles = ['核心内容', '重要观点', '关键数据', '来源', '金句', '核心'];
+        return topic.title.length > 3 && !invalidTitles.includes(topic.title.trim());
+      });
+      
+      // 如果过滤后话题太少，但原始数据很多，说明可能是特殊格式，保留部分
+      if (filteredTopics.length === 0 && hotTopics.length > 0) {
+        hotTopics.slice(0, Math.min(3, hotTopics.length)).forEach(topic => {
+          filteredTopics.push(topic);
+        });
+      }
+      
+      hotTopics.length = 0;
+      hotTopics.push(...filteredTopics);
+    }
+  }
+
+  // 提取工具情报
+  const toolNews = {
+    newTools: [],
+    tips: []
+  };
+  const toolSection = sections['工具情报'] || sections['🛠 工具情报'];
+  if (toolSection && toolSection.parsed) {
+    // 检查是否是新的结构化格式
+    const hasStructuredFormat = toolSection.parsed.some(item => item.type === 'section');
+    
+    if (hasStructuredFormat) {
+      // 处理新的结构化格式
+      toolSection.parsed.forEach(section => {
+        if (section.type === 'section' && section.items) {
+          section.items.forEach(item => {
+            if (item.type === 'tool') {
+              toolNews.newTools.push({
+                name: item.name,
+                description: item.description || '',
+                usage: item.usage || '',
+                feedback: item.feedback || [],
+                category: 'new'
+              });
+            } else if (item.type === 'trend') {
+              // 处理趋势信息，转换为工具条目
+              toolNews.newTools.push({
+                name: item.title,
+                description: item.description || '',
+                combinations: item.combinations || [],
+                feedback: item.feedback || [],
+                category: 'trend'
+              });
+            } else if (item.type === 'problem-solution') {
+              // 处理问题解决方案，转换为技巧条目
+              toolNews.tips.push({
+                title: '实用技巧与问题解决',
+                content: `问题：${item.problem}\\n解决过程：${item.process}\\n知识点：${item.insight}`,
+                solutions: item.solutions || [],
+                category: 'tip'
+              });
+            }
+          });
+        }
+      });
+    } else {
+      // 处理旧格式
+      toolSection.parsed.forEach(item => {
+        if (item.text) {
+          if (item.text.includes('新发现:**')) {
+            const toolName = item.text.split('新发现:**')[1]?.split('**')[0];
+            const description = item.text.split('**')[2] || item.text;
+            toolNews.newTools.push({
+              name: toolName || '新工具',
+              description: description.replace(/^ - /, ''),
+              category: 'new'
+            });
+          } else if (item.text.includes('使用技巧:**')) {
+            const toolName = item.text.split('使用技巧:**')[1]?.split('**')[0];
+            const description = item.text.split('**')[2] || item.text;
+            toolNews.tips.push({
+              name: toolName || '工具技巧',
+              description: description.replace(/^ - /, ''),
+              category: 'tip'
+            });
+          }
+        }
+      });
+    }
+  }
+  
+  // 如果主section没有内容，尝试从子章节提取
+  if (toolNews.newTools.length === 0 && toolNews.tips.length === 0) {
+    Object.keys(sections).forEach(key => {
+      // 寻找工具情报相关的子章节
+      if (key.includes('工具') || key.includes('推荐') || key.includes('服务商') || key.includes('平台') || 
+          key.includes('API') || key.includes('使用') || key.includes('Lovable')) {
+        const section = sections[key];
+        if (section && section.parsed && section.parsed.length > 0) {
+          const content = section.parsed
+            .map(item => item.text)
+            .filter(text => text)
+            .join(' ');
+          
+          if (content) {
+            toolNews.newTools.push({
+              name: key,
+              description: content,
+              category: 'general'
+            });
+          }
+        }
+      }
+    });
+  }
+  
+  // 提取实战干货
+  const practice = [];
+  const practiceSection = sections['实战干货'] || sections['💡 实战干货'];
+  if (practiceSection && practiceSection.parsed) {
+    let currentPractice = null;
+    
+    practiceSection.parsed.forEach(item => {
+      if (!item.text) return;
+      
+      // 检查是否是新的场景开始（用 - 开头的列表项）
+      if (item.type === 'list' && item.prefix === '-' && item.text.startsWith('场景：')) {
+        if (currentPractice) {
+          practice.push(currentPractice);
+        }
+        currentPractice = {
+          title: item.text.replace('场景：', '').trim(),
+          scene: item.text.replace('场景：', '').trim(),
+          method: '',
+          result: '',
+          source: ''
+        };
+      } 
+      // 处理段落类型的内容
+      else if (item.type === 'paragraph' && item.text) {
+        if (currentPractice) {
+          if (item.text.startsWith('方法：')) {
+            currentPractice.method = item.text.replace('方法：', '').trim();
+          } else if (item.text.startsWith('结果：')) {
+            currentPractice.result = item.text.replace('结果：', '').trim();
+          } else if (item.text.startsWith('来源：')) {
+            currentPractice.source = item.text.replace('来源：', '').trim();
+          } else if (!currentPractice.method && item.text.length > 10) {
+            // 如果没有明确的方法字段，将段落内容作为方法
+            currentPractice.method = item.text;
+          }
+        } else {
+          // 如果没有当前实践，可能是独立的内容，创建新的实践项
+          practice.push({
+            title: '实战技巧',
+            scene: '',
+            method: item.text,
+            result: '',
+            source: ''
+          });
+        }
+      }
+    });
+    
+    if (currentPractice) {
+      practice.push(currentPractice);
+    }
+  }
+  
+  // 如果主section没有内容，尝试从子章节提取
+  if (practice.length === 0) {
+    Object.keys(sections).forEach(key => {
+      // 寻找实战干货相关的子章节
+      if (key.includes('Cursor') || key.includes('技巧') || key.includes('优化') || key.includes('配置') || 
+          key.includes('部署') || key.includes('策略') || key.includes('方法') || key.includes('指南')) {
+        const section = sections[key];
+        if (section && section.parsed && section.parsed.length > 0) {
+          const content = section.parsed
+            .map(item => item.text)
+            .filter(text => text)
+            .join(' ');
+          
+          if (content) {
+            practice.push({
+              title: key,
+              content: content,
+              scene: '',
+              method: content,
+              result: '',
+              source: ''
+            });
+          }
+        }
+      }
+    });
+  }
+  
+  // 提取行业动态
+  const industry = {
+    companies: [],
+    products: [],
+    revenue: []
+  };
+  const industrySection = sections['行业动态'] || sections['📊 行业动态'];
+  if (industrySection && industrySection.parsed) {
+    // 检查是否包含AI服务稳定性和地缘政治影响的结构化内容
+    let currentCategory = null;
+    let categoryItems = {
+      'AI服务稳定性': [],
+      '地缘政治影响': []
+    };
+    
+    industrySection.parsed.forEach(item => {
+      if (item.type === 'paragraph' && item.text) {
+        // 检查是否是分类标题
+        if (item.text.includes('**AI服务稳定性**')) {
+          currentCategory = 'AI服务稳定性';
+        } else if (item.text.includes('**地缘政治影响**')) {
+          currentCategory = '地缘政治影响';
+        }
+      } else if (item.type === 'list' && item.text && currentCategory) {
+        // 将列表项添加到当前分类
+        categoryItems[currentCategory].push(item.text);
+      } else if (item.text) {
+        // 处理其他格式的内容
+        if (item.text.includes('新产品:') || item.text.includes('新产品：') || item.text.includes('产品:') || item.text.includes('产品：')) {
+          const splitChar = item.text.includes('：') ? '：' : ':';
+          industry.products.push({
+            name: item.text.split(splitChar)[1]?.trim() || '新产品',
+            description: item.text,
+            impact: 'high'
+          });
+        } else if (item.text.includes('工具更新:') || item.text.includes('工具更新：') || item.text.includes('平台动态:') || item.text.includes('平台动态：')) {
+          let name = '未知公司';
+          const match = item.text.match(/\*\*(.*?)\*\*/);
+          if (match) {
+            name = match[1];
+          }
+          industry.companies.push({
+            company: name,
+            news: item.text,
+            action: 'update'
+          });
+        }
+      }
+    });
+    
+    // 将分类好的内容添加到companies数组
+    Object.keys(categoryItems).forEach(category => {
+      if (categoryItems[category].length > 0) {
+        industry.companies.push({
+          company: category,
+          news: categoryItems[category].join('\n'),
+          action: 'trend'
+        });
+      }
+    });
+    
+    // 如果没有匹配到特定格式，处理通用段落格式
+    if (industry.companies.length === 0 && industry.products.length === 0) {
+      industrySection.parsed.forEach((item, index) => {
+        if (item.type === 'paragraph' && item.text) {
+          // 提取段落中的主题（如果有**标记）
+          const match = item.text.match(/\*\*(.*?)\*\*：(.*)/);
+          if (match) {
+            const title = match[1];
+            const content = match[2];
+            industry.companies.push({
+              company: title,
+              news: content,
+              action: 'general'
+            });
+          } else {
+            // 如果没有明确主题，使用通用标题
+            industry.companies.push({
+              company: `行业动态 ${index + 1}`,
+              news: item.text,
+              action: 'general'
+            });
+          }
+        }
+      });
+    }
+  }
+  
+  // 如果主section没有内容，尝试从子章节提取
+  if (industry.companies.length === 0 && industry.products.length === 0) {
+    // 专门处理AI服务稳定性和地缘政治影响
+    const aiServiceSection = sections['AI服务稳定性'];
+    const geopoliticsSection = sections['地缘政治影响'];
+    
+    if (aiServiceSection && aiServiceSection.parsed && aiServiceSection.parsed.length > 0) {
+      const items = aiServiceSection.parsed
+        .filter(item => item.type === 'list' && item.text)
+        .map(item => item.text);
+      
+      if (items.length > 0) {
+        industry.companies.push({
+          company: 'AI服务稳定性',
+          news: items.join('\n'),
+          action: 'trend'
+        });
+      }
+    }
+    
+    if (geopoliticsSection && geopoliticsSection.parsed && geopoliticsSection.parsed.length > 0) {
+      const items = geopoliticsSection.parsed
+        .filter(item => item.type === 'list' && item.text)
+        .map(item => item.text);
+      
+      if (items.length > 0) {
+        industry.companies.push({
+          company: '地缘政治影响',
+          news: items.join('\n'),
+          action: 'trend'
+        });
+      }
+    }
+    
+    // 处理其他相关子章节
+    Object.keys(sections).forEach(key => {
+      if (key !== 'AI服务稳定性' && key !== '地缘政治影响' &&
+          (key.includes('技术') || key.includes('突破') || key.includes('发展') || key.includes('趋势') || 
+           key.includes('资源') || key.includes('分享') || key.includes('学习') || key.includes('生成') ||
+           key.includes('竞争') || key.includes('生态') || key.includes('市场'))) {
+        const section = sections[key];
+        if (section && section.parsed && section.parsed.length > 0) {
+          const content = section.parsed
+            .map(item => item.text)
+            .filter(text => text)
+            .join(' ');
+          
+          if (content) {
+            industry.companies.push({
+              company: key,
+              news: content,
+              action: 'innovation'
+            });
+          }
+        }
+      }
+    });
+  }
+
+  // 提取问答精选
+  const qa = [];
+  const qaSection = sections['问答精选'] || sections['💬 问答精选'] || sections['❓ 热门问答'] || sections['💰 价格情报站'];
+  if (qaSection && qaSection.parsed) {
+    let currentQA = null;
+    qaSection.parsed.forEach(item => {
+      if (item.text && (item.text.startsWith('**Q') || item.text.startsWith('Q'))) {
+        if (currentQA) {
+          qa.push(currentQA);
+        }
+        // 提取问题文本
+        let questionText = item.text;
+        const questionMatch = item.text.match(/^(Q\d*:?\s*)(.*)/);
+        if (questionMatch) {
+          questionText = questionMatch[2];
+        }
+        currentQA = {
+          question: questionText.replace(/^\*\*/, '').replace(/\*\*$/, ''),
+          answer: '',
+          source: ''
+        };
+      } else if (currentQA && item.text) {
+        if (item.text.startsWith('A:') || item.text.startsWith('最佳答案:') || item.text.startsWith('问题描述:')) {
+          if (item.text.startsWith('问题描述:')) {
+            currentQA.description = item.text.replace(/^问题描述:\s*/, '');
+          } else {
+            currentQA.answer += (currentQA.answer ? '\n' : '') + item.text.replace(/^(A:|最佳答案:)\s*/, '');
+          }
+        } else if (!item.text.startsWith('Q')) {
+          // 其他非问题的文本都作为答案的一部分
+          currentQA.answer += (currentQA.answer ? '\n' : '') + item.text;
+        }
+      }
+    });
+    if (currentQA) {
+      qa.push(currentQA);
+    }
+  }
+
+  // 提取风险提示
+  const riskWarning = [];
+  const riskSection = sections['风险提示'] || sections['⚠️ 风险提示'] || sections['🚨 风险提醒'];
+  if (riskSection && riskSection.parsed) {
+    let currentRisk = null;
+    riskSection.parsed.forEach(item => {
+      if (item.text) {
+        // 检查中文冒号和英文冒号
+        if (item.text.startsWith('风险类型:') || item.text.startsWith('风险类型：')) {
+          if (currentRisk) {
+            riskWarning.push(currentRisk);
+          }
+          const riskType = item.text.replace(/^风险类型[：:]/, '').trim();
+          currentRisk = {
+            type: riskType,
+            title: riskType,
+            level: 'high',
+            severity: 'high',
+            content: '',
+            description: '',
+            impact: '', 
+            suggestion: ''
+          };
+        } else if (currentRisk) {
+          if (item.text.startsWith('影响范围:') || item.text.startsWith('影响范围：')) {
+            currentRisk.impact = item.text.replace(/^影响范围[：:]/, '').trim();
+          } else if (item.text.startsWith('应对建议:') || item.text.startsWith('应对建议：')) {
+            currentRisk.suggestion = item.text.replace(/^应对建议[：:]/, '').trim();
+            currentRisk.description = currentRisk.suggestion; // 组件使用description字段
+          } else {
+            // 其他内容添加到描述中
+            if (currentRisk.description) {
+              currentRisk.description += '\\n' + item.text;
+            } else {
+              currentRisk.content += (currentRisk.content ? '\\n' : '') + item.text;
+              if (!currentRisk.description) {
+                currentRisk.description = item.text;
+              }
+            }
+          }
+        }
+      }
+    });
+    if (currentRisk) {
+      riskWarning.push(currentRisk);
+    }
+  }
+
+  return {
+    date: rawData.date,
+    title: rawData.title || '',
+    description: rawData.description || rawData.summary || '',
+    highlights,
+    hotTopics,
+    toolNews,
+    practice,
+    industry,
+    qa,
+    riskWarning
+  };
+}
+
+// 服务端渲染 - 获取静态属性
+export async function getStaticProps({ params }) {
+  const { date } = params;
+  const dataDir = path.join(process.cwd(), 'data');
+
+  try {
+    // 读取可用日期列表
+    const indexPath = path.join(dataDir, 'index.json');
+    const indexData = JSON.parse(fs.readFileSync(indexPath, 'utf8'));
+    const availableDates = indexData.reports;
+
+    // 读取具体日期的数据
+    const reportPath = path.join(dataDir, `${date}.json`);
+    
+    if (!fs.existsSync(reportPath)) {
+      return {
+        props: {
+          error: true,
+          availableDates,
+        }
+      };
+    }
+
+    const rawReportData = JSON.parse(fs.readFileSync(reportPath, 'utf8'));
+    const reportData = transformReportData(rawReportData);
+
+    if (!reportData) {
+      return {
+        props: {
+          error: true,
+          availableDates,
+        }
+      };
+    }
+
+    return {
+      props: {
+        reportData,
+        availableDates,
+      },
+    };
+  } catch (error) {
+    console.error('Error loading report data:', error);
+    return {
+      props: {
+        error: true,
+        availableDates: [],
+      },
+    };
+  }
+}

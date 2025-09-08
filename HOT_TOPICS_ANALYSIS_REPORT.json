@@ -1,0 +1,386 @@
+{
+  "summary": {
+    "totalFiles": 68,
+    "goodFiles": 57,
+    "problemFiles": 11,
+    "successRate": "83.8%"
+  },
+  "problemFiles": [
+    {
+      "date": "2025-05-23",
+      "extractedCount": 0,
+      "issues": [
+        "无法解析出任何热点"
+      ],
+      "rawAnalysis": {
+        "hasParsed": true,
+        "parsedCount": 0,
+        "hasRaw": false,
+        "rawLength": 0,
+        "qMatches": 0,
+        "paraMatches": 0
+      },
+      "markdownAnalysis": {
+        "path": "/Users/yadong/Desktop/产品开发/AI日报可视化/历史日报整理/原始文档/2025-05-23.md",
+        "count": 0,
+        "pattern": "未找到热点段落",
+        "content": "今日（5月23日）为AI编程交流群的开营预热与破冰日，两大群组气氛活跃。学员们的核心讨论围绕着课程的开营仪式、学习工具的准备（特别是Dia浏览器、Cursor、Claude账号）、海外环境配置（如Google账号、X账号注册）以及硬件选择（Mac系列电脑讨论热烈）。社群管理员及助教团队正式亮相，并组织了破冰自我介绍活动，大量学员积极参与，分享了各自的背景、学习目标以及能提供的资源与需求，为后续的互..."
+      },
+      "extractedTopics": [
+        {
+          "title": "热点 1",
+          "contentLength": 4
+        },
+        {
+          "title": "热点 2",
+          "contentLength": 4
+        },
+        {
+          "title": "热点 3",
+          "contentLength": 4
+        }
+      ]
+    },
+    {
+      "date": "2025-05-24",
+      "extractedCount": 0,
+      "issues": [
+        "无法解析出任何热点"
+      ],
+      "rawAnalysis": {
+        "hasParsed": true,
+        "parsedCount": 0,
+        "hasRaw": false,
+        "rawLength": 0,
+        "qMatches": 0,
+        "paraMatches": 0
+      },
+      "markdownAnalysis": {
+        "path": "/Users/yadong/Desktop/产品开发/AI日报可视化/历史日报整理/原始文档/2025-05-24.md",
+        "count": 0,
+        "pattern": "未找到热点段落",
+        "content": "群聊概览】\n今日两大AI编程交流群学员热情高涨，围绕环境配置、账号注册、工具选用与实践、API对接等核心议题展开了热烈讨论与互助。项目方面，学员们积极动手实践第一课内容，“吵架包赢”成为热门练手项目，并涌现出如“记忆翻卡游戏”、“财富游戏”、“心理按摩师”、“海王捞鱼”、“AI编程提示词生成器”等创意应用。技术探讨主要集中在原型工具（特别是Bolt的Token消耗、报错问题及Lovable/V0的..."
+      },
+      "extractedTopics": [
+        {
+          "title": "热点 1",
+          "contentLength": 4
+        },
+        {
+          "title": "热点 2",
+          "contentLength": 4
+        },
+        {
+          "title": "热点 3",
+          "contentLength": 4
+        }
+      ]
+    },
+    {
+      "date": "2025-05-25",
+      "extractedCount": 0,
+      "issues": [
+        "无法解析出任何热点"
+      ],
+      "rawAnalysis": {
+        "hasParsed": true,
+        "parsedCount": 0,
+        "hasRaw": false,
+        "rawLength": 0,
+        "qMatches": 0,
+        "paraMatches": 0
+      },
+      "markdownAnalysis": {
+        "path": "/Users/yadong/Desktop/产品开发/AI日报可视化/历史日报整理/原始文档/2025-05-25.md",
+        "count": 0,
+        "pattern": "未找到热点段落",
+        "content": "【群聊概览】\n今日两大AI编程交流群热度持续，学员们围绕AI工具的选购与配置、项目开发实践、API调用及账号问题进行了深入的交流和积极的互助。项目方面，“吵架包赢”系列应用依旧是热门主题，同时涌现了如“AI面试官”、“图片编辑器”、“哄女友助手”、“末日生存游戏”、“美国地址生成器”以及更为实用向的“中小学生课堂点名系统”、“JSON转Dart代码生成器”等多样化作品。技术探讨重点集中在前端原型工..."
+      },
+      "extractedTopics": [
+        {
+          "title": "热点 1",
+          "contentLength": 4
+        },
+        {
+          "title": "热点 2",
+          "contentLength": 4
+        },
+        {
+          "title": "热点 3",
+          "contentLength": 4
+        }
+      ]
+    },
+    {
+      "date": "2025-06-04",
+      "extractedCount": 2,
+      "issues": [
+        "热点数量不足，只解析出2个"
+      ],
+      "rawAnalysis": {
+        "hasParsed": true,
+        "parsedCount": 2,
+        "hasRaw": true,
+        "rawLength": 78,
+        "qMatches": 0,
+        "paraMatches": 1
+      },
+      "markdownAnalysis": {
+        "path": "/Users/yadong/Desktop/产品开发/AI日报可视化/历史日报整理/原始文档/2025-06-04.md",
+        "count": 0,
+        "pattern": "未找到热点段落",
+        "content": "今日【交流1群】和【交流2群】讨论热烈，学员们在项目开发、技术攻坚、工具选择和经验心态等多个层面进行了深度交流。禁言群主要用于发布官方通知和作业进度。\n\n项目分享方面，学员们展示了多个创意应用，从文案生成到视频内容聚合，体现了丰富的想象力和执行力。技术讨论依旧是核心，API 的选择、调用与调试，Vercel 的部署问题，以及支付流程的打通是今日的讨论热点。此外，关于开发工作流、AI 工具使用技巧和..."
+      },
+      "extractedTopics": [
+        {
+          "title": "**Q：如何优化AI编程工具的使用效果？**",
+          "contentLength": 22
+        },
+        {
+          "title": "A：**持续学习和实践是关键。** 结合项目实际需求，不断调整和优化工具配置，积极参与社群讨论获取最新经验。",
+          "contentLength": 54
+        }
+      ]
+    },
+    {
+      "date": "2025-06-16",
+      "extractedCount": 2,
+      "issues": [
+        "热点数量不足，只解析出2个"
+      ],
+      "rawAnalysis": {
+        "hasParsed": true,
+        "parsedCount": 2,
+        "hasRaw": true,
+        "rawLength": 72,
+        "qMatches": 0,
+        "paraMatches": 1
+      },
+      "markdownAnalysis": {
+        "path": "/Users/yadong/Desktop/产品开发/AI日报可视化/历史日报整理/原始文档/2025-06-16.md",
+        "count": 0,
+        "pattern": "未找到热点段落",
+        "content": "今日两个交流群讨论氛围浓厚，内容覆盖从产品构思、项目分享到具体的技术实现、再到市场推广的全链路。学员们不仅积极分享了自己开发的AI工具（如AI图表生成、IP纯净度检测、风格化图片生成器），还就开发中遇到的具体技术难题进行了深入探讨，并共享了大量优质资源和解决方案。\n\n技术讨论方面，**Vercel部署超时**、**Supabase数据库与认证**、**支付渠道Creem审核**是三大核心痛点，并涌..."
+      },
+      "extractedTopics": [
+        {
+          "title": "**Q：如何提升项目的商业化潜力？**",
+          "contentLength": 19
+        },
+        {
+          "title": "A：**重点关注用户需求和市场验证。** 技术实现只是基础，真正的价值在于解决实际问题和创造用户价值。",
+          "contentLength": 51
+        }
+      ]
+    },
+    {
+      "date": "2025-07-08",
+      "extractedCount": 0,
+      "issues": [
+        "无法解析出任何热点"
+      ],
+      "rawAnalysis": {
+        "hasParsed": true,
+        "parsedCount": 0,
+        "hasRaw": false,
+        "rawLength": 0,
+        "qMatches": 0,
+        "paraMatches": 0
+      },
+      "markdownAnalysis": {
+        "path": "/Users/yadong/Desktop/产品开发/AI日报可视化/历史日报整理/原始文档/2025-07-08.md",
+        "count": 0,
+        "pattern": "未找到热点段落",
+        "content": "- 群聊概述：今日讨论聚焦于AI编程工具的实战对比，特别是新工具Augment的崛起对Cursor和Claude Code构成了挑战。此外，社区深入探讨了项目迁移、成本优化和流量获取等核心实战问题，并分享了大量可复用的技术解决方案和行业洞察。\n\n\n🔥 今日热点 TOP 3\n\nAI编程助手“三国杀”：新秀Augment挑战Cursor与Claude Code\n  核心内容： 社区成员对AI编程工具..."
+      },
+      "extractedTopics": [
+        {
+          "title": "热点 1",
+          "contentLength": 4
+        },
+        {
+          "title": "热点 2",
+          "contentLength": 4
+        },
+        {
+          "title": "热点 3",
+          "contentLength": 4
+        }
+      ]
+    },
+    {
+      "date": "2025-07-09",
+      "extractedCount": 0,
+      "issues": [
+        "无法解析出任何热点"
+      ],
+      "rawAnalysis": {
+        "hasParsed": true,
+        "parsedCount": 0,
+        "hasRaw": false,
+        "rawLength": 0,
+        "qMatches": 0,
+        "paraMatches": 0
+      },
+      "markdownAnalysis": {
+        "path": "/Users/yadong/Desktop/产品开发/AI日报可视化/历史日报整理/原始文档/2025-07-09.md",
+        "count": 0,
+        "pattern": "未找到热点段落",
+        "content": "今日热点 TOP 3\n\nCursor 性能危机引发“用脚投票”，开发者转向 Claude Code\n  核心内容：今日群内大量开发者反馈 AI 编程助手 Cursor 出现严重性能问题，包括响应缓慢、分析错误不准确、智力下降等。许多用户表示，Cursor 无法解决的问题，转而使用 Gemini 网页版或直接使用 Claude Code 却能迅速定位并解决。这引发了一场关于主力编程工具的“大迁移”讨..."
+      },
+      "extractedTopics": [
+        {
+          "title": "热点 1",
+          "contentLength": 4
+        },
+        {
+          "title": "热点 2",
+          "contentLength": 4
+        },
+        {
+          "title": "热点 3",
+          "contentLength": 4
+        }
+      ]
+    },
+    {
+      "date": "2025-07-24",
+      "extractedCount": 0,
+      "issues": [
+        "无法解析出任何热点"
+      ],
+      "rawAnalysis": {
+        "hasParsed": true,
+        "parsedCount": 0,
+        "hasRaw": false,
+        "rawLength": 0,
+        "qMatches": 0,
+        "paraMatches": 0
+      },
+      "markdownAnalysis": {
+        "path": "/Users/yadong/Desktop/产品开发/AI日报可视化/历史日报整理/原始文档/2025-07-24.md",
+        "count": 0,
+        "pattern": "未找到热点段落",
+        "content": "🔥 今日热点 TOP 3\n\nChatGPT桌面端灰度测试“代理模式”，AI Agent能力再升级\n  核心内容： OpenAI在ChatGPT桌面端向部分Plus用户灰度推送了全新的“代理（Agent）模式”。该功能允许AI直接操作用户的电脑，如控制浏览器进行搜索、操作表格等，实现了更深度的任务自动化。用户反馈该功能非常强大，是向通用型AI Agent迈出的重要一步，类似于一个更通用的Deep ..."
+      },
+      "extractedTopics": [
+        {
+          "title": "热点 1",
+          "contentLength": 4
+        },
+        {
+          "title": "热点 2",
+          "contentLength": 4
+        },
+        {
+          "title": "热点 3",
+          "contentLength": 4
+        }
+      ]
+    },
+    {
+      "date": "2025-07-25",
+      "extractedCount": 0,
+      "issues": [
+        "无法解析出任何热点"
+      ],
+      "rawAnalysis": {
+        "hasParsed": true,
+        "parsedCount": 0,
+        "hasRaw": false,
+        "rawLength": 0,
+        "qMatches": 0,
+        "paraMatches": 0
+      },
+      "markdownAnalysis": null,
+      "extractedTopics": [
+        {
+          "title": "热点 1",
+          "contentLength": 4
+        },
+        {
+          "title": "热点 2",
+          "contentLength": 4
+        },
+        {
+          "title": "热点 3",
+          "contentLength": 4
+        }
+      ]
+    },
+    {
+      "date": "2025-07-28",
+      "extractedCount": 2,
+      "issues": [
+        "热点数量不足，只解析出2个"
+      ],
+      "rawAnalysis": {
+        "hasParsed": true,
+        "parsedCount": 6,
+        "hasRaw": true,
+        "rawLength": 476,
+        "qMatches": 2,
+        "paraMatches": 2
+      },
+      "markdownAnalysis": {
+        "path": "/Users/yadong/Desktop/产品开发/AI日报可视化/历史日报整理/原始文档/2025-07-28.md",
+        "count": 0,
+        "pattern": "未找到热点段落",
+        "content": " 今日热点 TOP 3\n\n1. 智谱发布开源旗舰模型 GLM-4.5，性能直逼 Claude-4\n核心内容：智谱深夜突发新一代旗舰模型GLM-4.5，并全面开源（MIT协议）。该模型在参数效率、性能和定价上均展现出强大竞争力。GLM-4.5以355B总参数（32B激活）在综合评测中登顶开源模型SOTA，并号称在部分场景中可平替Claude-4-Sonnet。为保证透明度，官方甚至公开了所有评测的题..."
+      },
+      "extractedTopics": [
+        {
+          "title": "准备出海做SaaS，应该注册美国公司还是英国公司？",
+          "contentLength": 270
+        },
+        {
+          "title": "如何购买用于App测试的美区Google Play账号？",
+          "contentLength": 204
+        }
+      ]
+    },
+    {
+      "date": "2025-07-31",
+      "extractedCount": 2,
+      "issues": [
+        "热点数量不足，只解析出2个",
+        "parsed数据异常，包含24项"
+      ],
+      "rawAnalysis": {
+        "hasParsed": true,
+        "parsedCount": 24,
+        "hasRaw": true,
+        "rawLength": 842,
+        "qMatches": 2,
+        "paraMatches": 4
+      },
+      "markdownAnalysis": {
+        "path": "/Users/yadong/Desktop/产品开发/AI日报可视化/历史日报整理/原始文档/2025-07-31.md",
+        "count": 0,
+        "pattern": "未找到热点段落",
+        "content": "今日热点 TOP 3\n\n网络稳定性成“头号公敌”，自建方案受热捧\n  核心内容：群内大量成员反馈近期访问海外AI服务（如ChatGPT, Claude）时频繁遇到超时、地域限制等问题，严重影响开发效率。普通机场（VPN服务商）的稳定性普遍下降。因此，讨论焦点迅速转向自建VPN解决方案。\n  关键数据：Vultr服务器成为主流选择，成本约为 **$5/月**（服务器）+ **$**10.8/90天*..."
+      },
+      "extractedTopics": [
+        {
+          "title": "查到某个关键词难度不高（<10），但已有多个网站满足需求，还值得做吗？",
+          "contentLength": 235
+        },
+        {
+          "title": "如何分析一个网站（如Pika）调用了哪个AI模型API？",
+          "contentLength": 173
+        }
+      ]
+    }
+  ],
+  "issueTypes": {
+    "无法解析出任何热点": 7,
+    "热点数量不足，只解析出2个": 4,
+    "parsed数据异常，包含24项": 1
+  },
+  "recommendations": [
+    "检查Raw数据是否包含正确的Q1:、Q2:、Q3:格式",
+    "验证原始markdown文档的结构是否正确",
+    "对于parsed数据异常的文件，重新运行数据转换脚本",
+    "手动检查无法解析热点的文件，可能需要特殊处理"
+  ]
+}

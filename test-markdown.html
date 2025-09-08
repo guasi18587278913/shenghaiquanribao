@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>测试 Markdown 星号显示</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        .test-card {
+            background: white;
+            border-radius: 12px;
+            padding: 24px;
+            margin-bottom: 20px;
+            border: 1px solid #e0e0e0;
+        }
+        .test-title {
+            color: #333;
+            margin-bottom: 16px;
+            font-weight: 600;
+        }
+        .test-content {
+            color: #555;
+            font-size: 14px;
+            line-height: 1.5;
+        }
+        .raw-text {
+            background: #f8f8f8;
+            padding: 12px;
+            border-radius: 6px;
+            margin-bottom: 12px;
+            border-left: 3px solid #666;
+        }
+        .processed-text {
+            background: #f0f8ff;
+            padding: 12px;
+            border-radius: 6px;
+            border-left: 3px solid #007acc;
+        }
+        strong {
+            font-weight: 600;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+    <h1>2025-07-02 日报 Markdown 星号测试</h1>
+
+    <div class="test-card">
+        <h3 class="test-title">测试1: 今日要点中的星号</h3>
+        <div class="raw-text">
+            <strong>原始文本:</strong><br>
+            **Claude Code + Cursor组合使用策略成共识**
+        </div>
+        <div class="processed-text">
+            <strong>处理后:</strong><br>
+            <span id="test1"></span>
+        </div>
+    </div>
+
+    <div class="test-card">
+        <h3 class="test-title">测试2: 热门话题中的星号</h3>
+        <div class="raw-text">
+            <strong>原始文本:</strong><br>
+            **低价区订阅**：通过尼日利亚区Apple ID+礼品卡实现大幅降价
+        </div>
+        <div class="processed-text">
+            <strong>处理后:</strong><br>
+            <span id="test2"></span>
+        </div>
+    </div>
+
+    <div class="test-card">
+        <h3 class="test-title">测试3: 实战干货中的星号</h3>
+        <div class="raw-text">
+            <strong>原始文本:</strong><br>
+            **核心理念**：将AI当作需要清晰指令的实习生
+        </div>
+        <div class="processed-text">
+            <strong>处理后:</strong><br>
+            <span id="test3"></span>
+        </div>
+    </div>
+
+    <div class="test-card">
+        <h3 class="test-title">测试4: 问答精选中的星号</h3>
+        <div class="raw-text">
+            <strong>原始文本:</strong><br>
+            **Q1: Claude Code和Cursor应该如何选择使用？**
+        </div>
+        <div class="processed-text">
+            <strong>处理后:</strong><br>
+            <span id="test4"></span>
+        </div>
+    </div>
+
+    <script>
+        // 简单的 markdown 转换函数
+        function processMarkdown(text) {
+            // 转换 **text** 为 <strong>text</strong>
+            return text.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>');
+        }
+
+        // 测试数据
+        const testTexts = [
+            "**Claude Code + Cursor组合使用策略成共识**",
+            "**低价区订阅**：通过尼日利亚区Apple ID+礼品卡实现大幅降价",
+            "**核心理念**：将AI当作需要清晰指令的实习生",
+            "**Q1: Claude Code和Cursor应该如何选择使用？**"
+        ];
+
+        // 处理测试文本
+        testTexts.forEach((text, index) => {
+            const processed = processMarkdown(text);
+            document.getElementById(`test${index + 1}`).innerHTML = processed;
+        });
+
+        // 检查是否有多余的星号
+        console.log('检查页面中的星号显示：');
+        setTimeout(() => {
+            const bodyText = document.body.innerText;
+            const asteriskMatches = bodyText.match(/\*/g);
+            if (asteriskMatches) {
+                console.log(`发现 ${asteriskMatches.length} 个星号:`, asteriskMatches);
+                // 查找包含星号的元素
+                const elementsWithAsterisk = [];
+                document.querySelectorAll('*').forEach(el => {
+                    if (el.innerText && el.innerText.includes('*') && el.children.length === 0) {
+                        elementsWithAsterisk.push({
+                            element: el,
+                            text: el.innerText,
+                            tagName: el.tagName
+                        });
+                    }
+                });
+                console.log('包含星号的元素:', elementsWithAsterisk);
+            } else {
+                console.log('没有发现多余的星号');
+            }
+        }, 100);
+    </script>
+</body>
+</html>

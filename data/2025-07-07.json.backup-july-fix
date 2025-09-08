@@ -1,0 +1,341 @@
+{
+  "date": "2025-07-07",
+  "title": "AI日报",
+  "description": "Cursor用户大迁移,Augment异军突起,Claude Code API攻防战",
+  "sections": {
+    "今日要点": {
+      "raw": "1. **Cursor遭遇用户大逃离**\n   - 响应速度变慢，模型\"降智\"，生成代码bug增多\n   - 免费500次Max模式改为付费，成本门槛提高\n   - 用户抱怨体验\"完全就是个智障\"，纷纷寻找替代品\n\n2. **Augment成为新兴竞争者**\n   - 作为VS Code插件提供更稳定的体验\n   - API对接和代码生成方面比Cursor更流畅\n   - 目前提供14天免费试用，吸引大量迁移用户\n\n3. **Claude Code API中转服务兴起**\n   - 第三方中转服务提供$100免费额度\n   - 网络环境成关键，住宅IP评分需低于20分\n   - 链式代理（\"小飞机\"+住宅IP）成为标准配置",
+      "parsed": [
+        {
+          "type": "list",
+          "prefix": "1.",
+          "text": "**Cursor遭遇用户大逃离**",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "- 响应速度变慢，模型\"降智\"，生成代码bug增多",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "- 免费500次Max模式改为付费，成本门槛提高",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "- 用户抱怨体验\"完全就是个智障\"，纷纷寻找替代品",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "2.",
+          "text": "**Augment成为新兴竞争者**",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "- 作为VS Code插件提供更稳定的体验",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "- API对接和代码生成方面比Cursor更流畅",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "- 目前提供14天免费试用，吸引大量迁移用户",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "3.",
+          "text": "**Claude Code API中转服务兴起**",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "- 第三方中转服务提供$100免费额度",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "- 网络环境成关键，住宅IP评分需低于20分",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "- 链式代理（\"小飞机\"+住宅IP）成为标准配置",
+          "source": null
+        }
+      ]
+    },
+    "热门话题": {
+      "raw": "",
+      "parsed": []
+    },
+    "AI编程工具大洗牌": {
+      "raw": "开发者社区对AI编程工具讨论进入白热化，Cursor性能下降引发用户流失潮。专业用户开始放弃集成IDE，直接使用Claude Code或API中转服务进行开发。",
+      "parsed": [
+        {
+          "type": "paragraph",
+          "text": "开发者社区对AI编程工具讨论进入白热化，Cursor性能下降引发用户流失潮。专业用户开始放弃集成IDE，直接使用Claude Code或API中转服务进行开发。",
+          "source": null
+        }
+      ]
+    },
+    "Claude Neptune v3模型传闻": {
+      "raw": "群内出现Anthropic即将发布Claude Neptune v3的传闻，据称数学能力将显著提升，预示着新的应用机会。",
+      "parsed": [
+        {
+          "type": "paragraph",
+          "text": "群内出现Anthropic即将发布Claude Neptune v3的传闻，据称数学能力将显著提升，预示着新的应用机会。",
+          "source": null
+        }
+      ]
+    },
+    "工具情报": {
+      "raw": "",
+      "parsed": []
+    },
+    "新兴AI编程工具": {
+      "raw": "- **Augment**：VS Code插件，用户反馈比Cursor更稳定，API对接一次搞定\n- **Claude Code原生**：摆脱IDE封装问题，直接在终端调用\n- **中转API服务**：提供稳定的Claude访问渠道，约￥150-300",
+      "parsed": [
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**Augment**：VS Code插件，用户反馈比Cursor更稳定，API对接一次搞定",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**Claude Code原生**：摆脱IDE封装问题，直接在终端调用",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**中转API服务**：提供稳定的Claude访问渠道，约￥150-300",
+          "source": null
+        }
+      ]
+    },
+    "网络环境优化方案": {
+      "raw": "- **住宅IP服务**：cliproxy等提供静态住宅IP\n- **IP质量检测**：ping0.cc检测IP地址质量，评分需低于20分\n- **链式代理配置**：小飞机+住宅IP的组合方案",
+      "parsed": [
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**住宅IP服务**：cliproxy等提供静态住宅IP",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**IP质量检测**：ping0.cc检测IP地址质量，评分需低于20分",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "**链式代理配置**：小飞机+住宅IP的组合方案",
+          "source": null
+        }
+      ]
+    },
+    "实战干货": {
+      "raw": "",
+      "parsed": []
+    },
+    "Cursor问题解决方案": {
+      "raw": "**卡在\"Generating\"状态**\n- 原因：VPN/代理设置冲突\n- 解决：关闭VPN/网络代理，Cursor在中国可直连\n- 要点：并非所有海外AI工具都需要代理",
+      "parsed": [
+        {
+          "type": "paragraph",
+          "text": "**卡在\"Generating\"状态**",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "原因：VPN/代理设置冲突",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "解决：关闭VPN/网络代理，Cursor在中国可直连",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "要点：并非所有海外AI工具都需要代理",
+          "source": null
+        }
+      ]
+    },
+    "AI代码生成质量提升技巧": {
+      "raw": "**重开项目策略**\n1. 当生成代码bug多，反复修复困难时\n2. 重新开启全新项目/会话\n3. 使用完全相同的初始指令\n4. 效果：可能一次成功，几乎无bug",
+      "parsed": [
+        {
+          "type": "paragraph",
+          "text": "**重开项目策略**",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "1.",
+          "text": "当生成代码bug多，反复修复困难时",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "2.",
+          "text": "重新开启全新项目/会话",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "3.",
+          "text": "使用完全相同的初始指令",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "4.",
+          "text": "效果：可能一次成功，几乎无bug",
+          "source": null
+        }
+      ]
+    },
+    "Claude Code API使用技巧": {
+      "raw": "**聊天记录恢复**\n- 记录保存位置：~/.claude/projects/ 或 ~/.config/claude/projects/\n- 恢复命令：claude -c 或 /resume\n- 格式：JSON格式，即使强制退出也可找回",
+      "parsed": [
+        {
+          "type": "paragraph",
+          "text": "**聊天记录恢复**",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "记录保存位置：~/.claude/projects/ 或 ~/.config/claude/projects/",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "恢复命令：claude -c 或 /resume",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "格式：JSON格式，即使强制退出也可找回",
+          "source": null
+        }
+      ]
+    },
+    "DALL-E版权问题绕过": {
+      "raw": "**策略**：避免具体人名，使用泛化描述\n- 错误：宫崎骏风格\n- 正确：Studio Ghibli style（吉卜力风格）\n- 原理：避免明确版权的艺术家姓名、品牌名",
+      "parsed": [
+        {
+          "type": "paragraph",
+          "text": "**策略**：避免具体人名，使用泛化描述",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "错误：宫崎骏风格",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "正确：Studio Ghibli style（吉卜力风格）",
+          "source": null
+        },
+        {
+          "type": "list",
+          "prefix": "-",
+          "text": "原理：避免明确版权的艺术家姓名、品牌名",
+          "source": null
+        }
+      ]
+    },
+    "行业动态": {
+      "raw": "",
+      "parsed": []
+    },
+    "AI工具市场竞争激化": {
+      "raw": "Cursor的性能问题为竞争者提供了机会，Augment等新工具快速崛起。市场从单一工具垄断向多元化竞争转变。",
+      "parsed": [
+        {
+          "type": "paragraph",
+          "text": "Cursor的性能问题为竞争者提供了机会，Augment等新工具快速崛起。市场从单一工具垄断向多元化竞争转变。",
+          "source": null
+        }
+      ]
+    },
+    "API服务商生态成熟": {
+      "raw": "随着Claude Code普及，第三方API中转服务蓬勃发展，但服务质量参差不齐，用户需要甄别稳定的服务商。",
+      "parsed": [
+        {
+          "type": "paragraph",
+          "text": "随着Claude Code普及，第三方API中转服务蓬勃发展，但服务质量参差不齐，用户需要甄别稳定的服务商。",
+          "source": null
+        }
+      ]
+    },
+    "微信支付MCP开放": {
+      "raw": "微信支付开放MCP多渠道支付能力，向更开放的支付聚合生态迈进，但也引发支付安全和诈骗风险担忧。",
+      "parsed": [
+        {
+          "type": "paragraph",
+          "text": "微信支付开放MCP多渠道支付能力，向更开放的支付聚合生态迈进，但也引发支付安全和诈骗风险担忧。",
+          "source": null
+        }
+      ]
+    },
+    "问答精选": {
+      "raw": "**Q1: Cursor性能下降，有什么好的替代品？**\nA: 推荐Augment（VS Code插件），用户反馈API对接更稳定，代码生成质量更高。也可考虑直接使用Claude Code原生版本或通过API中转服务访问。\n\n**Q2: 使用Claude Code API时需要注意什么网络问题？**\nA: 关键是IP质量，推荐使用住宅IP且评分低于20分。可使用ping0.cc检测IP质量，配置链式代理（小飞机+住宅IP）确保稳定访问。\n\n**Q3: AI生成的代码质量不好怎么办？**\nA: 尝试\"重开项目\"策略：在新项目/会话中使用相同指令重新生成。AI生成存在波动性，重开往往比反复修复更高效。",
+      "parsed": [
+        {
+          "type": "paragraph",
+          "text": "**Q1: Cursor性能下降，有什么好的替代品？**",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "A: 推荐Augment（VS Code插件），用户反馈API对接更稳定，代码生成质量更高。也可考虑直接使用Claude Code原生版本或通过API中转服务访问。",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**Q2: 使用Claude Code API时需要注意什么网络问题？**",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "A: 关键是IP质量，推荐使用住宅IP且评分低于20分。可使用ping0.cc检测IP质量，配置链式代理（小飞机+住宅IP）确保稳定访问。",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "**Q3: AI生成的代码质量不好怎么办？**",
+          "source": null
+        },
+        {
+          "type": "paragraph",
+          "text": "A: 尝试\"重开项目\"策略：在新项目/会话中使用相同指令重新生成。AI生成存在波动性，重开往往比反复修复更高效。",
+          "source": null
+        }
+      ]
+    }
+  },
+  "rawContent": "\n## 今日要点\n\n1. **Cursor遭遇用户大逃离**\n   - 响应速度变慢，模型\"降智\"，生成代码bug增多\n   - 免费500次Max模式改为付费，成本门槛提高\n   - 用户抱怨体验\"完全就是个智障\"，纷纷寻找替代品\n\n2. **Augment成为新兴竞争者**\n   - 作为VS Code插件提供更稳定的体验\n   - API对接和代码生成方面比Cursor更流畅\n   - 目前提供14天免费试用，吸引大量迁移用户\n\n3. **Claude Code API中转服务兴起**\n   - 第三方中转服务提供$100免费额度\n   - 网络环境成关键，住宅IP评分需低于20分\n   - 链式代理（\"小飞机\"+住宅IP）成为标准配置\n\n## 热门话题\n\n### AI编程工具大洗牌\n开发者社区对AI编程工具讨论进入白热化，Cursor性能下降引发用户流失潮。专业用户开始放弃集成IDE，直接使用Claude Code或API中转服务进行开发。\n\n### Claude Neptune v3模型传闻\n群内出现Anthropic即将发布Claude Neptune v3的传闻，据称数学能力将显著提升，预示着新的应用机会。\n\n## 工具情报\n\n### 新兴AI编程工具\n- **Augment**：VS Code插件，用户反馈比Cursor更稳定，API对接一次搞定\n- **Claude Code原生**：摆脱IDE封装问题，直接在终端调用\n- **中转API服务**：提供稳定的Claude访问渠道，约￥150-300\n\n### 网络环境优化方案\n- **住宅IP服务**：cliproxy等提供静态住宅IP\n- **IP质量检测**：ping0.cc检测IP地址质量，评分需低于20分\n- **链式代理配置**：小飞机+住宅IP的组合方案\n\n## 实战干货\n\n### Cursor问题解决方案\n**卡在\"Generating\"状态**\n- 原因：VPN/代理设置冲突\n- 解决：关闭VPN/网络代理，Cursor在中国可直连\n- 要点：并非所有海外AI工具都需要代理\n\n### AI代码生成质量提升技巧\n**重开项目策略**\n1. 当生成代码bug多，反复修复困难时\n2. 重新开启全新项目/会话\n3. 使用完全相同的初始指令\n4. 效果：可能一次成功，几乎无bug\n\n### Claude Code API使用技巧\n**聊天记录恢复**\n- 记录保存位置：~/.claude/projects/ 或 ~/.config/claude/projects/\n- 恢复命令：claude -c 或 /resume\n- 格式：JSON格式，即使强制退出也可找回\n\n### DALL-E版权问题绕过\n**策略**：避免具体人名，使用泛化描述\n- 错误：宫崎骏风格\n- 正确：Studio Ghibli style（吉卜力风格）\n- 原理：避免明确版权的艺术家姓名、品牌名\n\n## 行业动态\n\n### AI工具市场竞争激化\nCursor的性能问题为竞争者提供了机会，Augment等新工具快速崛起。市场从单一工具垄断向多元化竞争转变。\n\n### API服务商生态成熟\n随着Claude Code普及，第三方API中转服务蓬勃发展，但服务质量参差不齐，用户需要甄别稳定的服务商。\n\n### 微信支付MCP开放\n微信支付开放MCP多渠道支付能力，向更开放的支付聚合生态迈进，但也引发支付安全和诈骗风险担忧。\n\n## 问答精选\n\n**Q1: Cursor性能下降，有什么好的替代品？**\nA: 推荐Augment（VS Code插件），用户反馈API对接更稳定，代码生成质量更高。也可考虑直接使用Claude Code原生版本或通过API中转服务访问。\n\n**Q2: 使用Claude Code API时需要注意什么网络问题？**\nA: 关键是IP质量，推荐使用住宅IP且评分低于20分。可使用ping0.cc检测IP质量，配置链式代理（小飞机+住宅IP）确保稳定访问。\n\n**Q3: AI生成的代码质量不好怎么办？**\nA: 尝试\"重开项目\"策略：在新项目/会话中使用相同指令重新生成。AI生成存在波动性，重开往往比反复修复更高效。"
+}

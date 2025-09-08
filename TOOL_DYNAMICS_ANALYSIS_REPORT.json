@@ -1,0 +1,6074 @@
+{
+  "timestamp": "2025-08-05T03:23:14.348Z",
+  "summary": {
+    "totalFiles": 78,
+    "hasToolDynamics": 78,
+    "formatDistribution": {
+      "section": 1,
+      "topic": 5,
+      "text": 5,
+      "empty": 9,
+      "other": 58
+    },
+    "issueCount": {
+      "error": 0,
+      "warning": 11,
+      "info": 0
+    }
+  },
+  "allFiles": [
+    {
+      "file": "2025-05-23.json",
+      "date": "2025-05-23",
+      "hasToolDynamics": true,
+      "format": "混合格式",
+      "parsedStructure": [
+        {
+          "index": 0,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 1,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 2,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 3,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 4,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 5,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        }
+      ],
+      "dataTypes": [
+        "list"
+      ],
+      "issueLevel": "normal",
+      "issues": [],
+      "rawLength": 461,
+      "parsedLength": 6
+    },
+    {
+      "file": "2025-05-24.json",
+      "date": "2025-05-24",
+      "hasToolDynamics": true,
+      "format": "混合格式",
+      "parsedStructure": [
+        {
+          "index": 0,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 1,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 2,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 3,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 4,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 5,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        }
+      ],
+      "dataTypes": [
+        "list"
+      ],
+      "issueLevel": "normal",
+      "issues": [],
+      "rawLength": 468,
+      "parsedLength": 6
+    },
+    {
+      "file": "2025-05-25.json",
+      "date": "2025-05-25",
+      "hasToolDynamics": true,
+      "format": "混合格式",
+      "parsedStructure": [
+        {
+          "index": 0,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 1,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 2,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 3,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 4,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 5,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 6,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 7,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 8,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 9,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 10,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 11,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        }
+      ],
+      "dataTypes": [
+        "list"
+      ],
+      "issueLevel": "normal",
+      "issues": [],
+      "rawLength": 513,
+      "parsedLength": 12
+    },
+    {
+      "file": "2025-05-26.json",
+      "date": "2025-05-26",
+      "hasToolDynamics": true,
+      "format": "混合格式",
+      "parsedStructure": [
+        {
+          "index": 0,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 1,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 2,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 3,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 4,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 5,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 6,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 7,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 8,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 9,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 10,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 11,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 12,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 13,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 14,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 15,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 16,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        }
+      ],
+      "dataTypes": [
+        "list"
+      ],
+      "issueLevel": "normal",
+      "issues": [],
+      "rawLength": 746,
+      "parsedLength": 17
+    },
+    {
+      "file": "2025-05-27.json",
+      "date": "2025-05-27",
+      "hasToolDynamics": true,
+      "format": "混合格式",
+      "parsedStructure": [
+        {
+          "index": 0,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 1,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 2,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 3,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 4,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 5,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 6,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 7,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 8,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 9,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 10,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 11,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        }
+      ],
+      "dataTypes": [
+        "list"
+      ],
+      "issueLevel": "normal",
+      "issues": [],
+      "rawLength": 519,
+      "parsedLength": 12
+    },
+    {
+      "file": "2025-05-28.json",
+      "date": "2025-05-28",
+      "hasToolDynamics": true,
+      "format": "混合格式",
+      "parsedStructure": [
+        {
+          "index": 0,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 1,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 2,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 3,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 4,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 5,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 6,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 7,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 8,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 9,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        }
+      ],
+      "dataTypes": [
+        "list"
+      ],
+      "issueLevel": "normal",
+      "issues": [],
+      "rawLength": 458,
+      "parsedLength": 10
+    },
+    {
+      "file": "2025-05-29.json",
+      "date": "2025-05-29",
+      "hasToolDynamics": true,
+      "format": "混合格式",
+      "parsedStructure": [
+        {
+          "index": 0,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 1,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 2,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 3,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 4,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 5,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 6,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 7,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 8,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 9,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 10,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 11,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 12,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 13,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 14,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 15,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 16,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 17,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 18,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 19,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 20,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 21,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 22,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 23,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 24,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 25,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 26,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 27,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        }
+      ],
+      "dataTypes": [
+        "paragraph",
+        "list"
+      ],
+      "issueLevel": "normal",
+      "issues": [],
+      "rawLength": 784,
+      "parsedLength": 28
+    },
+    {
+      "file": "2025-05-30.json",
+      "date": "2025-05-30",
+      "hasToolDynamics": true,
+      "format": "混合格式",
+      "parsedStructure": [
+        {
+          "index": 0,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 1,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 2,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 3,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 4,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 5,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 6,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 7,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 8,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 9,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 10,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 11,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 12,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 13,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 14,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 15,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 16,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 17,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 18,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 19,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 20,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 21,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 22,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 23,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 24,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 25,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 26,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 27,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 28,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 29,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 30,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        }
+      ],
+      "dataTypes": [
+        "paragraph",
+        "list"
+      ],
+      "issueLevel": "normal",
+      "issues": [],
+      "rawLength": 954,
+      "parsedLength": 31
+    },
+    {
+      "file": "2025-05-31.json",
+      "date": "2025-05-31",
+      "hasToolDynamics": true,
+      "format": "混合格式",
+      "parsedStructure": [
+        {
+          "index": 0,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 1,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 2,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 3,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 4,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 5,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 6,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 7,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 8,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 9,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 10,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 11,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 12,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 13,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 14,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        }
+      ],
+      "dataTypes": [
+        "list"
+      ],
+      "issueLevel": "normal",
+      "issues": [],
+      "rawLength": 782,
+      "parsedLength": 15
+    },
+    {
+      "file": "2025-06-01.json",
+      "date": "2025-06-01",
+      "hasToolDynamics": true,
+      "format": "混合格式",
+      "parsedStructure": [
+        {
+          "index": 0,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 1,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 2,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 3,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 4,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 5,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 6,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 7,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        }
+      ],
+      "dataTypes": [
+        "list",
+        "paragraph"
+      ],
+      "issueLevel": "normal",
+      "issues": [],
+      "rawLength": 407,
+      "parsedLength": 8
+    },
+    {
+      "file": "2025-06-02.json",
+      "date": "2025-06-02",
+      "hasToolDynamics": true,
+      "format": "混合格式",
+      "parsedStructure": [
+        {
+          "index": 0,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 1,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 2,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 3,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 4,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 5,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 6,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 7,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 8,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        }
+      ],
+      "dataTypes": [
+        "list",
+        "paragraph"
+      ],
+      "issueLevel": "normal",
+      "issues": [],
+      "rawLength": 406,
+      "parsedLength": 9
+    },
+    {
+      "file": "2025-06-03.json",
+      "date": "2025-06-03",
+      "hasToolDynamics": true,
+      "format": "混合格式",
+      "parsedStructure": [
+        {
+          "index": 0,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 1,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 2,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 3,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 4,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 5,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 6,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        }
+      ],
+      "dataTypes": [
+        "list"
+      ],
+      "issueLevel": "normal",
+      "issues": [],
+      "rawLength": 248,
+      "parsedLength": 7
+    },
+    {
+      "file": "2025-06-04.json",
+      "date": "2025-06-04",
+      "hasToolDynamics": true,
+      "format": "混合格式",
+      "parsedStructure": [
+        {
+          "index": 0,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 1,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 2,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 3,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 4,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 5,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        }
+      ],
+      "dataTypes": [
+        "paragraph",
+        "list"
+      ],
+      "issueLevel": "normal",
+      "issues": [],
+      "rawLength": 133,
+      "parsedLength": 6
+    },
+    {
+      "file": "2025-06-05.json",
+      "date": "2025-06-05",
+      "hasToolDynamics": true,
+      "format": "混合格式",
+      "parsedStructure": [
+        {
+          "index": 0,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 1,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 2,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 3,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 4,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 5,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 6,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 7,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 8,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 9,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 10,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 11,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 12,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 13,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        }
+      ],
+      "dataTypes": [
+        "paragraph",
+        "list"
+      ],
+      "issueLevel": "normal",
+      "issues": [],
+      "rawLength": 1030,
+      "parsedLength": 14
+    },
+    {
+      "file": "2025-06-06.json",
+      "date": "2025-06-06",
+      "hasToolDynamics": true,
+      "format": "混合格式",
+      "parsedStructure": [
+        {
+          "index": 0,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 1,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 2,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        }
+      ],
+      "dataTypes": [
+        "list"
+      ],
+      "issueLevel": "normal",
+      "issues": [],
+      "rawLength": 158,
+      "parsedLength": 3
+    },
+    {
+      "file": "2025-06-07.json",
+      "date": "2025-06-07",
+      "hasToolDynamics": true,
+      "format": "混合格式",
+      "parsedStructure": [
+        {
+          "index": 0,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        },
+        {
+          "index": 1,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        }
+      ],
+      "dataTypes": [
+        "paragraph"
+      ],
+      "issueLevel": "normal",
+      "issues": [],
+      "rawLength": 66,
+      "parsedLength": 2
+    },
+    {
+      "file": "2025-06-08.json",
+      "date": "2025-06-08",
+      "hasToolDynamics": true,
+      "format": "混合格式",
+      "parsedStructure": [
+        {
+          "index": 0,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        },
+        {
+          "index": 1,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        }
+      ],
+      "dataTypes": [
+        "paragraph"
+      ],
+      "issueLevel": "normal",
+      "issues": [],
+      "rawLength": 58,
+      "parsedLength": 2
+    },
+    {
+      "file": "2025-06-09.json",
+      "date": "2025-06-09",
+      "hasToolDynamics": true,
+      "format": "混合格式",
+      "parsedStructure": [
+        {
+          "index": 0,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        },
+        {
+          "index": 1,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        }
+      ],
+      "dataTypes": [
+        "paragraph"
+      ],
+      "issueLevel": "normal",
+      "issues": [],
+      "rawLength": 56,
+      "parsedLength": 2
+    },
+    {
+      "file": "2025-06-10.json",
+      "date": "2025-06-10",
+      "hasToolDynamics": true,
+      "format": "混合格式",
+      "parsedStructure": [
+        {
+          "index": 0,
+          "type": "unknown",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        },
+        {
+          "index": 1,
+          "type": "unknown",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        },
+        {
+          "index": 2,
+          "type": "unknown",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        },
+        {
+          "index": 3,
+          "type": "unknown",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        },
+        {
+          "index": 4,
+          "type": "unknown",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        },
+        {
+          "index": 5,
+          "type": "unknown",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        },
+        {
+          "index": 6,
+          "type": "unknown",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        },
+        {
+          "index": 7,
+          "type": "unknown",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        },
+        {
+          "index": 8,
+          "type": "unknown",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        },
+        {
+          "index": 9,
+          "type": "unknown",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        },
+        {
+          "index": 10,
+          "type": "unknown",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        },
+        {
+          "index": 11,
+          "type": "unknown",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        },
+        {
+          "index": 12,
+          "type": "unknown",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        },
+        {
+          "index": 13,
+          "type": "unknown",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        },
+        {
+          "index": 14,
+          "type": "unknown",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        },
+        {
+          "index": 15,
+          "type": "unknown",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        },
+        {
+          "index": 16,
+          "type": "unknown",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        },
+        {
+          "index": 17,
+          "type": "unknown",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        },
+        {
+          "index": 18,
+          "type": "unknown",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        },
+        {
+          "index": 19,
+          "type": "unknown",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        }
+      ],
+      "dataTypes": [
+        "unknown"
+      ],
+      "issueLevel": "normal",
+      "issues": [],
+      "rawLength": 774,
+      "parsedLength": 20
+    },
+    {
+      "file": "2025-06-11.json",
+      "date": "2025-06-11",
+      "hasToolDynamics": true,
+      "format": "混合格式",
+      "parsedStructure": [
+        {
+          "index": 0,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        },
+        {
+          "index": 1,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        }
+      ],
+      "dataTypes": [
+        "paragraph"
+      ],
+      "issueLevel": "normal",
+      "issues": [],
+      "rawLength": 56,
+      "parsedLength": 2
+    },
+    {
+      "file": "2025-06-12.json",
+      "date": "2025-06-12",
+      "hasToolDynamics": true,
+      "format": "混合格式",
+      "parsedStructure": [
+        {
+          "index": 0,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        },
+        {
+          "index": 1,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        }
+      ],
+      "dataTypes": [
+        "paragraph"
+      ],
+      "issueLevel": "normal",
+      "issues": [],
+      "rawLength": 56,
+      "parsedLength": 2
+    },
+    {
+      "file": "2025-06-13.json",
+      "date": "2025-06-13",
+      "hasToolDynamics": true,
+      "format": "混合格式",
+      "parsedStructure": [
+        {
+          "index": 0,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        },
+        {
+          "index": 1,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        }
+      ],
+      "dataTypes": [
+        "paragraph"
+      ],
+      "issueLevel": "normal",
+      "issues": [],
+      "rawLength": 56,
+      "parsedLength": 2
+    },
+    {
+      "file": "2025-06-14.json",
+      "date": "2025-06-14",
+      "hasToolDynamics": true,
+      "format": "混合格式",
+      "parsedStructure": [
+        {
+          "index": 0,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 1,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 2,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 3,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 4,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 5,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 6,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        }
+      ],
+      "dataTypes": [
+        "list"
+      ],
+      "issueLevel": "normal",
+      "issues": [],
+      "rawLength": 257,
+      "parsedLength": 7
+    },
+    {
+      "file": "2025-06-14to15.json",
+      "date": "2025-06-14to15",
+      "hasToolDynamics": true,
+      "format": "混合格式",
+      "parsedStructure": [
+        {
+          "index": 0,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        },
+        {
+          "index": 1,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        },
+        {
+          "index": 2,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 3,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 4,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 5,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 6,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 7,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 8,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        }
+      ],
+      "dataTypes": [
+        "paragraph",
+        "list"
+      ],
+      "issueLevel": "normal",
+      "issues": [],
+      "rawLength": 471,
+      "parsedLength": 9
+    },
+    {
+      "file": "2025-06-15.json",
+      "date": "2025-06-15",
+      "hasToolDynamics": true,
+      "format": "混合格式",
+      "parsedStructure": [
+        {
+          "index": 0,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        },
+        {
+          "index": 1,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        }
+      ],
+      "dataTypes": [
+        "paragraph"
+      ],
+      "issueLevel": "normal",
+      "issues": [],
+      "rawLength": 121,
+      "parsedLength": 2
+    },
+    {
+      "file": "2025-06-16.json",
+      "date": "2025-06-16",
+      "hasToolDynamics": true,
+      "format": "混合格式",
+      "parsedStructure": [
+        {
+          "index": 0,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        }
+      ],
+      "dataTypes": [
+        "paragraph"
+      ],
+      "issueLevel": "normal",
+      "issues": [],
+      "rawLength": 43,
+      "parsedLength": 1
+    },
+    {
+      "file": "2025-06-17.json",
+      "date": "2025-06-17",
+      "hasToolDynamics": true,
+      "format": "混合格式",
+      "parsedStructure": [
+        {
+          "index": 0,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        },
+        {
+          "index": 1,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        }
+      ],
+      "dataTypes": [
+        "paragraph"
+      ],
+      "issueLevel": "normal",
+      "issues": [],
+      "rawLength": 56,
+      "parsedLength": 2
+    },
+    {
+      "file": "2025-06-17to24.json",
+      "date": "2025-06-17to24",
+      "hasToolDynamics": true,
+      "format": "混合格式",
+      "parsedStructure": [
+        {
+          "index": 0,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        },
+        {
+          "index": 1,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        }
+      ],
+      "dataTypes": [
+        "paragraph"
+      ],
+      "issueLevel": "normal",
+      "issues": [],
+      "rawLength": 56,
+      "parsedLength": 2
+    },
+    {
+      "file": "2025-06-18.json",
+      "date": "2025-06-18",
+      "hasToolDynamics": true,
+      "format": "混合格式",
+      "parsedStructure": [
+        {
+          "index": 0,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        },
+        {
+          "index": 1,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        }
+      ],
+      "dataTypes": [
+        "paragraph"
+      ],
+      "issueLevel": "normal",
+      "issues": [],
+      "rawLength": 60,
+      "parsedLength": 2
+    },
+    {
+      "file": "2025-06-19.json",
+      "date": "2025-06-19",
+      "hasToolDynamics": true,
+      "format": "混合格式",
+      "parsedStructure": [
+        {
+          "index": 0,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        },
+        {
+          "index": 1,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        }
+      ],
+      "dataTypes": [
+        "paragraph"
+      ],
+      "issueLevel": "normal",
+      "issues": [],
+      "rawLength": 60,
+      "parsedLength": 2
+    },
+    {
+      "file": "2025-06-20.json",
+      "date": "2025-06-20",
+      "hasToolDynamics": true,
+      "format": "混合格式",
+      "parsedStructure": [
+        {
+          "index": 0,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        },
+        {
+          "index": 1,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        }
+      ],
+      "dataTypes": [
+        "paragraph"
+      ],
+      "issueLevel": "normal",
+      "issues": [],
+      "rawLength": 60,
+      "parsedLength": 2
+    },
+    {
+      "file": "2025-06-21.json",
+      "date": "2025-06-21",
+      "hasToolDynamics": true,
+      "format": "混合格式",
+      "parsedStructure": [
+        {
+          "index": 0,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        },
+        {
+          "index": 1,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        }
+      ],
+      "dataTypes": [
+        "paragraph"
+      ],
+      "issueLevel": "normal",
+      "issues": [],
+      "rawLength": 60,
+      "parsedLength": 2
+    },
+    {
+      "file": "2025-06-22.json",
+      "date": "2025-06-22",
+      "hasToolDynamics": true,
+      "format": "混合格式",
+      "parsedStructure": [
+        {
+          "index": 0,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        },
+        {
+          "index": 1,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        }
+      ],
+      "dataTypes": [
+        "paragraph"
+      ],
+      "issueLevel": "normal",
+      "issues": [],
+      "rawLength": 60,
+      "parsedLength": 2
+    },
+    {
+      "file": "2025-06-23.json",
+      "date": "2025-06-23",
+      "hasToolDynamics": true,
+      "format": "混合格式",
+      "parsedStructure": [
+        {
+          "index": 0,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        },
+        {
+          "index": 1,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        }
+      ],
+      "dataTypes": [
+        "paragraph"
+      ],
+      "issueLevel": "normal",
+      "issues": [],
+      "rawLength": 60,
+      "parsedLength": 2
+    },
+    {
+      "file": "2025-06-24.json",
+      "date": "2025-06-24",
+      "hasToolDynamics": true,
+      "format": "混合格式",
+      "parsedStructure": [
+        {
+          "index": 0,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        },
+        {
+          "index": 1,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        }
+      ],
+      "dataTypes": [
+        "paragraph"
+      ],
+      "issueLevel": "normal",
+      "issues": [],
+      "rawLength": 60,
+      "parsedLength": 2
+    },
+    {
+      "file": "2025-06-25.json",
+      "date": "2025-06-25",
+      "hasToolDynamics": true,
+      "format": "混合格式",
+      "parsedStructure": [
+        {
+          "index": 0,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 1,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 2,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        }
+      ],
+      "dataTypes": [
+        "list"
+      ],
+      "issueLevel": "normal",
+      "issues": [],
+      "rawLength": 87,
+      "parsedLength": 3
+    },
+    {
+      "file": "2025-06-26.json",
+      "date": "2025-06-26",
+      "hasToolDynamics": true,
+      "format": "混合格式",
+      "parsedStructure": [
+        {
+          "index": 0,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 1,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 2,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 3,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 4,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 5,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        }
+      ],
+      "dataTypes": [
+        "list"
+      ],
+      "issueLevel": "normal",
+      "issues": [],
+      "rawLength": 176,
+      "parsedLength": 6
+    },
+    {
+      "file": "2025-06-27.json",
+      "date": "2025-06-27",
+      "hasToolDynamics": true,
+      "format": "混合格式",
+      "parsedStructure": [
+        {
+          "index": 0,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 1,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 2,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 3,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        }
+      ],
+      "dataTypes": [
+        "list"
+      ],
+      "issueLevel": "normal",
+      "issues": [],
+      "rawLength": 123,
+      "parsedLength": 4
+    },
+    {
+      "file": "2025-06-27to29.json",
+      "date": "2025-06-27to29",
+      "hasToolDynamics": true,
+      "format": "混合格式",
+      "parsedStructure": [
+        {
+          "index": 0,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        },
+        {
+          "index": 1,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 2,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 3,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 4,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        }
+      ],
+      "dataTypes": [
+        "paragraph",
+        "list"
+      ],
+      "issueLevel": "normal",
+      "issues": [],
+      "rawLength": 221,
+      "parsedLength": 5
+    },
+    {
+      "file": "2025-06-28.json",
+      "date": "2025-06-28",
+      "hasToolDynamics": true,
+      "format": "混合格式",
+      "parsedStructure": [
+        {
+          "index": 0,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        },
+        {
+          "index": 1,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        }
+      ],
+      "dataTypes": [
+        "paragraph"
+      ],
+      "issueLevel": "normal",
+      "issues": [],
+      "rawLength": 71,
+      "parsedLength": 2
+    },
+    {
+      "file": "2025-06-29.json",
+      "date": "2025-06-29",
+      "hasToolDynamics": true,
+      "format": "混合格式",
+      "parsedStructure": [
+        {
+          "index": 0,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        },
+        {
+          "index": 1,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        }
+      ],
+      "dataTypes": [
+        "paragraph"
+      ],
+      "issueLevel": "normal",
+      "issues": [],
+      "rawLength": 71,
+      "parsedLength": 2
+    },
+    {
+      "file": "2025-06-30.json",
+      "date": "2025-06-30",
+      "hasToolDynamics": true,
+      "format": "混合格式",
+      "parsedStructure": [
+        {
+          "index": 0,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 1,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 2,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 3,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 4,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 5,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 6,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 7,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 8,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 9,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 10,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        }
+      ],
+      "dataTypes": [
+        "paragraph",
+        "list"
+      ],
+      "issueLevel": "normal",
+      "issues": [],
+      "rawLength": 292,
+      "parsedLength": 11
+    },
+    {
+      "file": "2025-06-30to0701.json",
+      "date": "2025-06-30to0701",
+      "hasToolDynamics": true,
+      "format": "混合格式",
+      "parsedStructure": [
+        {
+          "index": 0,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 1,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 2,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 3,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 4,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 5,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 6,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 7,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 8,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 9,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        },
+        {
+          "index": 10,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        },
+        {
+          "index": 11,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 12,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 13,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 14,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 15,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 16,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 17,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 18,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 19,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 20,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        }
+      ],
+      "dataTypes": [
+        "paragraph",
+        "list"
+      ],
+      "issueLevel": "normal",
+      "issues": [],
+      "rawLength": 629,
+      "parsedLength": 21
+    },
+    {
+      "file": "2025-07-01.json",
+      "date": "2025-07-01",
+      "hasToolDynamics": true,
+      "format": "混合格式",
+      "parsedStructure": [
+        {
+          "index": 0,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        },
+        {
+          "index": 1,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        }
+      ],
+      "dataTypes": [
+        "paragraph"
+      ],
+      "issueLevel": "normal",
+      "issues": [],
+      "rawLength": 58,
+      "parsedLength": 2
+    },
+    {
+      "file": "2025-07-02.json",
+      "date": "2025-07-02",
+      "hasToolDynamics": true,
+      "format": "混合格式",
+      "parsedStructure": [
+        {
+          "index": 0,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 1,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 2,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 3,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 4,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        }
+      ],
+      "dataTypes": [
+        "paragraph",
+        "list"
+      ],
+      "issueLevel": "normal",
+      "issues": [],
+      "rawLength": 347,
+      "parsedLength": 5
+    },
+    {
+      "file": "2025-07-03.json",
+      "date": "2025-07-03",
+      "hasToolDynamics": true,
+      "format": "混合格式",
+      "parsedStructure": [
+        {
+          "index": 0,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 1,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 2,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 3,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 4,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 5,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        }
+      ],
+      "dataTypes": [
+        "paragraph",
+        "list"
+      ],
+      "issueLevel": "normal",
+      "issues": [],
+      "rawLength": 432,
+      "parsedLength": 6
+    },
+    {
+      "file": "2025-07-04.json",
+      "date": "2025-07-04",
+      "hasToolDynamics": true,
+      "format": "混合格式",
+      "parsedStructure": [
+        {
+          "index": 0,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 1,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 2,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 3,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 4,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 5,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 6,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 7,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 8,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 9,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        }
+      ],
+      "dataTypes": [
+        "paragraph",
+        "list"
+      ],
+      "issueLevel": "normal",
+      "issues": [],
+      "rawLength": 745,
+      "parsedLength": 10
+    },
+    {
+      "file": "2025-07-05.json",
+      "date": "2025-07-05",
+      "hasToolDynamics": true,
+      "format": "混合格式",
+      "parsedStructure": [
+        {
+          "index": 0,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 1,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 2,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 3,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 4,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 5,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 6,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 7,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 8,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 9,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 10,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 11,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        }
+      ],
+      "dataTypes": [
+        "paragraph",
+        "list"
+      ],
+      "issueLevel": "normal",
+      "issues": [],
+      "rawLength": 797,
+      "parsedLength": 12
+    },
+    {
+      "file": "2025-07-05to06.json",
+      "date": "2025-07-05to06",
+      "hasToolDynamics": true,
+      "format": "混合格式",
+      "parsedStructure": [
+        {
+          "index": 0,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 1,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 2,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        },
+        {
+          "index": 3,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        },
+        {
+          "index": 4,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        },
+        {
+          "index": 5,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 6,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 7,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 8,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 9,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 10,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 11,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 12,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 13,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 14,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 15,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 16,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 17,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 18,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 19,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 20,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        }
+      ],
+      "dataTypes": [
+        "paragraph",
+        "list"
+      ],
+      "issueLevel": "normal",
+      "issues": [],
+      "rawLength": 1393,
+      "parsedLength": 21
+    },
+    {
+      "file": "2025-07-06.json",
+      "date": "2025-07-06",
+      "hasToolDynamics": true,
+      "format": "混合格式",
+      "parsedStructure": [
+        {
+          "index": 0,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        },
+        {
+          "index": 1,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        }
+      ],
+      "dataTypes": [
+        "paragraph"
+      ],
+      "issueLevel": "normal",
+      "issues": [],
+      "rawLength": 77,
+      "parsedLength": 2
+    },
+    {
+      "file": "2025-07-07.json",
+      "date": "2025-07-07",
+      "hasToolDynamics": true,
+      "format": "text格式",
+      "parsedStructure": [
+        {
+          "index": 0,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 1,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 2,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 3,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 4,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 5,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 6,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 7,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        }
+      ],
+      "dataTypes": [
+        "text",
+        "paragraph"
+      ],
+      "issueLevel": "normal",
+      "issues": [],
+      "rawLength": 206,
+      "parsedLength": 8
+    },
+    {
+      "file": "2025-07-08.json",
+      "date": "2025-07-08",
+      "hasToolDynamics": true,
+      "format": "空parsed数组",
+      "parsedStructure": "N/A",
+      "dataTypes": [],
+      "issueLevel": "warning",
+      "issues": [
+        "parsed数组为空但raw有内容"
+      ],
+      "rawLength": 0,
+      "parsedLength": 0
+    },
+    {
+      "file": "2025-07-09.json",
+      "date": "2025-07-09",
+      "hasToolDynamics": true,
+      "format": "空parsed数组",
+      "parsedStructure": "N/A",
+      "dataTypes": [],
+      "issueLevel": "warning",
+      "issues": [
+        "parsed数组为空但raw有内容"
+      ],
+      "rawLength": 0,
+      "parsedLength": 0
+    },
+    {
+      "file": "2025-07-10.json",
+      "date": "2025-07-10",
+      "hasToolDynamics": true,
+      "format": "空parsed数组",
+      "parsedStructure": "N/A",
+      "dataTypes": [],
+      "issueLevel": "warning",
+      "issues": [
+        "parsed数组为空但raw有内容"
+      ],
+      "rawLength": 0,
+      "parsedLength": 0
+    },
+    {
+      "file": "2025-07-10to11.json",
+      "date": "2025-07-10to11",
+      "hasToolDynamics": true,
+      "format": "混合格式",
+      "parsedStructure": [
+        {
+          "index": 0,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        },
+        {
+          "index": 1,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        },
+        {
+          "index": 2,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 3,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 4,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 5,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 6,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 7,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 8,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 9,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 10,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 11,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        }
+      ],
+      "dataTypes": [
+        "paragraph",
+        "list"
+      ],
+      "issueLevel": "normal",
+      "issues": [],
+      "rawLength": 1040,
+      "parsedLength": 12
+    },
+    {
+      "file": "2025-07-11.json",
+      "date": "2025-07-11",
+      "hasToolDynamics": true,
+      "format": "空parsed数组",
+      "parsedStructure": "N/A",
+      "dataTypes": [],
+      "issueLevel": "warning",
+      "issues": [
+        "parsed数组为空但raw有内容"
+      ],
+      "rawLength": 0,
+      "parsedLength": 0
+    },
+    {
+      "file": "2025-07-11to13.json",
+      "date": "2025-07-11to13",
+      "hasToolDynamics": true,
+      "format": "混合格式",
+      "parsedStructure": [
+        {
+          "index": 0,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        },
+        {
+          "index": 1,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        },
+        {
+          "index": 2,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        },
+        {
+          "index": 3,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 4,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 5,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 6,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 7,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 8,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 9,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 10,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 11,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 12,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 13,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 14,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 15,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        }
+      ],
+      "dataTypes": [
+        "paragraph",
+        "list"
+      ],
+      "issueLevel": "normal",
+      "issues": [],
+      "rawLength": 1138,
+      "parsedLength": 16
+    },
+    {
+      "file": "2025-07-12.json",
+      "date": "2025-07-12",
+      "hasToolDynamics": true,
+      "format": "混合格式",
+      "parsedStructure": [
+        {
+          "index": 0,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        },
+        {
+          "index": 1,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        }
+      ],
+      "dataTypes": [
+        "paragraph"
+      ],
+      "issueLevel": "normal",
+      "issues": [],
+      "rawLength": 53,
+      "parsedLength": 2
+    },
+    {
+      "file": "2025-07-13.json",
+      "date": "2025-07-13",
+      "hasToolDynamics": true,
+      "format": "混合格式",
+      "parsedStructure": [
+        {
+          "index": 0,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        },
+        {
+          "index": 1,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        }
+      ],
+      "dataTypes": [
+        "paragraph"
+      ],
+      "issueLevel": "normal",
+      "issues": [],
+      "rawLength": 53,
+      "parsedLength": 2
+    },
+    {
+      "file": "2025-07-14.json",
+      "date": "2025-07-14",
+      "hasToolDynamics": true,
+      "format": "空parsed数组",
+      "parsedStructure": "N/A",
+      "dataTypes": [],
+      "issueLevel": "warning",
+      "issues": [
+        "parsed数组为空但raw有内容"
+      ],
+      "rawLength": 0,
+      "parsedLength": 0
+    },
+    {
+      "file": "2025-07-15.json",
+      "date": "2025-07-15",
+      "hasToolDynamics": true,
+      "format": "空parsed数组",
+      "parsedStructure": "N/A",
+      "dataTypes": [],
+      "issueLevel": "warning",
+      "issues": [
+        "parsed数组为空但raw有内容"
+      ],
+      "rawLength": 0,
+      "parsedLength": 0
+    },
+    {
+      "file": "2025-07-16.json",
+      "date": "2025-07-16",
+      "hasToolDynamics": true,
+      "format": "空parsed数组",
+      "parsedStructure": "N/A",
+      "dataTypes": [],
+      "issueLevel": "warning",
+      "issues": [
+        "parsed数组为空但raw有内容"
+      ],
+      "rawLength": 0,
+      "parsedLength": 0
+    },
+    {
+      "file": "2025-07-17.json",
+      "date": "2025-07-17",
+      "hasToolDynamics": true,
+      "format": "空parsed数组",
+      "parsedStructure": "N/A",
+      "dataTypes": [],
+      "issueLevel": "warning",
+      "issues": [
+        "parsed数组为空但raw有内容"
+      ],
+      "rawLength": 0,
+      "parsedLength": 0
+    },
+    {
+      "file": "2025-07-18.json",
+      "date": "2025-07-18",
+      "hasToolDynamics": true,
+      "format": "空parsed数组",
+      "parsedStructure": "N/A",
+      "dataTypes": [],
+      "issueLevel": "warning",
+      "issues": [
+        "parsed数组为空但raw有内容"
+      ],
+      "rawLength": 0,
+      "parsedLength": 0
+    },
+    {
+      "file": "2025-07-18to20.json",
+      "date": "2025-07-18to20",
+      "hasToolDynamics": true,
+      "format": "混合格式",
+      "parsedStructure": [
+        {
+          "index": 0,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 1,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 2,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        },
+        {
+          "index": 3,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        },
+        {
+          "index": 4,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        },
+        {
+          "index": 5,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 6,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 7,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 8,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 9,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 10,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 11,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 12,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 13,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 14,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 15,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 16,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 17,
+          "type": "list",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 18,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 19,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        }
+      ],
+      "dataTypes": [
+        "paragraph",
+        "list"
+      ],
+      "issueLevel": "normal",
+      "issues": [],
+      "rawLength": 1658,
+      "parsedLength": 20
+    },
+    {
+      "file": "2025-07-19.json",
+      "date": "2025-07-19",
+      "hasToolDynamics": true,
+      "format": "混合格式",
+      "parsedStructure": [
+        {
+          "index": 0,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        },
+        {
+          "index": 1,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        }
+      ],
+      "dataTypes": [
+        "paragraph"
+      ],
+      "issueLevel": "normal",
+      "issues": [],
+      "rawLength": 53,
+      "parsedLength": 2
+    },
+    {
+      "file": "2025-07-20.json",
+      "date": "2025-07-20",
+      "hasToolDynamics": true,
+      "format": "混合格式",
+      "parsedStructure": [
+        {
+          "index": 0,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        },
+        {
+          "index": 1,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": false
+        }
+      ],
+      "dataTypes": [
+        "paragraph"
+      ],
+      "issueLevel": "normal",
+      "issues": [],
+      "rawLength": 53,
+      "parsedLength": 2
+    },
+    {
+      "file": "2025-07-21.backup.json",
+      "date": "2025-07-21",
+      "hasToolDynamics": true,
+      "format": "topic格式",
+      "parsedStructure": [
+        {
+          "index": 0,
+          "type": "topic",
+          "hasTitle": true,
+          "hasContent": false,
+          "hasItems": true,
+          "hasSource": true
+        },
+        {
+          "index": 1,
+          "type": "topic",
+          "hasTitle": true,
+          "hasContent": false,
+          "hasItems": true,
+          "hasSource": true
+        },
+        {
+          "index": 2,
+          "type": "topic",
+          "hasTitle": true,
+          "hasContent": false,
+          "hasItems": true,
+          "hasSource": true
+        },
+        {
+          "index": 3,
+          "type": "topic",
+          "hasTitle": true,
+          "hasContent": false,
+          "hasItems": true,
+          "hasSource": true
+        },
+        {
+          "index": 4,
+          "type": "topic",
+          "hasTitle": true,
+          "hasContent": false,
+          "hasItems": true,
+          "hasSource": true
+        }
+      ],
+      "dataTypes": [
+        "topic"
+      ],
+      "issueLevel": "normal",
+      "issues": [],
+      "rawLength": 479,
+      "parsedLength": 5
+    },
+    {
+      "file": "2025-07-21.json",
+      "date": "2025-07-21",
+      "hasToolDynamics": true,
+      "format": "topic格式",
+      "parsedStructure": [
+        {
+          "index": 0,
+          "type": "topic",
+          "hasTitle": true,
+          "hasContent": false,
+          "hasItems": true,
+          "hasSource": true
+        },
+        {
+          "index": 1,
+          "type": "topic",
+          "hasTitle": true,
+          "hasContent": false,
+          "hasItems": true,
+          "hasSource": true
+        },
+        {
+          "index": 2,
+          "type": "topic",
+          "hasTitle": true,
+          "hasContent": false,
+          "hasItems": true,
+          "hasSource": true
+        },
+        {
+          "index": 3,
+          "type": "topic",
+          "hasTitle": true,
+          "hasContent": false,
+          "hasItems": true,
+          "hasSource": true
+        },
+        {
+          "index": 4,
+          "type": "topic",
+          "hasTitle": true,
+          "hasContent": false,
+          "hasItems": true,
+          "hasSource": true
+        }
+      ],
+      "dataTypes": [
+        "topic"
+      ],
+      "issueLevel": "normal",
+      "issues": [],
+      "rawLength": 1208,
+      "parsedLength": 5
+    },
+    {
+      "file": "2025-07-22.backup.json",
+      "date": "2025-07-22",
+      "hasToolDynamics": true,
+      "format": "topic格式",
+      "parsedStructure": [
+        {
+          "index": 0,
+          "type": "topic",
+          "hasTitle": true,
+          "hasContent": false,
+          "hasItems": true,
+          "hasSource": true
+        },
+        {
+          "index": 1,
+          "type": "topic",
+          "hasTitle": true,
+          "hasContent": false,
+          "hasItems": true,
+          "hasSource": true
+        },
+        {
+          "index": 2,
+          "type": "topic",
+          "hasTitle": true,
+          "hasContent": false,
+          "hasItems": true,
+          "hasSource": true
+        },
+        {
+          "index": 3,
+          "type": "topic",
+          "hasTitle": true,
+          "hasContent": false,
+          "hasItems": true,
+          "hasSource": true
+        },
+        {
+          "index": 4,
+          "type": "topic",
+          "hasTitle": true,
+          "hasContent": false,
+          "hasItems": true,
+          "hasSource": true
+        },
+        {
+          "index": 5,
+          "type": "topic",
+          "hasTitle": true,
+          "hasContent": false,
+          "hasItems": true,
+          "hasSource": true
+        },
+        {
+          "index": 6,
+          "type": "topic",
+          "hasTitle": true,
+          "hasContent": false,
+          "hasItems": true,
+          "hasSource": true
+        },
+        {
+          "index": 7,
+          "type": "topic",
+          "hasTitle": true,
+          "hasContent": false,
+          "hasItems": true,
+          "hasSource": true
+        }
+      ],
+      "dataTypes": [
+        "topic"
+      ],
+      "issueLevel": "normal",
+      "issues": [],
+      "rawLength": 824,
+      "parsedLength": 8
+    },
+    {
+      "file": "2025-07-22.json",
+      "date": "2025-07-22",
+      "hasToolDynamics": true,
+      "format": "topic格式",
+      "parsedStructure": [
+        {
+          "index": 0,
+          "type": "topic",
+          "hasTitle": true,
+          "hasContent": false,
+          "hasItems": true,
+          "hasSource": true
+        },
+        {
+          "index": 1,
+          "type": "topic",
+          "hasTitle": true,
+          "hasContent": false,
+          "hasItems": true,
+          "hasSource": true
+        },
+        {
+          "index": 2,
+          "type": "topic",
+          "hasTitle": true,
+          "hasContent": false,
+          "hasItems": true,
+          "hasSource": true
+        },
+        {
+          "index": 3,
+          "type": "topic",
+          "hasTitle": true,
+          "hasContent": false,
+          "hasItems": true,
+          "hasSource": true
+        },
+        {
+          "index": 4,
+          "type": "topic",
+          "hasTitle": true,
+          "hasContent": false,
+          "hasItems": true,
+          "hasSource": true
+        },
+        {
+          "index": 5,
+          "type": "topic",
+          "hasTitle": true,
+          "hasContent": false,
+          "hasItems": true,
+          "hasSource": true
+        },
+        {
+          "index": 6,
+          "type": "topic",
+          "hasTitle": true,
+          "hasContent": false,
+          "hasItems": true,
+          "hasSource": true
+        },
+        {
+          "index": 7,
+          "type": "topic",
+          "hasTitle": true,
+          "hasContent": false,
+          "hasItems": true,
+          "hasSource": true
+        }
+      ],
+      "dataTypes": [
+        "topic"
+      ],
+      "issueLevel": "normal",
+      "issues": [],
+      "rawLength": 824,
+      "parsedLength": 8
+    },
+    {
+      "file": "2025-07-23.json",
+      "date": "2025-07-23",
+      "hasToolDynamics": true,
+      "format": "text格式",
+      "parsedStructure": [
+        {
+          "index": 0,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 2,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 3,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 4,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 5,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 6,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 7,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 8,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 9,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 10,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 11,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 12,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 13,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 14,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 15,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 16,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 17,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 18,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 19,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 20,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 21,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 22,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 23,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 24,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 25,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 26,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 27,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 28,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 29,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 30,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 31,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        }
+      ],
+      "dataTypes": [
+        "text"
+      ],
+      "issueLevel": "warning",
+      "issues": [
+        "text类型占比过高，可能结构化程度不够"
+      ],
+      "rawLength": 1081,
+      "parsedLength": 32
+    },
+    {
+      "file": "2025-07-24.json",
+      "date": "2025-07-24",
+      "hasToolDynamics": true,
+      "format": "text格式",
+      "parsedStructure": [
+        {
+          "index": 0,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 2,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 3,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 4,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 5,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 6,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 7,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 8,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 9,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 10,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 11,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 12,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 13,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 14,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 15,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 16,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 17,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 18,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 19,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 20,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        }
+      ],
+      "dataTypes": [
+        "text"
+      ],
+      "issueLevel": "warning",
+      "issues": [
+        "text类型占比过高，可能结构化程度不够"
+      ],
+      "rawLength": 846,
+      "parsedLength": 21
+    },
+    {
+      "file": "2025-07-25.json",
+      "date": "2025-07-25",
+      "hasToolDynamics": true,
+      "format": "text格式",
+      "parsedStructure": [
+        {
+          "index": 0,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 1,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 2,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 3,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 4,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        }
+      ],
+      "dataTypes": [
+        "text",
+        "paragraph"
+      ],
+      "issueLevel": "normal",
+      "issues": [],
+      "rawLength": 380,
+      "parsedLength": 5
+    },
+    {
+      "file": "2025-07-28.json",
+      "date": "2025-07-28",
+      "hasToolDynamics": true,
+      "format": "text格式",
+      "parsedStructure": [
+        {
+          "index": 0,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 1,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 2,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 3,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 4,
+          "type": "paragraph",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        }
+      ],
+      "dataTypes": [
+        "text",
+        "paragraph"
+      ],
+      "issueLevel": "normal",
+      "issues": [],
+      "rawLength": 620,
+      "parsedLength": 5
+    },
+    {
+      "file": "2025-07-29.json",
+      "date": "2025-07-29",
+      "hasToolDynamics": true,
+      "format": "section格式",
+      "parsedStructure": [
+        {
+          "index": 0,
+          "type": "section",
+          "hasTitle": true,
+          "hasContent": false,
+          "hasItems": true,
+          "hasSource": false,
+          "sectionTitle": "新工具/新功能",
+          "itemCount": 2,
+          "itemTypes": [
+            "tool"
+          ]
+        },
+        {
+          "index": 1,
+          "type": "section",
+          "hasTitle": true,
+          "hasContent": false,
+          "hasItems": true,
+          "hasSource": false,
+          "sectionTitle": "工具对比与迁移",
+          "itemCount": 1,
+          "itemTypes": [
+            "trend"
+          ]
+        },
+        {
+          "index": 2,
+          "type": "section",
+          "hasTitle": true,
+          "hasContent": false,
+          "hasItems": true,
+          "hasSource": false,
+          "sectionTitle": "实用技巧与问题解决",
+          "itemCount": 1,
+          "itemTypes": [
+            "problem-solution"
+          ]
+        }
+      ],
+      "dataTypes": [
+        "section"
+      ],
+      "issueLevel": "normal",
+      "issues": [],
+      "rawLength": 1123,
+      "parsedLength": 3
+    },
+    {
+      "file": "2025-07-30.json",
+      "date": "2025-07-30",
+      "hasToolDynamics": true,
+      "format": "混合格式",
+      "parsedStructure": [
+        {
+          "index": 0,
+          "type": "item",
+          "hasTitle": true,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 1,
+          "type": "item",
+          "hasTitle": true,
+          "hasContent": true,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 2,
+          "type": "item",
+          "hasTitle": true,
+          "hasContent": true,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 3,
+          "type": "item",
+          "hasTitle": true,
+          "hasContent": true,
+          "hasItems": false,
+          "hasSource": true
+        }
+      ],
+      "dataTypes": [
+        "item"
+      ],
+      "issueLevel": "normal",
+      "issues": [],
+      "rawLength": 1007,
+      "parsedLength": 4
+    },
+    {
+      "file": "2025-07-31.json",
+      "date": "2025-07-31",
+      "hasToolDynamics": true,
+      "format": "topic格式",
+      "parsedStructure": [
+        {
+          "index": 0,
+          "type": "topic",
+          "hasTitle": true,
+          "hasContent": false,
+          "hasItems": true,
+          "hasSource": true
+        },
+        {
+          "index": 1,
+          "type": "topic",
+          "hasTitle": true,
+          "hasContent": false,
+          "hasItems": true,
+          "hasSource": true
+        }
+      ],
+      "dataTypes": [
+        "topic"
+      ],
+      "issueLevel": "normal",
+      "issues": [],
+      "rawLength": 254,
+      "parsedLength": 2
+    }
+  ],
+  "issueFiles": [
+    {
+      "file": "2025-07-08.json",
+      "date": "2025-07-08",
+      "hasToolDynamics": true,
+      "format": "空parsed数组",
+      "parsedStructure": "N/A",
+      "dataTypes": [],
+      "issueLevel": "warning",
+      "issues": [
+        "parsed数组为空但raw有内容"
+      ],
+      "rawLength": 0,
+      "parsedLength": 0
+    },
+    {
+      "file": "2025-07-09.json",
+      "date": "2025-07-09",
+      "hasToolDynamics": true,
+      "format": "空parsed数组",
+      "parsedStructure": "N/A",
+      "dataTypes": [],
+      "issueLevel": "warning",
+      "issues": [
+        "parsed数组为空但raw有内容"
+      ],
+      "rawLength": 0,
+      "parsedLength": 0
+    },
+    {
+      "file": "2025-07-10.json",
+      "date": "2025-07-10",
+      "hasToolDynamics": true,
+      "format": "空parsed数组",
+      "parsedStructure": "N/A",
+      "dataTypes": [],
+      "issueLevel": "warning",
+      "issues": [
+        "parsed数组为空但raw有内容"
+      ],
+      "rawLength": 0,
+      "parsedLength": 0
+    },
+    {
+      "file": "2025-07-11.json",
+      "date": "2025-07-11",
+      "hasToolDynamics": true,
+      "format": "空parsed数组",
+      "parsedStructure": "N/A",
+      "dataTypes": [],
+      "issueLevel": "warning",
+      "issues": [
+        "parsed数组为空但raw有内容"
+      ],
+      "rawLength": 0,
+      "parsedLength": 0
+    },
+    {
+      "file": "2025-07-14.json",
+      "date": "2025-07-14",
+      "hasToolDynamics": true,
+      "format": "空parsed数组",
+      "parsedStructure": "N/A",
+      "dataTypes": [],
+      "issueLevel": "warning",
+      "issues": [
+        "parsed数组为空但raw有内容"
+      ],
+      "rawLength": 0,
+      "parsedLength": 0
+    },
+    {
+      "file": "2025-07-15.json",
+      "date": "2025-07-15",
+      "hasToolDynamics": true,
+      "format": "空parsed数组",
+      "parsedStructure": "N/A",
+      "dataTypes": [],
+      "issueLevel": "warning",
+      "issues": [
+        "parsed数组为空但raw有内容"
+      ],
+      "rawLength": 0,
+      "parsedLength": 0
+    },
+    {
+      "file": "2025-07-16.json",
+      "date": "2025-07-16",
+      "hasToolDynamics": true,
+      "format": "空parsed数组",
+      "parsedStructure": "N/A",
+      "dataTypes": [],
+      "issueLevel": "warning",
+      "issues": [
+        "parsed数组为空但raw有内容"
+      ],
+      "rawLength": 0,
+      "parsedLength": 0
+    },
+    {
+      "file": "2025-07-17.json",
+      "date": "2025-07-17",
+      "hasToolDynamics": true,
+      "format": "空parsed数组",
+      "parsedStructure": "N/A",
+      "dataTypes": [],
+      "issueLevel": "warning",
+      "issues": [
+        "parsed数组为空但raw有内容"
+      ],
+      "rawLength": 0,
+      "parsedLength": 0
+    },
+    {
+      "file": "2025-07-18.json",
+      "date": "2025-07-18",
+      "hasToolDynamics": true,
+      "format": "空parsed数组",
+      "parsedStructure": "N/A",
+      "dataTypes": [],
+      "issueLevel": "warning",
+      "issues": [
+        "parsed数组为空但raw有内容"
+      ],
+      "rawLength": 0,
+      "parsedLength": 0
+    },
+    {
+      "file": "2025-07-23.json",
+      "date": "2025-07-23",
+      "hasToolDynamics": true,
+      "format": "text格式",
+      "parsedStructure": [
+        {
+          "index": 0,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 2,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 3,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 4,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 5,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 6,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 7,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 8,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 9,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 10,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 11,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 12,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 13,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 14,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 15,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 16,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 17,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 18,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 19,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 20,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 21,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 22,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 23,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 24,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 25,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 26,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 27,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 28,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 29,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 30,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 31,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        }
+      ],
+      "dataTypes": [
+        "text"
+      ],
+      "issueLevel": "warning",
+      "issues": [
+        "text类型占比过高，可能结构化程度不够"
+      ],
+      "rawLength": 1081,
+      "parsedLength": 32
+    },
+    {
+      "file": "2025-07-24.json",
+      "date": "2025-07-24",
+      "hasToolDynamics": true,
+      "format": "text格式",
+      "parsedStructure": [
+        {
+          "index": 0,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 1,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 2,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 3,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 4,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 5,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 6,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 7,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 8,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 9,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 10,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 11,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 12,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 13,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 14,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 15,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 16,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 17,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 18,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 19,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        },
+        {
+          "index": 20,
+          "type": "text",
+          "hasTitle": false,
+          "hasContent": false,
+          "hasItems": false,
+          "hasSource": true
+        }
+      ],
+      "dataTypes": [
+        "text"
+      ],
+      "issueLevel": "warning",
+      "issues": [
+        "text类型占比过高，可能结构化程度不够"
+      ],
+      "rawLength": 846,
+      "parsedLength": 21
+    }
+  ],
+  "recommendations": {
+    "highPriority": [],
+    "mediumPriority": [
+      {
+        "file": "2025-07-08.json",
+        "action": "Re-parse raw content to parsed array"
+      },
+      {
+        "file": "2025-07-09.json",
+        "action": "Re-parse raw content to parsed array"
+      },
+      {
+        "file": "2025-07-10.json",
+        "action": "Re-parse raw content to parsed array"
+      },
+      {
+        "file": "2025-07-11.json",
+        "action": "Re-parse raw content to parsed array"
+      },
+      {
+        "file": "2025-07-14.json",
+        "action": "Re-parse raw content to parsed array"
+      },
+      {
+        "file": "2025-07-15.json",
+        "action": "Re-parse raw content to parsed array"
+      },
+      {
+        "file": "2025-07-16.json",
+        "action": "Re-parse raw content to parsed array"
+      },
+      {
+        "file": "2025-07-17.json",
+        "action": "Re-parse raw content to parsed array"
+      },
+      {
+        "file": "2025-07-18.json",
+        "action": "Re-parse raw content to parsed array"
+      },
+      {
+        "file": "2025-07-23.json",
+        "action": "Review structure and fix identified issues"
+      },
+      {
+        "file": "2025-07-24.json",
+        "action": "Review structure and fix identified issues"
+      }
+    ],
+    "lowPriority": []
+  }
+}
